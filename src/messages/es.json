@@ -12,15 +12,15 @@
   },
   "hero": {
     "title": "Puente Erasmo (Róterdam)",
-    "subtitle": "Puente basculante emblemático de Róterdam: disfruta de unas vistas espectaculares sobre el río Mosa",
-    "rating": "4,7(16.598)",
-    "reviewCount": "16.598 reseñas",
-    "type": "Puente basculante · Imprescindible en Róterdam",
+    "subtitle": "Puente atirantado emblemático de Róterdam: disfruta de unas vistas espectaculares sobre el río Mosa",
+    "rating": "4,7(16.730)",
+    "reviewCount": "16.730 reseñas",
+    "type": "Puente atirantado · Imprescindible en Róterdam",
     "openMaps": "Ver ubicación"
   },
   "intro": {
     "title": "Descubre el Puente Erasmo",
-    "description": "El Puente Erasmo (Erasmusbrug) es un emblemático puente basculante situado en Róterdam, Países Bajos. Este puente es famoso por su arquitectura única y es uno de los símbolos más reconocibles de Róterdam.\n\nEl puente cruza el Nieuwe Maas y conecta el norte y el sur de la ciudad. Con su imponente pilono blanco y su distribución asimétrica de cables, el Puente Erasmo es una obra maestra de la ingeniería moderna.\n\nYa sea caminando sobre el puente, admirando la puesta de sol desde la orilla u observando el puente desde un barco turístico, el Puente Erasmo te ofrece una experiencia inolvidable. El puente también es un lugar popular para eventos como la Maratón de Róterdam.",
+    "description": "El Puente Erasmo (Erasmusbrug) es un emblemático puente atirantado situado en Róterdam, Países Bajos. Este puente es famoso por su arquitectura única y es uno de los símbolos más reconocibles de Róterdam.\n\nEl puente cruza el Nieuwe Maas y conecta el norte y el sur de la ciudad. Con su imponente pilono blanco y su distribución asimétrica de cables, el Puente Erasmo es una obra maestra de la ingeniería moderna.\n\nYa sea caminando sobre el puente, admirando la puesta de sol desde la orilla u observando el puente desde un barco turístico, el Puente Erasmo te ofrece una experiencia inolvidable. El puente también es un lugar popular para eventos como la Maratón de Róterdam.",
     "entityText": "Bienvenido al Puente Erasmo, conocido popularmente como «El Cisne», el puente moderno emblemático de Róterdam, Holanda Meridional, Países Bajos. Este monumento es un punto central para los viajeros que exploran la ciudad y su paseo marítimo.",
     "nearbyText": "Al visitar el Puente Erasmo, podrás explorar fácilmente los monumentos históricos y puntos de interés cercanos, incluidos Euromast y SS Róterdam.",
     "visitGuide": {
@@ -48,7 +48,7 @@
       {
         "id": "history",
         "title": "Historia del puente",
-        "content": "El Puente Erasmo fue diseñado por el famoso arquitecto Ben van Berkel de UNStudio. La construcción comenzó en 1986 y el puente fue inaugurado oficialmente en 1996 por la reina Beatriz.\n\nEl puente lleva el nombre de Erasmo de Róterdam (Desiderius Erasmus), famoso humanista y teólogo del siglo XV. Con 802 metros de longitud y 33 metros de ancho, es una estructura impresionante que ha cambiado significativamente el skyline de Róterdam."
+        "content": "El Puente Erasmo fue diseñado por el famoso arquitecto Ben van Berkel de UNStudio. La construcción comenzó en 1993 y el puente fue inaugurado oficialmente el 4 de septiembre de 1996 por la reina Beatriz.\n\nEl puente lleva el nombre de Erasmo de Róterdam (Desiderius Erasmus), famoso humanista y teólogo del siglo XV. Con 802 metros de longitud y 33 metros de ancho, es una estructura impresionante que ha cambiado significativamente el skyline de Róterdam."
       },
       {
         "id": "features",
@@ -72,7 +72,7 @@
     "officialName": "Nombre oficial",
     "officialNameValue": "Erasmusbrug",
     "type": "Tipo de puente",
-    "typeValue": "Puente basculante, imprescindible en Róterdam, atracción de Holanda Meridional",
+    "typeValue": "Puente atirantado, imprescindible en Róterdam, atracción de Holanda Meridional",
     "country": "País",
     "countryValue": "Países Bajos",
     "city": "Ciudad",
@@ -104,17 +104,17 @@
   "transport": {
     "title": "Cómo llegar",
     "fromCenter": "Desde la estación central de Róterdam",
-    "fromCenterDesc": "Camina unos 15-20 minutos a través del Willemsbrug o toma el tranvía 20 hasta Kop van Zuid. El Puente Erasmo está a poca distancia a pie de la estación.",
+    "fromCenterDesc": "Camina unos 15-20 minutos desde Rotterdam Centraal hasta el puente, o toma el tranvía 20 hacia Kop van Zuid. El Puente Erasmo está a poca distancia a pie de la estación.",
     "fromStation": "Desde las ciudades cercanas",
     "fromStationDesc": "Toma un tren a la estación central de Róterdam desde La Haya, Ámsterdam, etc., y después camina o toma el tranvía.",
     "fromAirport": "Desde el aeropuerto de Róterdam-La Haya",
     "fromAirportDesc": "Toma el autobús hasta la estación central de Róterdam y después el tranvía 20, o camina 15 minutos hasta el puente.",
     "publicTransport": "Transporte público",
-    "publicTransportDesc": "Los tranvías 20, 23 y 25 paran cerca del Puente Erasmo. La estación de metro Wilhelminaplein está a 5 minutos a pie.",
+    "publicTransportDesc": "El tranvía 20 y las líneas de metro D/E paran cerca del Puente Erasmo; la estación de metro Wilhelminaplein está a 5 minutos a pie. Consulta RET para las líneas actuales.",
     "walking": "A pie o en bicicleta",
     "walkingDesc": "El puente es muy accesible a pie o en bici. Hay carriles bici separados sobre el puente.",
     "driving": "En coche y aparcamiento",
-    "drivingDesc": "El aparcamiento en la zona es de pago. Los parkings P+R ofrecen opciones más económicas. El puente en sí no es accesible para coches."
+    "drivingDesc": "El puente es transitable por coches, tranvías, bicicletas y peatones. El aparcamiento en la zona es de pago; no se puede aparcar sobre el tablero del puente."
   },
   "route": {
     "title": "Ruta de visita recomendada",
@@ -161,7 +161,7 @@
   },
   "gallery": {
     "title": "Galería de fotos",
-    "subtitle": "Puente Erasmo: puente basculante emblemático de Róterdam",
+    "subtitle": "Puente Erasmo: puente atirantado emblemático de Róterdam",
     "captions": [
       "Vista del puente 1",
       "Vista del puente 2",
@@ -185,34 +185,9 @@
   },
   "reviews": {
     "title": "Reseñas de visitantes",
-    "declaration": "Las opiniones de los visitantes pueden consultarse a través de Google Maps (enlace externo).",
+    "declaration": "Google: 4,7/16.730 (comprobado en octubre de 2026). Las opiniones de los visitantes pueden consultarse a través de Google Maps (enlace externo).",
     "moreReviews": "Ver más reseñas en Google Maps",
-    "items": [
-      {
-        "name": "Zhang Ming",
-        "date": "mayo de 2026",
-        "rating": 5,
-        "text": "¡El Puente Erasmo fue lo mejor de nuestro viaje a Róterdam! La arquitectura del puente es increíble y el pilono blanco es impresionante. Las vistas del skyline desde el puente eran sobrecogedoras: ¡sin duda vale la pena visitarlo!"
-      },
-      {
-        "name": "Li Meiling",
-        "date": "abril de 2026",
-        "rating": 5,
-        "text": "Cruzar el puente a pie fue una experiencia increíble. Se ven vistas de 360 grados de Róterdam. La iluminación nocturna era especialmente bonita: ¡hicimos muchísimas fotos!"
-      },
-      {
-        "name": "Wang Jianguo",
-        "date": "marzo de 2026",
-        "rating": 5,
-        "text": "El diseño arquitectónico de este puente es impresionante. La distribución asimétrica de los cables es muy singular. Gran ubicación, muy cerca de la estación central: transporte súper cómodo."
-      },
-      {
-        "name": "Chen Xiaowen",
-        "date": "febrero de 2026",
-        "rating": 5,
-        "text": "Entre todos los monumentos de Róterdam, el Puente Erasmo está sin duda en el top 3. Muy tranquilo a primera hora de la mañana, perfecto para fotografiar. ¡El espectáculo de luces nocturno también es imperdible!"
-      }
-    ]
+    "items": []
   },
   "mapSection": {
     "title": "Ubicación y ruta",
@@ -335,7 +310,7 @@
       },
       {
         "q": "¿Cómo llego al Puente Erasmo desde la estación central de Róterdam?",
-        "a": "Camina unos 15-20 minutos por el Willemsbrug, toma el tranvía 20, 23 o 25, o usa el metro hasta Wilhelminaplein, a 5 minutos a pie."
+        "a": "Camina unos 15-20 minutos desde Rotterdam Centraal hasta el puente, o toma el tranvía 20; usa el metro hasta Wilhelminaplein, a 5 minutos a pie. Consulta RET para las líneas actuales."
       }
     ]
   },
@@ -352,7 +327,7 @@
   },
   "officialManagement": {
     "title": "Sobre el Puente Erasmo",
-    "text": "El Puente Erasmo es un emblemático puente basculante situado en Róterdam, Países Bajos. El puente fue diseñado por Ben van Berkel e inaugurado en 1996.\n\nEste puente presenta una arquitectura única con un imponente pilono blanco de 139 metros de altura. Es uno de los símbolos más reconocibles de Róterdam y una atracción turística popular."
+    "text": "El Puente Erasmo es un emblemático puente atirantado situado en Róterdam, Países Bajos. El puente fue diseñado por Ben van Berkel e inaugurado en 1996.\n\nEste puente presenta una arquitectura única con un imponente pilono blanco de 139 metros de altura. Es uno de los símbolos más reconocibles de Róterdam y una atracción turística popular."
   },
   "recommendations": {
     "title": "",
@@ -444,7 +419,7 @@
     },
     "parking": {
       "title": "Aparcamiento",
-      "desc": "Los coches no pueden circular por el propio puente; el aparcamiento se encuentra en las zonas de pago circundantes. Hay aparcamiento de pago en la calle y parkings cubiertos en el centro y alrededor de Kop van Zuid. Los parkings disuasorios (P+R) en las afueras suelen ser más baratos y conectan con el centro en tranvía o metro. Muchos parkings disponen de puntos de recarga eléctrica."
+      "desc": "El puente es transitable por coches (no hay aparcamiento en el tablero); el aparcamiento se encuentra en las zonas de pago circundantes. Hay aparcamiento de pago en la calle y parkings cubiertos en el centro y alrededor de Kop van Zuid. Los parkings disuasorios (P+R) en las afueras suelen ser más baratos y conectan con el centro en tranvía o metro. Muchos parkings disponen de puntos de recarga eléctrica."
     },
     "dining": {
       "title": "Restaurantes y cafeterías",

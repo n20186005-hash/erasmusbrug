@@ -12,15 +12,15 @@
   },
   "hero": {
     "title": "Ponte Erasmo (Rotterdam)",
-    "subtitle": "Iconico ponte basculante di Rotterdam – Goditi viste mozzafiato sulla Mosa",
-    "rating": "4,7(16.598)",
-    "reviewCount": "16.598 recensioni",
-    "type": "Ponte basculante · Da non perdere a Rotterdam",
+    "subtitle": "Iconico ponte a stralli di Rotterdam – Goditi viste mozzafiato sulla Mosa",
+    "rating": "4,7(16.730)",
+    "reviewCount": "16.730 recensioni",
+    "type": "Ponte a stralli · Da non perdere a Rotterdam",
     "openMaps": "Vedi posizione"
   },
   "intro": {
     "title": "Scopri il Ponte Erasmo",
-    "description": "Il Ponte Erasmo (Erasmusbrug) è un iconico ponte basculante situato a Rotterdam, nei Paesi Bassi. Questo ponte è rinomato per la sua architettura unica ed è uno dei simboli più riconoscibili di Rotterdam.\n\nIl ponte attraversa la Nieuwe Maas e collega il nord e il sud della città. Con il suo imponente pilone bianco e la distribuzione asimmetrica dei cavi, il Ponte Erasmo è un capolavoro dell'ingegneria moderna.\n\nChe tu cammini sul ponte, ammiri il tramonto dalla riva o osservi il ponte da una barca turistica, il Ponte Erasmo ti offre un'esperienza indimenticabile. Il ponte è anche una location popolare per eventi come la Maratona di Rotterdam.",
+    "description": "Il Ponte Erasmo (Erasmusbrug) è un iconico ponte a stralli situato a Rotterdam, nei Paesi Bassi. Questo ponte è rinomato per la sua architettura unica ed è uno dei simboli più riconoscibili di Rotterdam.\n\nIl ponte attraversa la Nieuwe Maas e collega il nord e il sud della città. Con il suo imponente pilone bianco e la distribuzione asimmetrica dei cavi, il Ponte Erasmo è un capolavoro dell'ingegneria moderna.\n\nChe tu cammini sul ponte, ammiri il tramonto dalla riva o osservi il ponte da una barca turistica, il Ponte Erasmo ti offre un'esperienza indimenticabile. Il ponte è anche una location popolare per eventi come la Maratona di Rotterdam.",
     "entityText": "Benvenuto al Ponte Erasmo, ampiamente conosciuto come «Il Cigno», l'iconico ponte moderno di Rotterdam, nell'Olanda Meridionale, Paesi Bassi. Questo monumento è un punto di riferimento centrale per i viaggiatori che esplorano la città e il suo lungofiume.",
     "nearbyText": "Visitando il Ponte Erasmo, i turisti possono esplorare facilmente i monumenti storici e i punti di interesse circostanti, tra cui Euromast e SS Rotterdam.",
     "visitGuide": {
@@ -48,7 +48,7 @@
       {
         "id": "history",
         "title": "Storia del ponte",
-        "content": "Il Ponte Erasmo è stato progettato dal famoso architetto Ben van Berkel di UNStudio. La costruzione iniziò nel 1986 e il ponte fu inaugurato ufficialmente nel 1996 dalla regina Beatrice.\n\nIl ponte prende il nome da Erasmo da Rotterdam (Desiderius Erasmus), il famoso umanista e teologo del XV secolo. Con una lunghezza di 802 metri e una larghezza di 33 metri, è una struttura impressionante che ha cambiato in modo significativo lo skyline di Rotterdam."
+        "content": "Il Ponte Erasmo è stato progettato dal famoso architetto Ben van Berkel di UNStudio. La costruzione iniziò nel 1993 e il ponte fu inaugurato ufficialmente il 4 settembre 1996 dalla regina Beatrice.\n\nIl ponte prende il nome da Erasmo da Rotterdam (Desiderius Erasmus), il famoso umanista e teologo del XV secolo. Con una lunghezza di 802 metri e una larghezza di 33 metri, è una struttura impressionante che ha cambiato in modo significativo lo skyline di Rotterdam."
       },
       {
         "id": "features",
@@ -72,7 +72,7 @@
     "officialName": "Nome ufficiale",
     "officialNameValue": "Erasmusbrug",
     "type": "Tipo di ponte",
-    "typeValue": "Ponte basculante, da non perdere a Rotterdam, attrazione dell'Olanda Meridionale",
+    "typeValue": "Ponte a stralli, da non perdere a Rotterdam, attrazione dell'Olanda Meridionale",
     "country": "Paese",
     "countryValue": "Paesi Bassi",
     "city": "Città",
@@ -104,17 +104,17 @@
   "transport": {
     "title": "Come arrivare",
     "fromCenter": "Dalla stazione centrale di Rotterdam",
-    "fromCenterDesc": "Cammina per circa 15-20 minuti attraverso il Willemsbrug o prendi il tram 20 fino a Kop van Zuid. Il Ponte Erasmo è a pochi passi dalla stazione.",
+    "fromCenterDesc": "Cammina circa 15-20 minuti da Rotterdam Centraal fino al ponte, o prendi il tram 20 verso Kop van Zuid. Il Ponte Erasmo è a pochi passi dalla stazione.",
     "fromStation": "Dalle città vicine",
     "fromStationDesc": "Prendi il treno per la stazione centrale di Rotterdam da L'Aia, Amsterdam, ecc., poi cammina o prendi il tram.",
     "fromAirport": "Dall'aeroporto di Rotterdam-L'Aia",
     "fromAirportDesc": "Prendi l'autobus per la stazione centrale di Rotterdam, poi il tram 20 o cammina per 15 minuti fino al ponte.",
     "publicTransport": "Trasporti pubblici",
-    "publicTransportDesc": "I tram 20, 23 e 25 si fermano vicino al Ponte Erasmo. La stazione della metropolitana Wilhelminaplein è a 5 minuti a piedi.",
+    "publicTransportDesc": "Il tram 20 e le linee della metropolitana D/E si fermano vicino al Ponte Erasmo; la stazione Wilhelminaplein è a 5 minuti a piedi. Controlla RET per le linee attuali.",
     "walking": "A piedi o in bicicletta",
     "walkingDesc": "Il ponte è facilmente accessibile a piedi o in bici. Sul ponte ci sono piste ciclabili separate.",
     "driving": "In auto e parcheggio",
-    "drivingDesc": "Il parcheggio in zona è a pagamento. I parcheggi P+R offrono opzioni più economiche. Il ponte stesso non è accessibile alle auto."
+    "drivingDesc": "Il ponte è percorribile da auto, tram, biciclette e pedoni. Il parcheggio in zona è a pagamento; non si può parcheggiare sul piano del ponte."
   },
   "route": {
     "title": "Itinerario di visita consigliato",
@@ -161,7 +161,7 @@
   },
   "gallery": {
     "title": "Galleria fotografica",
-    "subtitle": "Ponte Erasmo: iconico ponte basculante di Rotterdam",
+    "subtitle": "Ponte Erasmo: iconico ponte a stralli di Rotterdam",
     "captions": [
       "Vista del ponte 1",
       "Vista del ponte 2",
@@ -185,34 +185,9 @@
   },
   "reviews": {
     "title": "Recensioni dei visitatori",
-    "declaration": "I commenti dei visitatori possono essere consultati tramite Google Maps (link esterno).",
+    "declaration": "Google: 4,7/16.730 (verificato ottobre 2026). I commenti dei visitatori possono essere consultati tramite Google Maps (link esterno).",
     "moreReviews": "Vedi altre recensioni su Google Maps",
-    "items": [
-      {
-        "name": "Zhang Ming",
-        "date": "maggio 2026",
-        "rating": 5,
-        "text": "Il Ponte Erasmo è stato il momento clou del nostro viaggio a Rotterdam! L'architettura del ponte è incredibile e il pilone bianco è davvero imponente. La vista sullo skyline dal ponte era mozzafiato: vale assolutamente una visita!"
-      },
-      {
-        "name": "Li Meiling",
-        "date": "aprile 2026",
-        "rating": 5,
-        "text": "Attraversare il ponte a piedi è stata un'esperienza fantastica. Si vedono 360 gradi di Rotterdam. L'illuminazione serale era particolarmente bella: abbiamo scattato tantissime foto!"
-      },
-      {
-        "name": "Wang Jianguo",
-        "date": "marzo 2026",
-        "rating": 5,
-        "text": "Il design architettonico di questo ponte è stupendo. La distribuzione asimmetrica dei cavi è davvero unica. Ottima posizione, molto vicino alla stazione centrale: trasporti super comodi."
-      },
-      {
-        "name": "Chen Xiaowen",
-        "date": "febbraio 2026",
-        "rating": 5,
-        "text": "Tra tutti i monumenti di Rotterdam, il Ponte Erasmo è sicuramente nella top 3. Molto tranquillo al mattino presto, perfetto per le foto. Anche lo spettacolo di luci notturno è imperdibile!"
-      }
-    ]
+    "items": []
   },
   "mapSection": {
     "title": "Posizione e itinerario",
@@ -335,7 +310,7 @@
       },
       {
         "q": "Come si raggiunge il Ponte Erasmo dalla stazione centrale di Rotterdam?",
-        "a": "Cammina per circa 15-20 minuti attraverso il Willemsbrug, prendi il tram 20, 23 o 25, oppure usa la metropolitana fino a Wilhelminaplein, a 5 minuti a piedi."
+        "a": "Cammina circa 15-20 minuti da Rotterdam Centraal fino al ponte, o prendi il tram 20; usa la metropolitana fino a Wilhelminaplein, a 5 minuti a piedi. Controlla RET per le linee attuali."
       }
     ]
   },
@@ -352,7 +327,7 @@
   },
   "officialManagement": {
     "title": "Informazioni sul Ponte Erasmo",
-    "text": "Il Ponte Erasmo è un iconico ponte basculante situato a Rotterdam, nei Paesi Bassi. Il ponte è stato progettato da Ben van Berkel e inaugurato nel 1996.\n\nQuesto ponte presenta un'architettura unica con un imponente pilone bianco alto 139 metri. È uno dei simboli più riconoscibili di Rotterdam e un'attrazione turistica molto popolare."
+    "text": "Il Ponte Erasmo è un iconico ponte a stralli situato a Rotterdam, nei Paesi Bassi. Il ponte è stato progettato da Ben van Berkel e inaugurato nel 1996.\n\nQuesto ponte presenta un'architettura unica con un imponente pilone bianco alto 139 metri. È uno dei simboli più riconoscibili di Rotterdam e un'attrazione turistica molto popolare."
   },
   "recommendations": {
     "title": "",
@@ -444,7 +419,7 @@
     },
     "parking": {
       "title": "Parcheggio",
-      "desc": "Le auto non possono salire sul ponte; si parcheggia nelle zone a pagamento circostanti. Ci sono parcheggi a pagamento in strada e autorimesse in centro e intorno a Kop van Zuid. I parcheggi scambiatori (P+R) alla periferia sono di solito più economici e collegano al centro con tram o metropolitana. Molte autorimesse offrono colonnine per la ricarica elettrica."
+      "desc": "Le auto possono percorrere il ponte (non è possibile parcheggiare sul piano); si parcheggia nelle zone a pagamento circostanti. Ci sono parcheggi a pagamento in strada e autorimesse in centro e intorno a Kop van Zuid. I parcheggi scambiatori (P+R) alla periferia sono di solito più economici e collegano al centro con tram o metropolitana. Molte autorimesse offrono colonnine per la ricarica elettrica."
     },
     "dining": {
       "title": "Ristoranti e bar",

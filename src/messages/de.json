@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Erasmusbrücke Rotterdam: Sehenswürdigkeiten, Parken & Tipps",
-    "description": "Besuchen Sie das Wahrzeichen von Rotterdam! Alle Infos zur Erasmusbrücke Erasmusbrug („De Zwaan“): Parken, Anreise mit Tram & Metro, Brückenöffnungen für Schiffe, Fotospots und die besten Sehenswürdigkeiten in der Nähe – Markthal, Kubuswoningen, Euromast & Kop van Zuid."
+    "title": "Erasmusbrücke Rotterdam | Sehenswürdigkeiten & Tipps",
+    "description": "Entdecken Sie die Erasmusbrücke in Rotterdam. Tipps zu Anreise, Fotospots, Architektur und Sehenswürdigkeiten rund um die berühmte Brücke."
   },
   "header": {
     "home": "Startseite",
@@ -12,15 +12,15 @@
   },
   "hero": {
     "title": "Erasmusbrücke (Rotterdam)",
-    "subtitle": "Rotterdams Wahrzeichen: die Basculebrücke Erasmusbrug – genießen Sie den einzigartigen Blick auf die Maas",
-    "rating": "4,7(16.598)",
-    "reviewCount": "16.598 Bewertungen",
-    "type": "Basculebrücke · Rotterdam Must-See",
+    "subtitle": "Rotterdams Wahrzeichen: die Schrägseilbrücke Erasmusbrug – genießen Sie den einzigartigen Blick auf die Maas",
+    "rating": "4,7(16.730)",
+    "reviewCount": "16.730 Bewertungen",
+    "type": "Schrägseilbrücke · Rotterdam Must-See",
     "openMaps": "Standort anzeigen"
   },
   "intro": {
     "title": "Die Erasmusbrug entdecken",
-    "description": "Die Erasmusbrug (Erasmusbrücke) ist eine ikonische Basculebrücke in Rotterdam, Niederlande. Sie ist berühmt für ihre einzigartige Architektur und zählt zu den bekanntesten Wahrzeichen Rotterdams.\n\nDie Brücke überspannt die Nieuwe Maas und verbindet den Norden mit dem Süden der Stadt. Mit ihrem imposanten weißen Pylon und der asymmetrischen Seilanordnung ist die Erasmusbrug ein Meisterwerk moderner Ingenieurskunst.\n\nOb Sie zu Fuß über die Brücke gehen, den Sonnenuntergang vom Ufer aus bewundern oder die Brücke von einem Ausflugsboot aus betrachten – die Erasmusbrug bietet Ihnen ein unvergessliches Erlebnis. Die Brücke ist außerdem ein beliebter Schauplatz für Veranstaltungen wie den Rotterdam-Marathon.",
+    "description": "Die Erasmusbrug (Erasmusbrücke) ist eine ikonische Schrägseilbrücke in Rotterdam, Niederlande. Sie ist berühmt für ihre einzigartige Architektur und zählt zu den bekanntesten Wahrzeichen Rotterdams.\n\nDie Brücke überspannt die Nieuwe Maas und verbindet den Norden mit dem Süden der Stadt. Mit ihrem imposanten weißen Pylon und der asymmetrischen Seilanordnung ist die Erasmusbrug ein Meisterwerk moderner Ingenieurskunst.\n\nOb Sie zu Fuß über die Brücke gehen, den Sonnenuntergang vom Ufer aus bewundern oder die Brücke von einem Ausflugsboot aus betrachten – die Erasmusbrug bietet Ihnen ein unvergessliches Erlebnis. Die Brücke ist außerdem ein beliebter Schauplatz für Veranstaltungen wie den Rotterdam-Marathon.",
     "entityText": "Willkommen bei der Erasmusbrug, in Rotterdam weithin als „De Zwaan“ (Der Schwan) bekannt – die ikonische moderne Brücke in Rotterdam, Zuid-Holland, Niederlande. Dieses Wahrzeichen ist ein zentraler Anlaufpunkt für Reisende, die die Stadt und ihr Hafenviertel erkunden möchten.",
     "nearbyText": "Bei einem Besuch der Erasmusbrug lassen sich die umliegenden historischen Wahrzeichen und Sehenswürdigkeiten wie der Euromast und die SS Rotterdam bequem erkunden.",
     "visitGuide": {
@@ -48,7 +48,7 @@
       {
         "id": "history",
         "title": "Geschichte der Brücke",
-        "content": "Die Erasmusbrug wurde vom renommierten Architekten Ben van Berkel von UNStudio entworfen. Die Bauarbeiten begannen 1986, und die Brücke wurde 1996 offiziell von Königin Beatrix eröffnet.\n\nDie Brücke ist nach Desiderius Erasmus benannt, dem berühmten Humanisten und Theologen des 15. Jahrhunderts. Mit einer Länge von 802 Metern und einer Breite von 33 Metern ist sie ein beeindruckendes Bauwerk, das die Skyline von Rotterdam nachhaltig verändert hat."
+        "content": "Die Erasmusbrug wurde vom renommierten Architekten Ben van Berkel von UNStudio entworfen. Die Bauarbeiten begannen 1993, und die Brücke wurde am 4. September 1996 offiziell von Königin Beatrix eröffnet.\n\nDie Brücke ist nach Desiderius Erasmus benannt, dem berühmten Humanisten und Theologen des 15. Jahrhunderts. Mit einer Länge von 802 Metern und einer Breite von 33 Metern ist sie ein beeindruckendes Bauwerk, das die Skyline von Rotterdam nachhaltig verändert hat.\n\n2026 feierte die Erasmusbrug 30 Jahre seit ihrer Eröffnung 1996. Die Stadt Rotterdam betonte, wie die Brücke die Verbindung und Entwicklung des Stadtteils Kop van Zuid am Südufer der Maas gefördert hat."
       },
       {
         "id": "features",
@@ -72,7 +72,7 @@
     "officialName": "Offizieller Name",
     "officialNameValue": "Erasmusbrug",
     "type": "Brückentyp",
-    "typeValue": "Basculebrücke, Rotterdam Must-See, Attraktion in Zuid-Holland",
+    "typeValue": "Schrägseilbrücke, Rotterdam Must-See, Attraktion in Zuid-Holland",
     "country": "Land",
     "countryValue": "Niederlande",
     "city": "Stadt",
@@ -104,17 +104,17 @@
   "transport": {
     "title": "Anreise",
     "fromCenter": "Vom Hauptbahnhof Rotterdam",
-    "fromCenterDesc": "Zu Fuß ca. 15–20 Minuten über die Willemsbrug oder mit der Tram 20 bis Kop van Zuid. Die Erasmusbrug liegt in Gehweite vom Bahnhof.",
+    "fromCenterDesc": "Zu Fuß ca. 15–20 Minuten vom Rotterdam Centraal zur Brücke, oder mit der Tram 20 Richtung Kop van Zuid. Die Erasmusbrug liegt in Gehweite vom Bahnhof.",
     "fromStation": "Aus umliegenden Städten",
     "fromStationDesc": "Mit dem Zug von Den Haag, Amsterdam usw. nach Rotterdam Centraal, dann zu Fuß oder mit der Tram weiter.",
     "fromAirport": "Vom Flughafen Rotterdam The Hague",
     "fromAirportDesc": "Mit dem Bus zum Hauptbahnhof Rotterdam, dann Tram 20 oder 15 Minuten zu Fuß bis zur Brücke.",
     "publicTransport": "Öffentliche Verkehrsmittel",
-    "publicTransportDesc": "Die Trams 20, 23 und 25 halten in der Nähe der Erasmusbrug. Die Metrostation Wilhelminaplein liegt 5 Minuten zu Fuß entfernt.",
+    "publicTransportDesc": "Tram 20 und die Metrolinien D/E halten in der Nähe der Erasmusbrug; die Metrostation Wilhelminaplein liegt 5 Minuten zu Fuß entfernt. Aktuelle Linien bei RET prüfen.",
     "walking": "Zu Fuß oder mit dem Fahrrad",
     "walkingDesc": "Die Brücke ist hervorragend zu Fuß und mit dem Rad erreichbar. Auf der Brücke gibt es separate Radwege.",
     "driving": "Mit dem Auto & Parken",
-    "drivingDesc": "Das Parken in der Umgebung ist kostenpflichtig. P+R-Standorte bieten günstigere Alternativen. Die Brücke selbst ist für Autos nicht befahrbar."
+    "drivingDesc": "Die Brücke ist für Autos, Bahnen, Radfahrer und Fußgänger befahrbar. Das Parken in der Umgebung ist kostenpflichtig; auf dem Brückendeck selbst kann man nicht parken."
   },
   "route": {
     "title": "Empfohlene Besuchsroute",
@@ -161,7 +161,7 @@
   },
   "gallery": {
     "title": "Fotogalerie",
-    "subtitle": "Erasmusbrug – Rotterdams ikonische Basculebrücke",
+    "subtitle": "Erasmusbrug – Rotterdams ikonische Schrägseilbrücke",
     "captions": [
       "Brückenansicht 1",
       "Brückenansicht 2",
@@ -185,34 +185,9 @@
   },
   "reviews": {
     "title": "Besucherbewertungen",
-    "declaration": "Besucherfeedback können Sie über Google Maps einsehen (externer Link).",
+    "declaration": "Google: 4,7/16.730 (geprüft Oktober 2026). Besucherfeedback können Sie über Google Maps einsehen (externer Link).",
     "moreReviews": "Weitere Bewertungen auf Google Maps ansehen",
-    "items": [
-      {
-        "name": "Zhang Ming",
-        "date": "Mai 2026",
-        "rating": 5,
-        "text": "Die Erasmusbrug war das Highlight unseres Rotterdam-Trips! Die Architektur der Brücke ist unglaublich, und der weiße Pylon ist beeindruckend. Der Blick auf die Skyline von der Brücke aus war atemberaubend – ein Besuch lohnt sich absolut!"
-      },
-      {
-        "name": "Li Meiling",
-        "date": "April 2026",
-        "rating": 5,
-        "text": "Über die Brücke zu laufen war ein großartiges Erlebnis. Man hat einen 360-Grad-Blick über Rotterdam. Besonders schön war die abendliche Lichtstimmung – wir haben so viele Fotos gemacht!"
-      },
-      {
-        "name": "Wang Jianguo",
-        "date": "März 2026",
-        "rating": 5,
-        "text": "Das architektonische Design dieser Brücke ist beeindruckend. Die asymmetrische Seilanordnung ist wirklich einzigartig. Tolle Lage, ganz in der Nähe des Hauptbahnhofs – super bequem zu erreichen."
-      },
-      {
-        "name": "Chen Xiaowen",
-        "date": "Februar 2026",
-        "rating": 5,
-        "text": "Unter allen Wahrzeichen Rotterdams gehört die Erasmusbrug definitiv zu den Top 3. Am frühen Morgen ist es sehr ruhig, perfekt zum Fotografieren. Auch die Lichtshow am Abend ist ein Muss!"
-      }
-    ]
+    "items": []
   },
   "mapSection": {
     "title": "Lage & Route",
@@ -327,7 +302,7 @@
       },
       {
         "q": "Wie lang ist die Erasmusbrücke?",
-        "a": "Die Brücke ist insgesamt rund 802 Meter lang und besitzt einen 139 Meter hohen weißen Pylon. Der mittlere Teil ist eine Basculebrücke, die angehoben wird, um hohe Schiffe durchzulassen."
+        "a": "Die Brücke ist insgesamt rund 802 Meter lang und besitzt einen 139 Meter hohen weißen Pylon. Der mittlere Teil ist eine Hubbrücke, die angehoben wird, um hohe Schiffe durchzulassen."
       },
       {
         "q": "Was gibt es in der Nähe der Erasmusbrücke zu sehen?",
@@ -335,7 +310,7 @@
       },
       {
         "q": "Wie komme ich vom Hauptbahnhof Rotterdam zur Erasmusbrücke?",
-        "a": "Gehen Sie ca. 15–20 Minuten über die Willemsbrug, nehmen Sie die Tram 20, 23 oder 25 oder die Metro bis Wilhelminaplein und laufen Sie von dort etwa 5 Minuten."
+        "a": "Gehen Sie ca. 15–20 Minuten vom Rotterdam Centraal zur Brücke, oder nehmen Sie die Tram 20; mit der Metro bis Wilhelminaplein und von dort etwa 5 Minuten. Aktuelle Linien bei RET prüfen."
       }
     ]
   },
@@ -352,7 +327,7 @@
   },
   "officialManagement": {
     "title": "Über die Erasmusbrug",
-    "text": "Die Erasmusbrug ist eine ikonische Basculebrücke in Rotterdam, Niederlande. Die Brücke wurde von Ben van Berkel entworfen und 1996 eröffnet.\n\nDiese Brücke besticht durch ihre einzigartige Architektur mit einem imposanten weißen Pylon von 139 Metern Höhe. Sie zählt zu den bekanntesten Wahrzeichen Rotterdams und ist eine beliebte Touristenattraktion."
+    "text": "Die Erasmusbrug ist eine ikonische Schrägseilbrücke in Rotterdam, Niederlande. Die Brücke wurde von Ben van Berkel entworfen und 1996 eröffnet.\n\nDiese Brücke besticht durch ihre einzigartige Architektur mit einem imposanten weißen Pylon von 139 Metern Höhe. Sie zählt zu den bekanntesten Wahrzeichen Rotterdams und ist eine beliebte Touristenattraktion."
   },
   "recommendations": {
     "title": "",
@@ -444,7 +419,7 @@
     },
     "parking": {
       "title": "Parken",
-      "desc": "Die Brücke selbst ist für Autos gesperrt; geparkt wird in den umliegenden gebührenpflichtigen Zonen. Zur Auswahl stehen gebührenpflichtige Straßenparkplätze und Parkhäuser im Zentrum und rund um Kop van Zuid. P+R-Anlagen am Stadtrand sind meist günstiger und per Straßenbahn oder U-Bahn angebunden. In vielen Parkhäusern kann man Elektroautos laden."
+      "desc": "Die Brücke ist für Autos befahrbar (kein Parken auf dem Deck); geparkt wird in den umliegenden gebührenpflichtigen Zonen. Zur Auswahl stehen gebührenpflichtige Straßenparkplätze und Parkhäuser im Zentrum und rund um Kop van Zuid. P+R-Anlagen am Stadtrand sind meist günstiger und per Straßenbahn oder U-Bahn angebunden. In vielen Parkhäusern kann man Elektroautos laden."
     },
     "dining": {
       "title": "Restaurants & Cafés",

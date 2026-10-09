@@ -13,14 +13,14 @@
   "hero": {
     "title": "Erasmusbrug",
     "subtitle": "鹿特丹地标 - 欣赏马斯基夫河的壮丽景色",
-    "rating": "4.7(16,132)",
-    "reviewCount": "16,132 条评价",
-    "type": "吊桥 · 鹿特丹必游",
+    "rating": "4.7(16,730)",
+    "reviewCount": "16,730 条评价",
+    "type": "斜拉桥 · 鹿特丹必游",
     "openMaps": "查看位置"
   },
   "intro": {
     "title": "探索 Erasmusbrug",
-    "description": "Erasmusbrug（伊拉斯谟桥）是位于荷兰鹿特丹市的一座标志性吊桥。这座桥以其独特的建筑风格而闻名，是鹿特丹最易识别的象征之一。\n\n大桥横跨马斯基夫河，连接城市的北部和南部。其引人注目的白色桥塔和不对称的缆索分布使 Erasmusbrug 成为现代工程艺术的杰作。\n\n无论您是步行过桥欣赏鹿特丹天际线，还是在岸边观赏日落，亦或是从观光船上欣赏大桥，Erasmusbrug 都能为您提供难忘的体验。这座桥也是鹿特丹马拉松等活动的热门地点。",
+    "description": "Erasmusbrug（伊拉斯谟桥）是位于荷兰鹿特丹市的一座标志性斜拉桥。这座桥以其独特的建筑风格而闻名，是鹿特丹最易识别的象征之一。\n\n大桥横跨马斯基夫河，连接城市的北部和南部。其引人注目的白色桥塔和不对称的缆索分布使 Erasmusbrug 成为现代工程艺术的杰作。\n\n无论您是步行过桥欣赏鹿特丹天际线，还是在岸边观赏日落，亦或是从观光船上欣赏大桥，Erasmusbrug 都能为您提供难忘的体验。这座桥也是鹿特丹马拉松等活动的热门地点。",
     "entityText": "欢迎来到 Erasmusbrug——荷兰南荷兰省鹿特丹这座闻名遐迩的标志性现代大桥，因其优雅的白色桥塔常被昵称为「天鹅桥」。这里是游客探索城市与滨水区的重要地标与必经之处。",
     "nearbyText": "游览 Erasmusbrug 时，您可以轻松前往周边历史地标与景点，包括欧洲桅杆 Euromast 与 SS Rotterdam 邮轮。",
     "visitGuide": {
@@ -48,7 +48,7 @@
       {
         "id": "history",
         "title": "桥梁历史",
-        "content": "Erasmusbrug 由著名建筑师 Ben van Berkel（UNStudio）设计。建设始于 1986 年，大桥于 1996 年由贝娅特丽克丝女王正式揭幕。\n\n这座桥以 15 世纪著名的人文主义者和神学家伊拉斯谟（Desiderius Erasmus）命名。大桥全长 802 米，宽 33 米，是一个令人印象深刻的建筑作品，显著改变了鹿特丹的天际线。"
+        "content": "Erasmusbrug 由著名建筑师 Ben van Berkel（UNStudio）设计。建设始于 1993 年，大桥于 1996 年 9 月 4 日由贝娅特丽克丝女王正式揭幕。\n\n这座桥以 15 世纪著名的人文主义者和神学家伊拉斯谟（Desiderius Erasmus）命名。大桥全长 802 米，宽 33 米，是一个令人印象深刻的建筑作品，显著改变了鹿特丹的天际线。"
       },
       {
         "id": "features",
@@ -72,7 +72,7 @@
     "officialName": "正式名称",
     "officialNameValue": "Erasmusbrug（伊拉斯谟桥）",
     "type": "景点类型",
-    "typeValue": "吊桥、鹿特丹必游、南荷兰省景点",
+    "typeValue": "斜拉桥、鹿特丹必游、南荷兰省景点",
     "country": "国家",
     "countryValue": "荷兰",
     "city": "城市",
@@ -110,11 +110,11 @@
     "fromAirport": "从鹿特丹海牙机场出发",
     "fromAirportDesc": "乘坐巴士前往鹿特丹中央车站，然后乘坐电车 20 路或步行 15 分钟到达大桥。",
     "publicTransport": "公共交通",
-    "publicTransportDesc": "电车 20、23 和 25 路在 Erasmusbrug 附近停靠。Wilhelminaplein 地铁站距离步行 5 分钟。",
+    "publicTransportDesc": "电车 20 路与 D/E 地铁线在 Erasmusbrug 附近停靠；Wilhelminaplein 地铁站步行约 5 分钟。最新线路请查询 RET。",
     "walking": "步行或骑行",
     "walkingDesc": "大桥非常适合步行或骑行到达。桥上有专门的自行车道。",
     "driving": "自驾与停车",
-    "drivingDesc": "周边停车需要付费。P+R 地点提供更便宜的选择。大桥本身不允许汽车通行。"
+    "drivingDesc": "大桥可供汽车、有轨电车、自行车与行人通行。周边停车需要付费，但桥面上不能停车。"
   },
   "route": {
     "title": "推荐游览路线",
@@ -161,7 +161,7 @@
   },
   "gallery": {
     "title": "精彩照片",
-    "subtitle": "Erasmusbrug - 鹿特丹标志性吊桥",
+    "subtitle": "Erasmusbrug - 鹿特丹标志性斜拉桥",
     "captions": [
       "桥梁景色 1",
       "桥梁景色 2",
@@ -185,34 +185,9 @@
   },
   "reviews": {
     "title": "游客评价",
-    "declaration": "评价信息可透过 Google Maps 查看（外部链接）。",
+    "declaration": "Google：4.7/16,730（2026 年 10 月核对）。评价信息可透过 Google Maps 查看（外部链接）。",
     "moreReviews": "在 Google Maps 查看更多评价",
-    "items": [
-      {
-        "name": "张明（Zhang Ming）",
-        "date": "2026年5月",
-        "rating": 5,
-        "text": "Erasmusbrug 是我们鹿特丹之行的最爱！大桥建筑非常独特，白色桥塔令人印象深刻。从桥上欣赏的天际线景色美得令人窒息，绝对值得一来！"
-      },
-      {
-        "name": "李美玲（Li Meiling）",
-        "date": "2026年4月",
-        "rating": 5,
-        "text": "步行过桥的体验非常棒。可以 360 度欣赏鹿特丹的景色。傍晚时分的灯光秀特别美丽，我们拍摄了大量照片！"
-      },
-      {
-        "name": "王建国（Wang Jianguo）",
-        "date": "2026年3月",
-        "rating": 5,
-        "text": "这座桥的建筑设计令人惊叹。不对称的缆索分布非常独特。地理位置优越，距离中央车站很近，交通非常方便。"
-      },
-      {
-        "name": "陈晓雯（Chen Xiaowen）",
-        "date": "2026年2月",
-        "rating": 5,
-        "text": "在鹿特丹的所有地标中，Erasmusbrug 绝对是前三。清晨时分特别宁静，适合摄影。夜晚的灯光秀也非常值得一看！"
-      }
-    ]
+    "items": []
   },
   "mapSection": {
     "title": "交通指南",
@@ -303,7 +278,7 @@
   },
   "officialManagement": {
     "title": "关于 Erasmusbrug",
-    "text": "Erasmusbrug（伊拉斯谟桥）是位于荷兰鹿特丹市的一座标志性吊桥。该桥由 Ben van Berkel 设计，于 1996 年开放。\n\n这座桥拥有独特的建筑风格，拥有 139 米高的标志性白色桥塔。它是鹿特丹最易识别的象征之一，也是热门的旅游景点。"
+    "text": "Erasmusbrug（伊拉斯谟桥）是位于荷兰鹿特丹市的一座标志性斜拉桥。该桥由 Ben van Berkel 设计，于 1996 年开放。\n\n这座桥拥有独特的建筑风格，拥有 139 米高的标志性白色桥塔。它是鹿特丹最易识别的象征之一，也是热门的旅游景点。"
   },
   "faq": {
     "title": "伊拉斯谟桥常见问题",
@@ -335,7 +310,7 @@
       },
       {
         "q": "从鹿特丹中央车站怎么去伊拉斯谟桥？",
-        "a": "经威廉姆斯桥步行约 15–20 分钟，或乘 20、23、25 路电车；乘地铁到 Wilhelminaplein 站后步行约 5 分钟。"
+        "a": "从鹿特丹中央车站步行约 15–20 分钟到大桥，或乘电车 20 路；乘地铁到 Wilhelminaplein 站后步行约 5 分钟。"
       }
     ]
   },
@@ -444,7 +419,7 @@
     },
     "parking": {
       "title": "停车",
-      "desc": "车辆不能驶上桥体，需停放在周边收费区域。市中心与科普范祖伊德一带设有路边收费停车位和多层停车场；城市边缘的 P+R（停车换乘）停车场通常更便宜，可换乘电车或地铁进入市中心。许多停车场配有电动车充电桩。"
+      "desc": "车辆可以驶上桥体通行（但桥面上不能停车），需停放在周边收费区域。市中心与科普范祖伊德一带设有路边收费停车位和多层停车场；城市边缘的 P+R（停车换乘）停车场通常更便宜，可换乘电车或地铁进入市中心。许多停车场配有电动车充电桩。"
     },
     "dining": {
       "title": "餐饮与咖啡",

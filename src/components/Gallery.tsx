@@ -4,21 +4,21 @@ import { useTranslations, useMessages } from 'next-intl';
 import { useState, useCallback } from 'react';
 
 const photos = [
-  { src: '/gallery/erasmusbrug-1.jpg', alt: 'Erasmusbrug 照片 1' },
-  { src: '/gallery/erasmusbrug-2.jpg', alt: 'Erasmusbrug 照片 2' },
-  { src: '/gallery/erasmusbrug-3.jpg', alt: 'Erasmusbrug 照片 3' },
-  { src: '/gallery/erasmusbrug-4.jpg', alt: 'Erasmusbrug 照片 4' },
-  { src: '/gallery/erasmusbrug-5.jpg', alt: 'Erasmusbrug 照片 5' },
-  { src: '/gallery/erasmusbrug-6.jpg', alt: 'Erasmusbrug 照片 6' },
-  { src: '/gallery/erasmusbrug-7.jpg', alt: 'Erasmusbrug 照片 7' },
-  { src: '/gallery/erasmusbrug-8.jpg', alt: 'Erasmusbrug 照片 8' },
-  { src: '/gallery/erasmusbrug-9.jpg', alt: 'Erasmusbrug 照片 9' },
-  { src: '/gallery/erasmusbrug-10.jpg', alt: 'Erasmusbrug 照片 10' },
-  { src: '/gallery/erasmusbrug-11.jpg', alt: 'Erasmusbrug 照片 11' },
-  { src: '/gallery/erasmusbrug-12.jpg', alt: 'Erasmusbrug 照片 12' },
-  { src: '/gallery/erasmusbrug-13.jpg', alt: 'Erasmusbrug 照片 13' },
-  { src: '/gallery/erasmusbrug-14.jpg', alt: 'Erasmusbrug 照片 14' },
-  { src: '/gallery/erasmusbrug-15.jpg', alt: 'Erasmusbrug 照片 15' },
+  { src: '/gallery/erasmusbrug-1.jpg', alt: 'Erasmusbrug cable-stayed bridge and Rotterdam skyline at sunset' },
+  { src: '/gallery/erasmusbrug-2.jpg', alt: 'Erasmus Bridge white pylon over the Nieuwe Maas river' },
+  { src: '/gallery/erasmusbrug-3.jpg', alt: 'Erasmusbrug illuminated at night with light trails' },
+  { src: '/gallery/erasmusbrug-4.jpg', alt: 'View of Erasmusbrug from the north bank of Rotterdam' },
+  { src: '/gallery/erasmusbrug-5.jpg', alt: 'Close-up of the asymmetric cable arrangement on the Erasmusbrug pylon' },
+  { src: '/gallery/erasmusbrug-6.jpg', alt: 'Erasmusbrug and the Nieuwe Maas river seen from Kop van Zuid' },
+  { src: '/gallery/erasmusbrug-7.jpg', alt: 'Pedestrians and cyclists crossing the Erasmusbrug' },
+  { src: '/gallery/erasmusbrug-8.jpg', alt: 'Erasmusbrug reflection in the water at dusk' },
+  { src: '/gallery/erasmusbrug-9.jpg', alt: 'The Swan silhouette of Erasmusbrug viewed from the water' },
+  { src: '/gallery/erasmusbrug-10.jpg', alt: 'Erasmusbrug connecting Rotterdam city centre and Kop van Zuid' },
+  { src: '/gallery/erasmusbrug-11.jpg', alt: 'Aerial view of Erasmusbrug and the Maas river skyline' },
+  { src: '/gallery/erasmusbrug-12.jpg', alt: 'Erasmusbrug at golden hour with warm light' },
+  { src: '/gallery/erasmusbrug-13.jpg', alt: 'The 139-metre white pylon of Erasmusbrug' },
+  { src: '/gallery/erasmusbrug-14.jpg', alt: 'Erasmusbrug and the Euromast in the distance' },
+  { src: '/gallery/erasmusbrug-15.jpg', alt: 'Erasmusbrug lit up at blue hour over Rotterdam' },
 ];
 
 export default function Gallery() {

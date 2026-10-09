@@ -12,15 +12,15 @@
   },
   "hero": {
     "title": "Pont Érasme (Rotterdam)",
-    "subtitle": "Pont basculant emblématique de Rotterdam – Profitez d'une vue imprenable sur la Meuse",
-    "rating": "4,7(16 598)",
-    "reviewCount": "16 598 avis",
-    "type": "Pont basculant · Incontournable à Rotterdam",
+    "subtitle": "Pont à haubans emblématique de Rotterdam – Profitez d'une vue imprenable sur la Meuse",
+    "rating": "4,7(16 730)",
+    "reviewCount": "16 730 avis",
+    "type": "Pont à haubans · Incontournable à Rotterdam",
     "openMaps": "Voir l'emplacement"
   },
   "intro": {
     "title": "Découvrez le Pont Érasme",
-    "description": "Le Pont Érasme (Erasmusbrug) est un pont basculant emblématique situé à Rotterdam, aux Pays-Bas. Ce pont est réputé pour son architecture unique et constitue l'un des symboles les plus reconnaissables de Rotterdam.\n\nLe pont enjambe la Nieuwe Maas et relie le nord et le sud de la ville. Avec son pylône blanc imposant et sa répartition asymétrique des câbles, le Pont Érasme est un chef-d'œuvre du génie moderne.\n\nQue vous traversiez le pont à pied, admiriez le coucher de soleil depuis la rive ou observiez le pont depuis un bateau d'excursion, le Pont Érasme vous offre une expérience inoubliable. Le pont est également un lieu prisé pour des événements tels que le Marathon de Rotterdam.",
+    "description": "Le Pont Érasme (Erasmusbrug) est un pont à haubans emblématique situé à Rotterdam, aux Pays-Bas. Ce pont est réputé pour son architecture unique et constitue l'un des symboles les plus reconnaissables de Rotterdam.\n\nLe pont enjambe la Nieuwe Maas et relie le nord et le sud de la ville. Avec son pylône blanc imposant et sa répartition asymétrique des câbles, le Pont Érasme est un chef-d'œuvre du génie moderne.\n\nQue vous traversiez le pont à pied, admiriez le coucher de soleil depuis la rive ou observiez le pont depuis un bateau d'excursion, le Pont Érasme vous offre une expérience inoubliable. Le pont est également un lieu prisé pour des événements tels que le Marathon de Rotterdam.",
     "entityText": "Bienvenue au Pont Érasme, largement connu sous le nom de « Le Cygne », le pont moderne emblématique de Rotterdam, en Hollande-Méridionale (Pays-Bas). Ce monument est un lieu central pour les voyageurs qui explorent la ville et ses quais.",
     "nearbyText": "Lors de votre visite du Pont Érasme, vous pourrez facilement explorer les monuments historiques et sites d'intérêt environnants, notamment l'Euromast et le SS Rotterdam.",
     "visitGuide": {
@@ -48,7 +48,7 @@
       {
         "id": "history",
         "title": "Histoire du pont",
-        "content": "Le Pont Érasme a été conçu par le célèbre architecte Ben van Berkel d'UNStudio. Les travaux ont commencé en 1986 et le pont a été officiellement inauguré en 1996 par la reine Beatrix.\n\nLe pont porte le nom de Érasme (Desiderius Erasmus), célèbre humaniste et théologien du XVe siècle. Avec ses 802 mètres de long et 33 mètres de large, c'est une structure impressionnante qui a considérablement modifié la skyline de Rotterdam."
+        "content": "Le Pont Érasme a été conçu par le célèbre architecte Ben van Berkel d'UNStudio. Les travaux ont commencé en 1993 et le pont a été officiellement inauguré le 4 septembre 1996 par la reine Beatrix.\n\nLe pont porte le nom de Érasme (Desiderius Erasmus), célèbre humaniste et théologien du XVe siècle. Avec ses 802 mètres de long et 33 mètres de large, c'est une structure impressionnante qui a considérablement modifié la skyline de Rotterdam."
       },
       {
         "id": "features",
@@ -72,7 +72,7 @@
     "officialName": "Nom officiel",
     "officialNameValue": "Erasmusbrug",
     "type": "Type de pont",
-    "typeValue": "Pont basculant, incontournable à Rotterdam, attraction de Hollande-Méridionale",
+    "typeValue": "Pont à haubans, incontournable à Rotterdam, attraction de Hollande-Méridionale",
     "country": "Pays",
     "countryValue": "Pays-Bas",
     "city": "Ville",
@@ -104,17 +104,17 @@
   "transport": {
     "title": "Comment s'y rendre",
     "fromCenter": "Depuis la gare centrale de Rotterdam",
-    "fromCenterDesc": "Marchez environ 15 à 20 minutes via le Willemsbrug ou prenez le tram 20 jusqu'à Kop van Zuid. Le Pont Érasme est à distance de marche de la gare.",
+    "fromCenterDesc": "Marchez environ 15 à 20 minutes de Rotterdam Centraal jusqu'au pont, ou prenez le tram 20 vers Kop van Zuid. Le Pont Érasme est à distance de marche de la gare.",
     "fromStation": "Depuis les villes environnantes",
     "fromStationDesc": "Prenez le train jusqu'à la gare centrale de Rotterdam depuis La Haye, Amsterdam, etc., puis marchez ou prenez le tram.",
     "fromAirport": "Depuis l'aéroport de Rotterdam La Haye",
     "fromAirportDesc": "Prenez le bus jusqu'à la gare centrale de Rotterdam, puis le tram 20 ou marchez 15 minutes jusqu'au pont.",
     "publicTransport": "Transports en commun",
-    "publicTransportDesc": "Les trams 20, 23 et 25 s'arrêtent près du Pont Érasme. La station de métro Wilhelminaplein est à 5 minutes à pied.",
+    "publicTransportDesc": "Le tram 20 et les lignes de métro D/E s'arrêtent près du Pont Érasme ; la station de métro Wilhelminaplein est à 5 minutes à pied. Consultez RET pour les lignes actuelles.",
     "walking": "À pied ou à vélo",
     "walkingDesc": "Le pont est très accessible à pied ou à vélo. Des pistes cyclables séparées traversent le pont.",
     "driving": "En voiture & stationnement",
-    "drivingDesc": "Le stationnement dans le quartier est payant. Les parkings P+R offrent des options moins chères. Le pont lui-même n'est pas accessible aux voitures."
+    "drivingDesc": "Le pont est ouvert aux voitures, aux trams, aux cyclistes et aux piétons. Le stationnement dans le quartier est payant ; on ne peut pas se garer sur le tablier du pont."
   },
   "route": {
     "title": "Itinéraire de visite recommandé",
@@ -161,7 +161,7 @@
   },
   "gallery": {
     "title": "Galerie photos",
-    "subtitle": "Pont Érasme – Pont basculant emblématique de Rotterdam",
+    "subtitle": "Pont Érasme – Pont à haubans emblématique de Rotterdam",
     "captions": [
       "Vue du pont 1",
       "Vue du pont 2",
@@ -185,34 +185,9 @@
   },
   "reviews": {
     "title": "Avis des visiteurs",
-    "declaration": "Les avis des visiteurs sont consultables via Google Maps (lien externe).",
+    "declaration": "Google : 4,7/16 730 (vérifié en octobre 2026). Les avis des visiteurs sont consultables via Google Maps (lien externe).",
     "moreReviews": "Voir plus d'avis sur Google Maps",
-    "items": [
-      {
-        "name": "Zhang Ming",
-        "date": "mai 2026",
-        "rating": 5,
-        "text": "Le Pont Érasme a été le point fort de notre voyage à Rotterdam ! L'architecture du pont est incroyable et le pylône blanc est très impressionnant. La vue sur la skyline depuis le pont était à couper le souffle – cela vaut vraiment le détour !"
-      },
-      {
-        "name": "Li Meiling",
-        "date": "avril 2026",
-        "rating": 5,
-        "text": "Traverser le pont à pied a été une expérience extraordinaire. On y voit Rotterdam à 360 degrés. L'illumination du soir était particulièrement belle – nous avons pris énormément de photos !"
-      },
-      {
-        "name": "Wang Jianguo",
-        "date": "mars 2026",
-        "rating": 5,
-        "text": "La conception architecturale de ce pont est superbe. La répartition asymétrique des câbles est très originale. Excellente situation, très proche de la gare centrale – les transports sont super pratiques."
-      },
-      {
-        "name": "Chen Xiaowen",
-        "date": "février 2026",
-        "rating": 5,
-        "text": "Parmi tous les monuments de Rotterdam, le Pont Érasme est certainement dans le top 3. Très paisible tôt le matin, parfait pour la photo. Le spectacle lumineux du soir est aussi à ne pas manquer !"
-      }
-    ]
+    "items": []
   },
   "mapSection": {
     "title": "Localisation & itinéraire",
@@ -335,7 +310,7 @@
       },
       {
         "q": "Comment rejoindre le Pont Érasme depuis la gare centrale de Rotterdam ?",
-        "a": "Marchez environ 15 à 20 minutes via le Willemsbrug, prenez le tram 20, 23 ou 25, ou utilisez le métro jusqu'à Wilhelminaplein, à 5 minutes à pied."
+        "a": "Marchez environ 15 à 20 minutes de Rotterdam Centraal jusqu'au pont, ou prenez le tram 20 ; utilisez le métro jusqu'à Wilhelminaplein, à 5 minutes à pied. Consultez RET pour les lignes actuelles."
       }
     ]
   },
@@ -352,7 +327,7 @@
   },
   "officialManagement": {
     "title": "À propos du Pont Érasme",
-    "text": "Le Pont Érasme est un pont basculant emblématique situé à Rotterdam, aux Pays-Bas. Le pont a été conçu par Ben van Berkel et inauguré en 1996.\n\nCe pont présente une architecture unique avec un imposant pylône blanc de 139 mètres de haut. C'est l'un des symboles les plus reconnaissables de Rotterdam et une attraction touristique populaire."
+    "text": "Le Pont Érasme est un pont à haubans emblématique situé à Rotterdam, aux Pays-Bas. Le pont a été conçu par Ben van Berkel et inauguré en 1996.\n\nCe pont présente une architecture unique avec un imposant pylône blanc de 139 mètres de haut. C'est l'un des symboles les plus reconnaissables de Rotterdam et une attraction touristique populaire."
   },
   "recommendations": {
     "title": "",
@@ -444,7 +419,7 @@
     },
     "parking": {
       "title": "Stationnement",
-      "desc": "Les voitures ne peuvent pas accéder au pont lui-même ; le stationnement se fait dans les zones payantes alentour. On trouve du stationnement payant en voirie et des parkings couverts au centre-ville et autour de Kop van Zuid. Les parcs-relais (P+R) en périphérie sont généralement moins chers et reliés au centre par tram ou métro. La recharge électrique est disponible dans de nombreux parkings."
+      "desc": "Le pont est accessible aux voitures (pas de stationnement sur le tablier) ; le stationnement se fait dans les zones payantes alentour. On trouve du stationnement payant en voirie et des parkings couverts au centre-ville et autour de Kop van Zuid. Les parcs-relais (P+R) en périphérie sont généralement moins chers et reliés au centre par tram ou métro. La recharge électrique est disponible dans de nombreux parkings."
     },
     "dining": {
       "title": "Restaurants et cafés",

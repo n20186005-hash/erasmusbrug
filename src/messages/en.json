@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Erasmusbrug Rotterdam – Visitor Guide, Photos & Things to Do",
-    "description": "Visit Rotterdam's iconic 'Swan' bridge: transport & parking, when it lifts for ships, best photo spots — plus top things to do nearby such as Markthal, Cube Houses, Euromast and Kop van Zuid."
+    "title": "Erasmusbrug Rotterdam | Erasmus Bridge Visitor Guide",
+    "description": "Discover Erasmusbrug, Rotterdam's iconic Erasmus Bridge. Plan your visit with photo spots, walking tips, directions, bridge history and nearby sights."
   },
   "header": {
     "home": "Home",
@@ -12,15 +12,15 @@
   },
   "hero": {
     "title": "Erasmusbrug (Rotterdam)",
-    "subtitle": "Rotterdam Iconic Bascule Bridge - Enjoy Stunning Views over the Maas River",
-    "rating": "4.7(16,598)",
-    "reviewCount": "16,598 reviews",
-    "type": "Bascule Bridge · Rotterdam Must-Visit",
+    "subtitle": "Rotterdam Iconic Cable-Stayed Bridge - Enjoy Stunning Views over the Maas River",
+    "rating": "4.7(16,730)",
+    "reviewCount": "16,730 reviews",
+    "type": "Cable-Stayed Bridge · Rotterdam Must-Visit",
     "openMaps": "View Location"
   },
   "intro": {
     "title": "Discover Erasmusbrug",
-    "description": "Erasmusbrug is an iconic bascule bridge located in Rotterdam, Netherlands. This bridge is renowned for its unique architecture and is one of the most recognizable symbols of Rotterdam.\n\nThe bridge spans the Nieuwe Maas and connects the north and south of the city. With its imposing white pylon and asymmetrical cable distribution, Erasmusbrug is a masterpiece of modern engineering.\n\nWhether you take a walk across the bridge, admire the sunset from the riverbank, or view the bridge from a sightseeing boat, Erasmusbrug offers you an unforgettable experience. The bridge is also a popular location for events such as the Rotterdam Marathon.",
+    "description": "Erasmusbrug is an iconic cable-stayed bridge located in Rotterdam, Netherlands. This bridge is renowned for its unique architecture and is one of the most recognizable symbols of Rotterdam.\n\nThe bridge spans the Nieuwe Maas and connects the north and south of the city. With its imposing white pylon and asymmetrical cable distribution, Erasmusbrug is a masterpiece of modern engineering.\n\nWhether you take a walk across the bridge, admire the sunset from the riverbank, or view the bridge from a sightseeing boat, Erasmusbrug offers you an unforgettable experience. The bridge is also a popular location for events such as the Rotterdam Marathon.",
     "entityText": "Welcome to Erasmusbrug, widely recognized as The Swan, the iconic modern bridge in Rotterdam, South Holland, Netherlands. This landmark is a central hub for travelers exploring the city and its waterfront.",
     "nearbyText": "When visiting Erasmusbrug, visitors can easily explore surrounding historical landmarks and points of interest, including Euromast and SS Rotterdam.",
     "visitGuide": {
@@ -48,7 +48,7 @@
       {
         "id": "history",
         "title": "Bridge History",
-        "content": "Erasmusbrug was designed by the famous architect Ben van Berkel of UNStudio. Construction began in 1986 and the bridge was officially opened in 1996 by Queen Beatrix.\n\nThe bridge is named after Desiderius Erasmus, the famous humanist and theologian from the 15th century. With a length of 802 meters and a width of 33 meters, it is an impressive structure that has significantly changed Rotterdam's skyline."
+        "content": "Erasmusbrug was designed by the famous architect Ben van Berkel of UNStudio. Construction began in 1993 and the bridge was officially opened on 4 September 1996 by Queen Beatrix.\n\nThe bridge is named after Desiderius Erasmus, the famous humanist and theologian from the 15th century. With a length of 802 meters and a width of 33 meters, it is an impressive structure that has significantly changed Rotterdam's skyline.\n\nIn 2026 the Erasmusbrug marked 30 years since its 1996 opening. The city of Rotterdam has highlighted how the bridge helped connect and revitalise the Kop van Zuid district on the south bank of the Maas."
       },
       {
         "id": "features",
@@ -72,7 +72,7 @@
     "officialName": "Official Name",
     "officialNameValue": "Erasmusbrug",
     "type": "Bridge Type",
-    "typeValue": "Bascule Bridge, Rotterdam Must-Visit, South Holland Attraction",
+    "typeValue": "Cable-Stayed Bridge, Rotterdam Must-Visit, South Holland Attraction",
     "country": "Country",
     "countryValue": "Netherlands",
     "city": "City",
@@ -104,17 +104,17 @@
   "transport": {
     "title": "How to Get Here",
     "fromCenter": "From Rotterdam Central",
-    "fromCenterDesc": "Walk about 15-20 minutes via the Willemsbrug or take tram 20 to Kop van Zuid. Erasmusbrug is within walking distance from the station.",
+    "fromCenterDesc": "Walk about 15-20 minutes from Rotterdam Centraal to the bridge, or take tram 20 towards Kop van Zuid. Erasmusbrug is within walking distance from the station.",
     "fromStation": "From surrounding cities",
     "fromStationDesc": "Take train to Rotterdam Central from The Hague, Amsterdam etc, then walk or take tram.",
     "fromAirport": "From Rotterdam The Hague Airport",
     "fromAirportDesc": "Take the bus to Rotterdam Central, then tram 20 or walk 15 minutes to the bridge.",
     "publicTransport": "Public Transport",
-    "publicTransportDesc": "Trams 20, 23 and 25 stop near Erasmusbrug. Metro station Wilhelminaplein is 5 minutes walk away.",
+    "publicTransportDesc": "Tram 20 and metro lines D/E stop near Erasmusbrug; metro station Wilhelminaplein is 5 minutes walk away. Check RET for current routes.",
     "walking": "Walking or Cycling",
     "walkingDesc": "The bridge is excellently accessible on foot or by bike. There are separate bike paths on the bridge.",
     "driving": "Driving & Parking",
-    "drivingDesc": "Parking in the area is paid. P+R locations offer cheaper options. The bridge itself is not accessible for cars."
+    "drivingDesc": "The bridge carries road traffic, trams, cyclists and pedestrians. Paid parking is in the surrounding districts; you cannot park on the bridge deck itself."
   },
   "route": {
     "title": "Recommended Visit Route",
@@ -161,7 +161,7 @@
   },
   "gallery": {
     "title": "Photo Gallery",
-    "subtitle": "Erasmusbrug - Rotterdam Iconic Bascule Bridge",
+    "subtitle": "Erasmusbrug - Rotterdam Iconic Cable-Stayed Bridge",
     "captions": [
       "Bridge View 1",
       "Bridge View 2",
@@ -185,34 +185,9 @@
   },
   "reviews": {
     "title": "Visitor Reviews",
-    "declaration": "Visitor feedback can be viewed via Google Maps (external link).",
+    "declaration": "Google rating 4.7/16,730 (checked October 2026). Visitor feedback can be viewed via Google Maps (external link).",
     "moreReviews": "View more reviews on Google Maps",
-    "items": [
-      {
-        "name": "Zhang Ming",
-        "date": "May 2026",
-        "rating": 5,
-        "text": "Erasmusbrug was the highlight of our Rotterdam trip! The bridge architecture is incredible, and the white pylon is so impressive. The skyline views from the bridge were breathtaking - absolutely worth a visit!"
-      },
-      {
-        "name": "Li Meiling",
-        "date": "April 2026",
-        "rating": 5,
-        "text": "Walking across the bridge was an amazing experience. You can see 360-degree views of Rotterdam. The evening light show was particularly beautiful - we took so many photos!"
-      },
-      {
-        "name": "Wang Jianguo",
-        "date": "March 2026",
-        "rating": 5,
-        "text": "The architectural design of this bridge is stunning. The asymmetrical cable distribution is so unique. Great location, very close to Central Station - super convenient transportation."
-      },
-      {
-        "name": "Chen Xiaowen",
-        "date": "February 2026",
-        "rating": 5,
-        "text": "Among all the landmarks in Rotterdam, Erasmusbrug is definitely top 3. Very peaceful in the early morning, perfect for photography. The night light show is also a must-see!"
-      }
-    ]
+    "items": []
   },
   "mapSection": {
     "title": "Location & Route",
@@ -335,7 +310,7 @@
       },
       {
         "q": "How do I get to Erasmusbrug from Rotterdam Central Station?",
-        "a": "Walk about 15-20 minutes via Willemsbrug, take tram 20, 23 or 25, or use metro Wilhelminaplein a 5-minute walk away."
+        "a": "Walk about 15-20 minutes from Rotterdam Centraal to the bridge, or take tram 20; use metro to Wilhelminaplein, a 5-minute walk away. Check RET for current routes."
       }
     ]
   },
@@ -352,7 +327,7 @@
   },
   "officialManagement": {
     "title": "About Erasmusbrug",
-    "text": "Erasmusbrug is an iconic bascule bridge located in Rotterdam, Netherlands. The bridge was designed by Ben van Berkel and opened in 1996.\n\nThis bridge features unique architecture with an imposing white pylon 139 meters high. It is one of the most recognizable symbols of Rotterdam and a popular tourist attraction."
+    "text": "Erasmusbrug is an iconic cable-stayed bridge located in Rotterdam, Netherlands. The bridge was designed by Ben van Berkel and opened in 1996.\n\nThis bridge features unique architecture with an imposing white pylon 139 meters high. It is one of the most recognizable symbols of Rotterdam and a popular tourist attraction."
   },
   "recommendations": {
     "title": "",
@@ -444,7 +419,7 @@
     },
     "parking": {
       "title": "Parking",
-      "desc": "Cars cannot drive onto the bridge itself; parking is in the paid zones around it. Options include paid on-street parking and multi-storey car parks in the city centre and around Kop van Zuid. P+R sites at the edge of the city are usually cheaper and connect to the centre by tram or metro. Electric charging is available at many car parks."
+      "desc": "The bridge carries road traffic (no parking on the deck); parking is in the paid zones around it. Options include paid on-street parking and multi-storey car parks in the city centre and around Kop van Zuid. P+R sites at the edge of the city are usually cheaper and connect to the centre by tram or metro. Electric charging is available at many car parks."
     },
     "dining": {
       "title": "Restaurants & Cafés",

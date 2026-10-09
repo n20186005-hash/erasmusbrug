@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Erasmusbrug Rotterdam – De Zwaan: Bezienswaardigheden & Tips",
-    "description": "De complete gids voor de iconische Erasmusbrug ('De Zwaan') in Rotterdam: gratis 24/7 te bezoeken, met parkeren, bereikbaarheid, brugopeningen en fotolocaties — plus bezienswaardigheden in de buurt zoals de Markthal, Kubuswoningen en de Euromast."
+    "title": "Erasmusbrug Rotterdam | De Zwaan, Geschiedenis & Tips",
+    "description": "Ontdek de Erasmusbrug in Rotterdam. Lees over de geschiedenis, bereikbaarheid, mooie fotoplekken en praktische tips voor een bezoek aan De Zwaan."
   },
   "header": {
     "home": "Home",
@@ -12,15 +12,15 @@
   },
   "hero": {
     "title": "Erasmusbrug",
-    "subtitle": "Iconische Basculebrug in Rotterdam - Geniet van het Prachtige Uitzicht over de Maas",
-    "rating": "4.7(16,132)",
-    "reviewCount": "16.132 beoordelingen",
-    "type": "Basculebrug · Rotterdam Must-See",
+    "subtitle": "Iconische Tuibrug in Rotterdam - Geniet van het Prachtige Uitzicht over de Maas",
+    "rating": "4.7(16.730)",
+    "reviewCount": "16.730 beoordelingen",
+    "type": "Tuibrug · Rotterdam Must-See",
     "openMaps": "Bekijk Locatie"
   },
   "intro": {
     "title": "Ontdek de Erasmusbrug",
-    "description": "De Erasmusbrug is een iconische basculebrug gelegen in Rotterdam, Nederland. Deze brug staat bekend om zijn unieke architectuur en is een van de meest herkenbare symbolen van Rotterdam.\n\nDe brug overspant de Nieuwe Maas en verbindt het noorden en zuiden van de stad. Met zijn imposante witte pijler en asymmetrische kabelverdeling is de Erasmusbrug een meesterwerk van moderne ingenieurskunst.\n\nOf u nu een wandeling maakt over de brug, de zonsondergang bewondert vanaf de oever, of de brug bewondert vanaf een rondvaartboot, de Erasmusbrug biedt u een onvergetelijke ervaring. De brug is ook een populaire locatie voor evenementen zoals de Marathon van Rotterdam.",
+    "description": "De Erasmusbrug is een iconische tuibrug gelegen in Rotterdam, Nederland. Deze brug staat bekend om zijn unieke architectuur en is een van de meest herkenbare symbolen van Rotterdam.\n\nDe brug overspant de Nieuwe Maas en verbindt het noorden en zuiden van de stad. Met zijn imposante witte pijler en asymmetrische kabelverdeling is de Erasmusbrug een meesterwerk van moderne ingenieurskunst.\n\nOf u nu een wandeling maakt over de brug, de zonsondergang bewondert vanaf de oever, of de brug bewondert vanaf een rondvaartboot, de Erasmusbrug biedt u een onvergetelijke ervaring. De brug is ook een populaire locatie voor evenementen zoals de Marathon van Rotterdam.",
     "entityText": "Welkom bij de Erasmusbrug — algemeen bekend als 'De Zwaan', de iconische moderne brug in Rotterdam, Zuid-Holland, Nederland. Deze bezienswaardigheid is een centraal knooppunt voor reizigers die de stad en haar waterfront verkennen.",
     "nearbyText": "Vanaf de Erasmusbrug kun je eenvoudig omliggende historische bezienswaardigheden en hoogtepunten ontdekken, waaronder de Euromast en de SS Rotterdam.",
     "visitGuide": {
@@ -48,7 +48,7 @@
       {
         "id": "history",
         "title": "Brug Geschiedenis",
-        "content": "De Erasmusbrug is ontworpen door de beroemde architect Ben van Berkel van UNStudio. De bouw begon in 1986 en de brug werd officieel geopend in 1996 door Koningin Beatrix.\n\nDe brug is vernoemd naar Desiderius Erasmus, de beroemde humanist en theoloog uit de 15e eeuw. Met een lengte van 802 meter en een breedte van 33 meter is het een indrukwekkend bouwwerk dat de skyline van Rotterdam aanzienlijk heeft veranderd."
+        "content": "De Erasmusbrug is ontworpen door de beroemde architect Ben van Berkel van UNStudio. De bouw begon in 1993 en de brug werd officieel geopend op 4 september 1996 door Koningin Beatrix.\n\nDe brug is vernoemd naar Desiderius Erasmus, de beroemde humanist en theoloog uit de 15e eeuw. Met een lengte van 802 meter en een breedte van 33 meter is het een indrukwekkend bouwwerk dat de skyline van Rotterdam aanzienlijk heeft veranderd.\n\nIn 2026 vierde de Erasmusbrug haar 30-jarig jubileum sinds de opening in 1996. De gemeente Rotterdam benadrukte hoe de brug de verbinding en vernieuwing van Kop van Zuid aan de zuidkant van de Maas heeft bevorderd."
       },
       {
         "id": "features",
@@ -72,7 +72,7 @@
     "officialName": "Officiële Naam",
     "officialNameValue": "Erasmusbrug",
     "type": "Brug Type",
-    "typeValue": "Basculebrug, Rotterdam Must-See, Zuid-Holland Attractie",
+    "typeValue": "Tuibrug, Rotterdam Must-See, Zuid-Holland Attractie",
     "country": "Land",
     "countryValue": "Nederland",
     "city": "Stad",
@@ -104,17 +104,17 @@
   "transport": {
     "title": "Hoe te Komen",
     "fromCenter": "Vanaf Rotterdam Centraal",
-    "fromCenterDesc": "Loop ongeveer 15-20 minuten via de Willemsbrug of neem tram 20 naar de Kop van Zuid. De Erasmusbrug ligt op loopafstand van het station.",
+    "fromCenterDesc": "Loop ongeveer 15-20 minuten van Rotterdam Centraal naar de brug, of neem tram 20 richting Kop van Zuid. De Erasmusbrug ligt op loopafstand van het station.",
     "fromStation": "Vanaf omliggende steden",
     "fromStationDesc": "Neem de trein naar Rotterdam Centraal vanuit Den Haag, Amsterdam etc, dan loop of neem tram.",
     "fromAirport": "Vanaf Rotterdam The Hague Airport",
     "fromAirportDesc": "Neem de bus naar Rotterdam Centraal, dan tram 20 of loop 15 minuten naar de brug.",
     "publicTransport": "Openbaar Vervoer",
-    "publicTransportDesc": "Tram 20, 23 en 25 stoppen nabij de Erasmusbrug. Metrostation Wilhelminaplein ligt op 5 minuten loopafstand.",
+    "publicTransportDesc": "Tram 20 en metrolijnen D/E stoppen nabij de Erasmusbrug; metrostation Wilhelminaplein ligt op 5 minuten loopafstand. Raadpleeg RET voor actuele routes.",
     "walking": "Wandelen of Fietsen",
     "walkingDesc": "De brug is uitstekend te voet of per fiets bereikbaar. Er zijn aparte fietspaden op de brug.",
     "driving": "Met de Auto & Parkeren",
-    "drivingDesc": "Parkeren in de omgeving is betaald. P+R locaties bieden goedkopere opties. De brug zelf is niet toegankelijk voor auto's."
+    "drivingDesc": "De brug is toegankelijk voor auto's, trams, fietsers en voetgangers. Parkeren in de omgeving is betaald; u kunt niet op het brugdek parkeren."
   },
   "route": {
     "title": "Aanbevolen Bezoekroute",
@@ -161,7 +161,7 @@
   },
   "gallery": {
     "title": "Fotogalerij",
-    "subtitle": "Erasmusbrug - Rotterdam Iconische Basculebrug",
+    "subtitle": "Erasmusbrug - Rotterdam Iconische Tuibrug",
     "captions": [
       "Brug Zicht 1",
       "Brug Zicht 2",
@@ -185,34 +185,9 @@
   },
   "reviews": {
     "title": "Bezoekersbeoordelingen",
-    "declaration": "Beoordelingen zijn te bekijken via Google Maps (externe link).",
+    "declaration": "Google: 4,7/16.730 (gecontroleerd oktober 2026). Beoordelingen zijn te bekijken via Google Maps (externe link).",
     "moreReviews": "Meer beoordelingen op Google Maps",
-    "items": [
-      {
-        "name": "Zhang Ming",
-        "date": "Mei 2026",
-        "rating": 5,
-        "text": "De Erasmusbrug was het hoogtepunt van onze reis naar Rotterdam! De architectuur van de brug is ongelooflijk en de witte pijler is indrukwekkend. Het uitzicht over de skyline vanaf de brug was adembenemend — absoluut een bezoek waard!"
-      },
-      {
-        "name": "Li Meiling",
-        "date": "April 2026",
-        "rating": 5,
-        "text": "Over de brug wandelen was een geweldige ervaring. Je hebt een 360-graden uitzicht over Rotterdam. De lichtshow 's avonds was bijzonder mooi — we hebben zoveel foto's gemaakt!"
-      },
-      {
-        "name": "Wang Jianguo",
-        "date": "Maart 2026",
-        "rating": 5,
-        "text": "Het architectonisch ontwerp van deze brug is prachtig. De asymmetrische kabelverdeling is heel uniek. Geweldige locatie, vlak bij Rotterdam Centraal — superhandig vervoer."
-      },
-      {
-        "name": "Chen Xiaowen",
-        "date": "Februari 2026",
-        "rating": 5,
-        "text": "Van alle bezienswaardigheden in Rotterdam staat de Erasmusbrug zeker in de top 3. 's Ochtends vroeg heel rustig en perfect voor fotografie. De lichtshow 's nachts is ook een must-see!"
-      }
-    ]
+    "items": []
   },
   "mapSection": {
     "title": "Locatie & Route",
@@ -303,7 +278,7 @@
   },
   "officialManagement": {
     "title": "Over de Erasmusbrug",
-    "text": "De Erasmusbrug is een iconische basculebrug gelegen in Rotterdam, Nederland. De brug is ontworpen door Ben van Berkel en werd geopend in 1996.\n\nDeze brug beschikt over unieke architectuur met een imposante witte pijler van 139 meter hoog. Het is een van de meest herkenbare symbolen van Rotterdam en een populaire toeristische attractie."
+    "text": "De Erasmusbrug is een iconische tuibrug gelegen in Rotterdam, Nederland. De brug is ontworpen door Ben van Berkel en werd geopend in 1996.\n\nDeze brug beschikt over unieke architectuur met een imposante witte pijler van 139 meter hoog. Het is een van de meest herkenbare symbolen van Rotterdam en een populaire toeristische attractie."
   },
   "faq": {
     "title": "Veelgestelde vragen over de Erasmusbrug",
@@ -335,7 +310,7 @@
       },
       {
         "q": "Hoe kom ik vanaf Rotterdam Centraal bij de Erasmusbrug?",
-        "a": "Loop circa 15-20 minuten via de Willemsbrug, neem tram 20, 23 of 25, of metro tot station Wilhelminaplein en loop daarna circa 5 minuten."
+        "a": "Loop circa 15-20 minuten van Rotterdam Centraal naar de brug, of neem tram 20; gebruik de metro naar Wilhelminaplein, nog 5 minuten lopen. Raadpleeg RET voor actuele routes."
       }
     ]
   },
@@ -444,7 +419,7 @@
     },
     "parking": {
       "title": "Parkeren",
-      "desc": "Met de auto kun je de brug zelf niet op; parkeren doe je in de betaalde zones eromheen. Er is betaald parkeren op straat en er zijn parkeergarages in het centrum en rond Kop van Zuid. P+R-terreinen aan de rand van de stad zijn meestal goedkoper en verbinden via tram of metro met het centrum. Elektrisch laden is bij veel parkeergarages mogelijk."
+      "desc": "De brug is toegankelijk voor auto's (parkeren op het dek niet mogelijk); parkeren doe je in de betaalde zones eromheen. Er is betaald parkeren op straat en er zijn parkeergarages in het centrum en rond Kop van Zuid. P+R-terreinen aan de rand van de stad zijn meestal goedkoper en verbinden via tram of metro met het centrum. Elektrisch laden is bij veel parkeergarages mogelijk."
     },
     "dining": {
       "title": "Eten en drinken",
