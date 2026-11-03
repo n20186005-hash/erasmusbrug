@@ -1,4 +1,4 @@
-const CACHE = 'erasmusbrug-v1';
+const CACHE = 'erasmusbrug-v2';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
@@ -27,15 +27,16 @@ self.addEventListener('fetch', (event) => {
         const cache = await caches.open(CACHE);
         try {
           const res = await fetch(request);
-          if (res && res.ok) {
-            cache.put(request, res.clone());
-            return res;
+          if (res.ok) {
+            await cache.put(request, res.clone());
           }
-          throw new Error('network fail');
+          // Redirects (including opaque navigation redirects) are valid
+          // responses. Do not turn them into network errors.
+          return res;
         } catch {
           const cached = await cache.match(request);
           if (cached) return cached;
-          const home = await cache.match('/zh');
+          const home = await cache.match('/en');
           if (home) return home;
           return Response.error();
         }
