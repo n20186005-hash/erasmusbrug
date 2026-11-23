@@ -1,3 +1,5 @@
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
 import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import CookieSettingsClient from './CookieSettingsClient';
@@ -24,5 +26,9 @@ export default async function CookiePage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <CookieSettingsClient />;
+  return (<>
+    <Header solid />
+    <main className="pt-28 md:pt-16"><CookieSettingsClient /></main>
+    <Footer />
+  </>);
 }

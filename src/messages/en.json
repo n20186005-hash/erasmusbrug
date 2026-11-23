@@ -4,6 +4,10 @@
     "description": "Discover Erasmusbrug, Rotterdam's iconic Erasmus Bridge. Plan your visit with photo spots, walking tips, directions, bridge history and nearby sights."
   },
   "header": {
+    "nearby": "Nearby",
+    "navigation": "Main navigation",
+    "language": "Switch language",
+    "theme": "Toggle color theme",
     "home": "Home",
     "gallery": "Gallery",
     "reviews": "Reviews",
@@ -160,6 +164,10 @@
     "hotels": []
   },
   "gallery": {
+    "previousPhoto": "Previous photo",
+    "nextPhoto": "Next photo",
+    "closePhoto": "Close photo viewer",
+    "photoAlt": ["Erasmusbrug cable-stayed bridge and Rotterdam skyline at sunset", "Erasmus Bridge white pylon over the Nieuwe Maas river", "Erasmusbrug illuminated at night with light trails", "View of Erasmusbrug from the north bank of Rotterdam", "Close-up of the asymmetric cable arrangement on the Erasmusbrug pylon", "Erasmusbrug and the Nieuwe Maas river seen from Kop van Zuid", "Pedestrians and cyclists crossing the Erasmusbrug", "Erasmusbrug reflection in the water at dusk", "The Swan silhouette of Erasmusbrug viewed from the water", "Erasmusbrug connecting Rotterdam city centre and Kop van Zuid", "Aerial view of Erasmusbrug and the Maas river skyline", "Erasmusbrug at golden hour with warm light", "The 139-metre white pylon of Erasmusbrug", "Erasmusbrug and the Euromast in the distance", "Erasmusbrug lit up at blue hour over Rotterdam"],
     "title": "Photo Gallery",
     "subtitle": "Erasmusbrug - Rotterdam Iconic Cable-Stayed Bridge",
     "captions": [

@@ -1,3 +1,4 @@
+import ScenicPhoto from './ScenicPhoto';
 import { useTranslations } from 'next-intl';
 
 export default function Hero() {
@@ -5,15 +6,7 @@ export default function Hero() {
 
   return (
     <section className="relative min-h-screen flex items-end pb-16 sm:pb-24 overflow-hidden">
-      {/* Background image */}
-      <div className="absolute inset-0">
-        <img
-          src="/gallery/erasmusbrug-1.jpg"
-          alt="Erasmusbrug"
-          className="w-full h-full object-cover"
-        />
-        <div className="absolute inset-0" style={{ background: 'var(--hero-overlay)' }} />
-      </div>
+      <ScenicPhoto src="/gallery/erasmusbrug-1.jpg" alt="Erasmusbrug" priority />
 
       {/* Content */}
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 w-full">

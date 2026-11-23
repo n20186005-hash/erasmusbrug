@@ -4,6 +4,10 @@
     "description": "Entdecken Sie die Erasmusbrücke in Rotterdam. Tipps zu Anreise, Fotospots, Architektur und Sehenswürdigkeiten rund um die berühmte Brücke."
   },
   "header": {
+    "nearby": "In der Nähe",
+    "navigation": "Hauptnavigation",
+    "language": "Sprache wechseln",
+    "theme": "Farbschema wechseln",
     "home": "Startseite",
     "gallery": "Galerie",
     "reviews": "Bewertungen",
@@ -160,6 +164,10 @@
     "hotels": []
   },
   "gallery": {
+    "previousPhoto": "Vorheriges Foto",
+    "nextPhoto": "Nächstes Foto",
+    "closePhoto": "Fotoansicht schließen",
+    "photoAlt": ["Erasmusbrücke und Rotterdamer Skyline bei Sonnenuntergang", "Weißer Pylon über der Nieuwe Maas", "Beleuchtete Erasmusbrücke mit Lichtspuren bei Nacht", "Erasmusbrücke vom Rotterdamer Nordufer", "Detail der asymmetrischen Seile am Pylon", "Erasmusbrücke und Nieuwe Maas vom Kop van Zuid", "Fußgänger und Radfahrer auf der Erasmusbrücke", "Spiegelung der Erasmusbrücke in der Dämmerung", "Silhouette des Schwans vom Wasser aus", "Erasmusbrücke zwischen Rotterdamer Zentrum und Kop van Zuid", "Luftaufnahme der Erasmusbrücke und der Skyline an der Maas", "Erasmusbrücke im warmen Licht der goldenen Stunde", "Der 139 Meter hohe weiße Pylon der Erasmusbrücke", "Erasmusbrücke und Euromast in der Ferne", "Beleuchtete Erasmusbrücke zur blauen Stunde"],
     "title": "Fotogalerie",
     "subtitle": "Erasmusbrug – Rotterdams ikonische Schrägseilbrücke",
     "captions": [

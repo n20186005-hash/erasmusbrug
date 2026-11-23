@@ -1,58 +1,56 @@
 'use client';
 
 import { useTranslations, useLocale } from 'next-intl';
-import nearbyNav from '@/data/nearby-nav.json';
-import type { AppLocale } from '@/config/site';
+import { usePathname } from 'next/navigation';
+import { useState, useEffect } from 'react';
 import LanguageToggle from './LanguageToggle';
 import ThemeToggle from './ThemeToggle';
-import { useState, useEffect } from 'react';
 
 export default function Header({ solid = false }: { solid?: boolean }) {
   const t = useTranslations('header');
+  const locale = useLocale();
+  const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
-    const handler = () => setScrolled(window.scrollY > 50);
-    window.addEventListener('scroll', handler, { passive: true });
-    return () => window.removeEventListener('scroll', handler);
+    const update = () => setScrolled(window.scrollY > 50);
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    return () => window.removeEventListener('scroll', update);
   }, []);
 
-  const locale = useLocale();
-  // localePrefix 为 always，各语言均有前缀；首页即 `/${locale}`
-  const prefix = `/${locale}`;
-  const logoHref = prefix;
+  const home = `/${locale}`;
+  const nearby = `${home}/nearby`;
+  const nearbyActive = pathname === nearby || pathname.startsWith(`${nearby}/`);
   const opaque = solid || scrolled;
+  const items = [
+    { label: t('gallery'), href: `${home}#gallery` },
+    { label: t('reviews'), href: `${home}#reviews` },
+    { label: t('map'), href: `${home}#map` },
+    { label: t('nearby'), href: nearby },
+  ];
 
   return (
-    <header
-      className="fixed top-0 left-0 right-0 z-50 transition-all duration-300"
+    <header className="fixed inset-x-0 top-0 z-50 transition-colors duration-300"
       style={{
-        background: opaque ? 'var(--bg-secondary)' : 'transparent',
-        borderBottom: opaque ? '1px solid var(--border-color)' : 'none',
-        backdropFilter: opaque ? 'blur(12px)' : 'none',
+        background: opaque ? 'var(--bg-secondary)' : 'linear-gradient(rgba(10,20,15,.65), transparent)',
+        color: opaque ? 'var(--text-primary)' : '#fff',
+        boxShadow: opaque ? '0 1px 0 var(--border-color)' : undefined,
       }}
     >
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-        <a href={logoHref} className="font-display text-lg font-semibold tracking-tight" style={{ color: opaque ? 'var(--text-primary)' : '#fff' }}>
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-[1fr_auto] items-center md:grid-cols-[1fr_auto_1fr]">
+        <a href={home} className="h-16 flex items-center justify-self-start font-display text-lg font-semibold tracking-tight">
           Erasmusbrug
         </a>
-
-        <nav className="hidden md:flex items-center gap-6">
-          {(['gallery', 'reviews', 'map'] as const).map((section) => (
-            <a
-              key={section}
-              href={`${prefix}/#${section}`}
-              className="text-sm font-medium transition-colors"
-              style={{ color: opaque ? 'var(--text-secondary)' : 'rgba(255,255,255,0.85)' }}
-            >
-              {t(section)}
-            </a>
+        <nav aria-label={t('navigation')} className="col-span-2 row-start-2 grid grid-cols-4 items-stretch h-12 md:col-span-1 md:row-start-1 md:col-start-2 md:flex md:h-16 md:gap-2">
+          {items.map(({ label, href }) => (
+            <a key={href} href={href}
+              aria-current={href === nearby && nearbyActive ? (pathname === nearby ? 'page' : 'location') : undefined}
+              className="flex items-center justify-center px-1 md:px-3 text-center text-xs sm:text-sm font-medium border-b-2 border-transparent hover:border-current aria-[current]:border-current"
+            >{label}</a>
           ))}
-        <a href={`${prefix}/nearby`} className="text-sm font-medium transition-colors" style={{ color: opaque ? 'var(--text-secondary)' : 'rgba(255,255,255,0.85)' }}>{nearbyNav[locale as AppLocale]}</a>
         </nav>
-
-        <div className="flex items-center gap-2">
-          <a href={`${prefix}/nearby`} className="md:hidden text-xs font-medium text-center max-w-23" style={{ color: opaque ? 'var(--text-secondary)' : '#fff' }}>{nearbyNav[locale as AppLocale]}</a>
+        <div className="col-start-2 row-start-1 flex items-center justify-self-end gap-2 md:col-start-3">
           <ThemeToggle />
           <LanguageToggle />
         </div>

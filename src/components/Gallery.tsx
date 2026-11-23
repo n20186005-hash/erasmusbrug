@@ -1,28 +1,13 @@
 'use client';
 
-import { useTranslations, useMessages } from 'next-intl';
+import { useTranslations } from 'next-intl';
 import { useState, useCallback } from 'react';
 
-const photos = [
-  { src: '/gallery/erasmusbrug-1.jpg', alt: 'Erasmusbrug cable-stayed bridge and Rotterdam skyline at sunset' },
-  { src: '/gallery/erasmusbrug-2.jpg', alt: 'Erasmus Bridge white pylon over the Nieuwe Maas river' },
-  { src: '/gallery/erasmusbrug-3.jpg', alt: 'Erasmusbrug illuminated at night with light trails' },
-  { src: '/gallery/erasmusbrug-4.jpg', alt: 'View of Erasmusbrug from the north bank of Rotterdam' },
-  { src: '/gallery/erasmusbrug-5.jpg', alt: 'Close-up of the asymmetric cable arrangement on the Erasmusbrug pylon' },
-  { src: '/gallery/erasmusbrug-6.jpg', alt: 'Erasmusbrug and the Nieuwe Maas river seen from Kop van Zuid' },
-  { src: '/gallery/erasmusbrug-7.jpg', alt: 'Pedestrians and cyclists crossing the Erasmusbrug' },
-  { src: '/gallery/erasmusbrug-8.jpg', alt: 'Erasmusbrug reflection in the water at dusk' },
-  { src: '/gallery/erasmusbrug-9.jpg', alt: 'The Swan silhouette of Erasmusbrug viewed from the water' },
-  { src: '/gallery/erasmusbrug-10.jpg', alt: 'Erasmusbrug connecting Rotterdam city centre and Kop van Zuid' },
-  { src: '/gallery/erasmusbrug-11.jpg', alt: 'Aerial view of Erasmusbrug and the Maas river skyline' },
-  { src: '/gallery/erasmusbrug-12.jpg', alt: 'Erasmusbrug at golden hour with warm light' },
-  { src: '/gallery/erasmusbrug-13.jpg', alt: 'The 139-metre white pylon of Erasmusbrug' },
-  { src: '/gallery/erasmusbrug-14.jpg', alt: 'Erasmusbrug and the Euromast in the distance' },
-  { src: '/gallery/erasmusbrug-15.jpg', alt: 'Erasmusbrug lit up at blue hour over Rotterdam' },
-];
+const photos = Array.from({ length: 15 }, (_, index) => `/gallery/erasmusbrug-${index + 1}.jpg`);
 
 export default function Gallery() {
   const t = useTranslations('gallery');
+  const photoDescriptions = t.raw('photoAlt') as string[];
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
   const [showAll, setShowAll] = useState(false);
@@ -63,15 +48,15 @@ export default function Gallery() {
                   }}
                 >
                   <img
-                    src={photo.src}
-                    alt={photo.alt}
+                    src={photo}
+                    alt={photoDescriptions[i]}
                     className="w-full h-full object-cover rounded-lg"
                     style={{ minHeight: i === 0 ? '400px' : '180px' }}
                     loading="lazy"
                   />
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors rounded-lg flex items-end">
                     <p className="text-white text-sm p-3 opacity-0 group-hover:opacity-100 transition-opacity">
-                      {photo.alt}
+                      {photoDescriptions[i]}
                     </p>
                   </div>
                 </div>
@@ -81,7 +66,7 @@ export default function Gallery() {
             <button
               onClick={goToPrevious}
               className="absolute left-2 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full shadow-lg flex items-center justify-center transition-colors"
-              aria-label="Previous photo"
+              aria-label={t('previousPhoto')}
             >
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <polyline points="15 18 9 12 15 6" />
@@ -90,7 +75,7 @@ export default function Gallery() {
             <button
               onClick={goToNext}
               className="absolute right-2 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full shadow-lg flex items-center justify-center transition-colors"
-              aria-label="Next photo"
+              aria-label={t('nextPhoto')}
             >
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <polyline points="9 18 15 12 9 6" />
@@ -104,7 +89,7 @@ export default function Gallery() {
                   className="text-sm hover:underline font-medium"
                   style={{ color: 'var(--accent)' }}
                 >
-                  {t('showAll') || `View All ${photos.length} Photos`}
+                  {t('showAll')}
                 </button>
               )}
               {showAll && (
@@ -113,7 +98,7 @@ export default function Gallery() {
                   className="text-sm hover:underline font-medium"
                   style={{ color: 'var(--accent)' }}
                 >
-                  {t('showLess') || 'Show Less'}
+                  {t('showLess')}
                 </button>
               )}
               <a
@@ -138,7 +123,7 @@ export default function Gallery() {
           <button
             onClick={closeLightbox}
             className="absolute top-4 right-4 w-10 h-10 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors"
-            aria-label="Close lightbox"
+            aria-label={t('closePhoto')}
           >
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2">
               <line x1="18" y1="6" x2="6" y2="18" />
@@ -149,7 +134,7 @@ export default function Gallery() {
           <button
             onClick={(e) => { e.stopPropagation(); goToPrevious(); }}
             className="absolute left-4 w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors"
-            aria-label="Previous photo"
+            aria-label={t('previousPhoto')}
           >
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2">
               <polyline points="15 18 9 12 15 6" />
@@ -157,8 +142,8 @@ export default function Gallery() {
           </button>
 
           <img
-            src={photos[currentIndex].src}
-            alt={photos[currentIndex].alt}
+            src={photos[currentIndex]}
+            alt={photoDescriptions[currentIndex]}
             className="max-w-[90vw] max-h-[85vh] object-contain rounded-lg"
             onClick={(e) => e.stopPropagation()}
           />
@@ -166,7 +151,7 @@ export default function Gallery() {
           <button
             onClick={(e) => { e.stopPropagation(); goToNext(); }}
             className="absolute right-4 w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors"
-            aria-label="Next photo"
+            aria-label={t('nextPhoto')}
           >
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2">
               <polyline points="9 18 15 12 9 6" />

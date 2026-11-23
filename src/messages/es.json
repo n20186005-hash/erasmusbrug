@@ -4,6 +4,10 @@
     "description": "Visita el emblemático puente «El Cisne» de Róterdam: transporte y aparcamiento, cuándo se levanta para los barcos, los mejores lugares para fotos — y las mejores cosas que hacer cerca, como Markthal, las Casas Cubo, Euromast y Kop van Zuid."
   },
   "header": {
+    "nearby": "Cerca",
+    "navigation": "Navegación principal",
+    "language": "Cambiar idioma",
+    "theme": "Cambiar tema de color",
     "home": "Inicio",
     "gallery": "Galería",
     "reviews": "Reseñas",
@@ -160,6 +164,10 @@
     "hotels": []
   },
   "gallery": {
+    "previousPhoto": "Foto anterior",
+    "nextPhoto": "Foto siguiente",
+    "closePhoto": "Cerrar visor de fotos",
+    "photoAlt": ["Puente de Erasmo y perfil de Róterdam al atardecer", "Pilono blanco sobre el Nieuwe Maas", "Puente de Erasmo iluminado y estelas de luz nocturnas", "Puente de Erasmo desde la orilla norte de Róterdam", "Detalle de los tirantes asimétricos del pilono", "Puente de Erasmo y Nieuwe Maas desde Kop van Zuid", "Peatones y ciclistas cruzan el puente de Erasmo", "Reflejo del puente de Erasmo en el agua al anochecer", "Silueta del Cisne vista desde el agua", "Puente de Erasmo entre el centro de Róterdam y Kop van Zuid", "Vista aérea del puente de Erasmo y el perfil junto al Mosa", "Puente de Erasmo en la luz cálida de la hora dorada", "Pilono blanco de 139 metros del puente de Erasmo", "Puente de Erasmo con la Euromast al fondo", "Puente de Erasmo iluminado durante la hora azul"],
     "title": "Galería de fotos",
     "subtitle": "Puente Erasmo: puente atirantado emblemático de Róterdam",
     "captions": [

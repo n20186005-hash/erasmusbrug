@@ -4,6 +4,10 @@
     "description": "Visitez le célèbre pont « Le Cygne » de Rotterdam : accès & stationnement, levées pour les bateaux, meilleurs spots photo — et les activités incontournables à proximité comme le Markthal, les maisons cubes, l'Euromast et Kop van Zuid."
   },
   "header": {
+    "nearby": "À proximité",
+    "navigation": "Navigation principale",
+    "language": "Changer de langue",
+    "theme": "Changer le thème",
     "home": "Accueil",
     "gallery": "Galerie",
     "reviews": "Avis",
@@ -160,6 +164,10 @@
     "hotels": []
   },
   "gallery": {
+    "previousPhoto": "Photo précédente",
+    "nextPhoto": "Photo suivante",
+    "closePhoto": "Fermer la visionneuse",
+    "photoAlt": ["Pont Érasme et silhouette de Rotterdam au coucher du soleil", "Pylône blanc au-dessus de la Nouvelle Meuse", "Pont Érasme illuminé et traînées lumineuses de nuit", "Pont Érasme vu de la rive nord de Rotterdam", "Détail des haubans asymétriques du pylône", "Pont Érasme et Nouvelle Meuse vus de Kop van Zuid", "Piétons et cyclistes traversant le pont Érasme", "Reflet du pont Érasme dans l’eau au crépuscule", "Silhouette du Cygne vue depuis l’eau", "Pont Érasme entre le centre de Rotterdam et Kop van Zuid", "Vue aérienne du pont Érasme et des immeubles le long de la Meuse", "Pont Érasme dans la lumière chaude de l’heure dorée", "Pylône blanc de 139 mètres du pont Érasme", "Pont Érasme et Euromast au loin", "Pont Érasme illuminé à l’heure bleue"],
     "title": "Galerie photos",
     "subtitle": "Pont Érasme – Pont à haubans emblématique de Rotterdam",
     "captions": [

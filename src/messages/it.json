@@ -4,6 +4,10 @@
     "description": "Visita l'iconico ponte «Il Cigno» di Rotterdam: trasporti e parcheggio, quando si solleva per le navi, i migliori punti per le foto — oltre alle migliori attrazioni nelle vicinanze come Markthal, le Case Cubiche, Euromast e Kop van Zuid."
   },
   "header": {
+    "nearby": "Dintorni",
+    "navigation": "Navigazione principale",
+    "language": "Cambia lingua",
+    "theme": "Cambia tema dei colori",
     "home": "Home",
     "gallery": "Galleria",
     "reviews": "Recensioni",
@@ -160,6 +164,10 @@
     "hotels": []
   },
   "gallery": {
+    "previousPhoto": "Foto precedente",
+    "nextPhoto": "Foto successiva",
+    "closePhoto": "Chiudi il visualizzatore",
+    "photoAlt": ["Ponte Erasmo e skyline di Rotterdam al tramonto", "Pilone bianco sopra la Nieuwe Maas", "Ponte Erasmo illuminato e scie di luce notturne", "Ponte Erasmo dalla sponda nord di Rotterdam", "Dettaglio degli stralli asimmetrici del pilone", "Ponte Erasmo e Nieuwe Maas da Kop van Zuid", "Pedoni e ciclisti attraversano il ponte Erasmo", "Riflesso del ponte Erasmo nell’acqua al crepuscolo", "Sagoma del Cigno vista dall’acqua", "Ponte Erasmo tra il centro di Rotterdam e Kop van Zuid", "Veduta aerea del ponte Erasmo e dello skyline sulla Mosa", "Ponte Erasmo nella luce calda dell’ora dorata", "Pilone bianco di 139 metri del ponte Erasmo", "Ponte Erasmo con l’Euromast in lontananza", "Ponte Erasmo illuminato nell’ora blu"],
     "title": "Galleria fotografica",
     "subtitle": "Ponte Erasmo: iconico ponte a stralli di Rotterdam",
     "captions": [

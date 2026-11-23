@@ -13,8 +13,8 @@ export function NearbySection({ locale, all = false }: { locale: AppLocale; all?
       {!all && <h2 className="font-display text-3xl mb-6">{label}</h2>}
       <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {places.map((place) => (
-          <li key={place.slug} className="rounded-xl overflow-hidden border border-[var(--border-color)] bg-[var(--card-bg)]">
-            <Link href={`/${locale}/nearby/${place.slug}`} className="block h-full">
+          <li key={place.slug} className="gallery-item rounded-xl overflow-hidden border border-[var(--border-color)] bg-[var(--card-bg)]">
+            <Link href={`/${locale}/nearby/${place.slug}`} className="block h-full focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[var(--accent)]">
               {place.photo && (
                 // Wikimedia photos are served at display size and retain separate attribution on the detail page.
                 // eslint-disable-next-line @next/next/no-img-element

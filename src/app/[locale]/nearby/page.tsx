@@ -1,3 +1,4 @@
+import ScenicPhoto from '@/components/ScenicPhoto';
 import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import Header from '@/components/Header';
@@ -27,11 +28,12 @@ export default async function NearbyPage({ params }: Props) {
   const [title, subtitle] = nearbyLabels[locale];
   return (
     <>
-      <Header solid />
-      <main className="pt-16">
-        <section className="bg-water-900 text-white py-14 sm:py-20">
-          <div className="max-w-6xl mx-auto px-4 sm:px-6">
-            <h1 className="font-display text-4xl sm:text-6xl">{title}</h1>
+      <Header />
+      <main>
+        <section className="relative isolate flex min-h-[26rem] items-end overflow-hidden bg-water-900 text-white">
+          <ScenicPhoto src="/gallery/erasmusbrug-1.jpg" alt="" priority />
+          <div className="relative z-10 w-full max-w-6xl mx-auto px-4 pt-36 pb-14 sm:px-6 sm:pb-20">
+            <h1 className="font-display font-bold text-4xl sm:text-6xl">{title}</h1>
             <p className="mt-4 text-xl">{subtitle}</p>
           </div>
         </section>

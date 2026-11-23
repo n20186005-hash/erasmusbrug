@@ -1,3 +1,4 @@
+import ScenicPhoto from '@/components/ScenicPhoto';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
@@ -54,6 +55,7 @@ export default async function AttractionPage({ params }: Props) {
   const guide = guideLabels[locale];
   const labels = visitorLabels[locale];
   const visitType = visitTypes[locale][place.access];
+  const country = new Intl.DisplayNames(locale, { type: 'region' }).of('NL');
   const admission = admissionByPlace[slug];
   const openingNote = place.access === 'venue' ? labels.visitorHours : place.access === 'station' ? labels.transitHours : labels.exteriorHours;
   const ticketNote = place.access === 'venue' ? labels.venueTicket : place.access === 'station' ? labels.stationTicket : labels.publicTicket;
@@ -65,28 +67,26 @@ export default async function AttractionPage({ params }: Props) {
 
   return (
     <>
-      <Header solid />
-      <main className="pt-16">
+      <Header />
+      <main>
         <article>
-          <div className="bg-water-900 text-white">
-            <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14 grid items-center gap-8 md:grid-cols-2">
-              <div>
-                <Link href={`/${locale}/nearby`} className="underline underline-offset-4">{index}</Link>
-                <h1 className="font-display text-4xl sm:text-5xl mt-4">{name}</h1>
-                <p className="mt-4 text-lg">{visitType} · Rotterdam</p>
-                <p className="mt-2">{place.address}{hours && ` · ${hours}`}</p>
-                <a className="mt-2 block underline underline-offset-4" href={map}>{readReviews}</a>
-                <a className="inline-block mt-5 rounded-lg bg-white px-4 py-2 font-semibold text-water-900" href={map}>{openMap}</a>
+          <section className="relative isolate flex min-h-[32rem] items-end overflow-hidden bg-water-900 text-white sm:min-h-[38rem]">
+            <ScenicPhoto src={place.photo.src} alt={name} priority />
+            <div className="relative z-10 mx-auto w-full max-w-6xl px-4 pb-12 pt-36 sm:px-6 sm:pb-16">
+              <div className="max-w-3xl">
+                <Link href={`/${locale}/nearby`} className="text-sm font-semibold underline underline-offset-4">{index}</Link>
+                <h1 className="font-display text-4xl font-bold leading-tight sm:text-6xl mt-4">{name}</h1>
+                <p className="mt-3 text-lg">{visitType} · Rotterdam</p>
+                <div className="mt-5 flex flex-wrap gap-2 text-sm">
+                  <span className="rounded-full bg-black/35 px-4 py-2">{place.address}</span>
+                  {hours && <span className="rounded-full bg-black/35 px-4 py-2">{hours}</span>}
+                  <a className="rounded-full bg-white px-4 py-2 font-semibold text-water-900" href={map}>{openMap}</a>
+                  <a className="rounded-full bg-black/35 px-4 py-2 underline underline-offset-4" href={map}>{readReviews}</a>
+                </div>
               </div>
-              {place.photo && (
-                <figure>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={place.photo.src} alt={name} className="rounded-xl aspect-[4/3] w-full object-cover" fetchPriority="high" />
-                  <figcaption className="text-sm mt-2"><a className="underline" href={place.photo.source}>{photoSource} · Wikimedia Commons</a></figcaption>
-                </figure>
-              )}
+              <a className="absolute bottom-4 right-4 text-xs underline underline-offset-4 sm:right-6" href={place.photo.source}>{photoSource} · Wikimedia Commons</a>
             </div>
-          </div>
+          </section>
           <section className="border-b border-[var(--border-color)] bg-[var(--bg-secondary)]">
             <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10">
               <p className="text-sm font-semibold text-[var(--text-secondary)]">{guide.about}</p>
@@ -103,14 +103,14 @@ export default async function AttractionPage({ params }: Props) {
           <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10 space-y-10">
             <section className="max-w-3xl">
               <h2 className="font-display text-3xl mb-3">{labels.intro} · {name}</h2>
-              <p className="leading-relaxed text-lg">{place.copy[locale]}</p>
+              <p className="leading-relaxed text-lg text-[var(--text-secondary)]">{place.copy[locale]}</p>
             </section>
-            <section className="rounded-xl border border-[var(--border-color)] p-5 sm:p-6">
-              <h2 className="font-display text-2xl mb-3">{guide.plan}</h2>
+            <section className="rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5 sm:p-6">
+              <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-3">{guide.plan}</h2>
               <p>{accessText} {openingNote}</p>
             </section>
             <section>
-              <h2 className="font-display text-2xl mb-3">{labels.features}</h2>
+              <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-3">{labels.features}</h2>
               <p>{place.shot[locale]}.</p>
             </section>
             <section>
@@ -133,20 +133,20 @@ export default async function AttractionPage({ params }: Props) {
             </section>
             <div className="grid gap-4 md:grid-cols-2">
               <section className="rounded-xl bg-[var(--card-bg)] border border-[var(--border-color)] p-5">
-                <h2 className="font-display text-2xl mb-3">{labels.hours}</h2>
+                <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-3">{labels.hours}</h2>
                 {hours && <p className="font-semibold mb-1">{hours}</p>}
                 <p>{openingNote}</p>
                 <a href={place.source} className={`block mt-2 ${externalClass}`}>{sources}</a>
               </section>
               <section className="rounded-xl bg-[var(--card-bg)] border border-[var(--border-color)] p-5">
-                <h2 className="font-display text-2xl mb-3">{labels.tickets}</h2>
+                <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-3">{labels.tickets}</h2>
                 {admission && <p className="font-semibold mb-1">{labels.adult} · {new Intl.NumberFormat(locale, { style: 'currency', currency: 'EUR' }).format(admission.euros)}</p>}
                 <p>{ticketNote}</p>
                 {place.access === 'venue' && <a href={admission?.source ?? place.source} className={`block mt-2 ${externalClass}`}>{sources}</a>}
               </section>
             </div>
             <section>
-              <h2 className="font-display text-2xl mb-3">{travel}</h2>
+              <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-3">{travel}</h2>
               <p>{stop} · <strong>{place.stop}</strong>. {walk}</p>
               <div className="mt-3 flex flex-wrap gap-x-6 gap-y-2">
                 <a className={externalClass} href="https://www.ret.nl/">{ret}</a>
@@ -154,14 +154,14 @@ export default async function AttractionPage({ params }: Props) {
               </div>
             </section>
             <section>
-              <h2 className="font-display text-2xl mb-3">{highlights}</h2>
+              <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-3">{highlights}</h2>
               <figure className="border-l-4 border-water-500 pl-4">
                 <figcaption className="font-semibold">{guide.background}</figcaption>
                 <p className="max-w-3xl mt-1">{place.history[locale]}</p>
               </figure>
             </section>
             <section>
-              <h2 className="font-display text-2xl mb-3">{guide.route}</h2>
+              <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-3">{guide.route}</h2>
               <ol className="list-decimal pl-6 space-y-3">
                 <li>{stop} · {place.stop}</li>
                 {itinerary.map((entry, i) => (
@@ -179,28 +179,28 @@ export default async function AttractionPage({ params }: Props) {
               </ol>
             </section>
             <section>
-              <h2 className="font-display text-2xl mb-3">{labels.notes}</h2>
+              <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-3">{labels.notes}</h2>
               <p>{guide.notices}</p>
             </section>
             <section className="rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5 sm:p-6">
-              <h2 className="font-display text-2xl mb-3">{guide.photos}</h2>
+              <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-3">{guide.photos}</h2>
               <p>{photoTip}</p>
             </section>
             <section>
-              <h2 className="font-display text-2xl mb-3">{labels.lodging}</h2>
+              <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-3">{labels.lodging}</h2>
               <p>{labels.lodgingTip} <strong>{lodgingBase(place)}</strong> {labels.lodgingTransit}</p>
             </section>
             <section>
-              <h2 className="font-display text-2xl mb-3">{reviews}</h2>
+              <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-3">{reviews}</h2>
               <a className={externalClass} href={map}>{readReviews}</a>
             </section>
             <section className="bg-[var(--bg-secondary)] rounded-xl p-5 sm:p-6">
-              <h2 className="font-display text-2xl mb-3">{labels.map}</h2>
-              <p>{place.address}, Rotterdam, Netherlands</p>
+              <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-3">{labels.map}</h2>
+              <p>{place.address}, Rotterdam, {country}</p>
               <a className={`inline-block mt-3 ${externalClass}`} href={map}>{openMap}</a>
             </section>
             <section>
-              <h2 className="font-display text-2xl mb-3">{guide.faq}</h2>
+              <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-3">{guide.faq}</h2>
               <dl className="space-y-4">
                 <div><dt className="font-semibold">{guide.access}</dt><dd>{hours && `${hours}. `}{accessText}</dd></div>
                 <div><dt className="font-semibold">{guide.transit}</dt><dd><a className={externalClass} href={walkingDirections(place, place.stop)}>{place.stop}</a></dd></div>
@@ -210,7 +210,7 @@ export default async function AttractionPage({ params }: Props) {
               </dl>
             </section>
             {related.length > 0 && <section>
-              <h2 className="font-display text-2xl mb-3">{explore}</h2>
+              <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-3">{explore}</h2>
               <ul className="flex flex-wrap gap-3">
                 {related.map((entry) => (
                   <li key={entry.slug}>

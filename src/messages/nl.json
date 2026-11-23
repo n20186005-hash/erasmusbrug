@@ -4,6 +4,10 @@
     "description": "Ontdek de Erasmusbrug in Rotterdam. Lees over de geschiedenis, bereikbaarheid, mooie fotoplekken en praktische tips voor een bezoek aan De Zwaan."
   },
   "header": {
+    "nearby": "In de buurt",
+    "navigation": "Hoofdnavigatie",
+    "language": "Taal wijzigen",
+    "theme": "Kleurthema wijzigen",
     "home": "Home",
     "gallery": "Galerij",
     "reviews": "Beoordelingen",
@@ -160,6 +164,10 @@
     "hotels": []
   },
   "gallery": {
+    "previousPhoto": "Vorige foto",
+    "nextPhoto": "Volgende foto",
+    "closePhoto": "Fotoweergave sluiten",
+    "photoAlt": ["Erasmusbrug en de Rotterdamse skyline bij zonsondergang", "Witte pyloon boven de Nieuwe Maas", "Verlichte Erasmusbrug met lichtsporen in de nacht", "Erasmusbrug vanaf de noordelijke oever van Rotterdam", "Detail van de asymmetrische tuien aan de pyloon", "Erasmusbrug en de Nieuwe Maas vanaf Kop van Zuid", "Voetgangers en fietsers op de Erasmusbrug", "Weerspiegeling van de Erasmusbrug in de schemering", "Silhouet van De Zwaan gezien vanaf het water", "Erasmusbrug tussen het centrum van Rotterdam en Kop van Zuid", "Luchtfoto van de Erasmusbrug en de skyline langs de Maas", "Erasmusbrug in het warme gouden uur", "De 139 meter hoge witte pyloon van de Erasmusbrug", "Erasmusbrug met de Euromast in de verte", "Verlichte Erasmusbrug tijdens het blauwe uur"],
     "title": "Fotogalerij",
     "subtitle": "Erasmusbrug - Rotterdam Iconische Tuibrug",
     "captions": [
