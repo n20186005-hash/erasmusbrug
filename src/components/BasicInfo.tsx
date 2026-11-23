@@ -1,10 +1,11 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import { useFormatter, useTranslations } from 'next-intl';
 import { site } from '@/config/site';
 
 export default function BasicInfo() {
   const t = useTranslations('basicInfo');
+  const format = useFormatter();
 
   return (
     <section className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
@@ -22,7 +23,7 @@ export default function BasicInfo() {
           <InfoCard title={t('type')} value={t('typeValue')} />
           <InfoCard title={t('country')} value={t('countryValue')} />
           <InfoCard title={t('city')} value={t('cityValue')} />
-          <InfoCard title={t('googleRating')} value={`${site.rating}/5 (${site.reviewCount})`} />
+          <InfoCard title={t('googleRating')} value={`${format.number(Number(site.rating))}/5 (${format.number(site.reviewCount)})`} />
           <div className="md:col-span-2">
             <InfoCard title={t('address')} value={t('addressValue')} />
           </div>

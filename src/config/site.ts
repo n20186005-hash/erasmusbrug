@@ -45,7 +45,7 @@ export const site = {
 
   // Google 知识面板数据（评分仅用于展示参考，不做 reviews schema）
   rating: '4.7',
-  reviewCount: '16,730',
+  reviewCount: 16885,
   ratingChecked: 'October 2026',
 
   // {{MAPS_SHARE_URL}} 与 {{MAPS_EMBED_SRC}}

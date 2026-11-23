@@ -1,4 +1,6 @@
-import { useTranslations, useMessages } from 'next-intl';
+import { useTranslations, useMessages, useFormatter } from 'next-intl';
+
+import { site } from '@/config/site';
 
 function Stars({ count }: { count: number }) {
   return (
@@ -21,6 +23,7 @@ function Stars({ count }: { count: number }) {
 
 export default function Reviews() {
   const t = useTranslations('reviews');
+  const format = useFormatter();
   const messages = useMessages() as any;
   const items = (messages?.reviews?.items || []) as Array<{
     name: string;
@@ -44,7 +47,7 @@ export default function Reviews() {
           className="text-sm leading-relaxed mb-10 max-w-2xl"
           style={{ color: 'var(--text-muted)' }}
         >
-          {t('declaration')}
+          {t('declaration', { rating: format.number(Number(site.rating)), count: format.number(site.reviewCount) })}
         </p>
 
         <div className="grid sm:grid-cols-2 gap-4 sm:gap-6 mb-8">

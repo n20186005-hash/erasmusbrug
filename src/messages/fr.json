@@ -17,8 +17,7 @@
   "hero": {
     "title": "Pont Érasme (Rotterdam)",
     "subtitle": "Pont à haubans emblématique de Rotterdam – Profitez d'une vue imprenable sur la Meuse",
-    "rating": "4,7(16 730)",
-    "reviewCount": "16 730 avis",
+    "reviewCount": "{count} avis",
     "type": "Pont à haubans · Incontournable à Rotterdam",
     "openMaps": "Voir l'emplacement"
   },
@@ -193,7 +192,7 @@
   },
   "reviews": {
     "title": "Avis des visiteurs",
-    "declaration": "Google : 4,7/16 730 (vérifié en octobre 2026). Les avis des visiteurs sont consultables via Google Maps (lien externe).",
+    "declaration": "Google : {rating}/5 ({count}). Les avis des visiteurs sont consultables via Google Maps (lien externe).",
     "moreReviews": "Voir plus d'avis sur Google Maps",
     "items": []
   },

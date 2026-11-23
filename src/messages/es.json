@@ -17,8 +17,7 @@
   "hero": {
     "title": "Puente Erasmo (Róterdam)",
     "subtitle": "Puente atirantado emblemático de Róterdam: disfruta de unas vistas espectaculares sobre el río Mosa",
-    "rating": "4,7(16.730)",
-    "reviewCount": "16.730 reseñas",
+    "reviewCount": "{count} reseñas",
     "type": "Puente atirantado · Imprescindible en Róterdam",
     "openMaps": "Ver ubicación"
   },
@@ -193,7 +192,7 @@
   },
   "reviews": {
     "title": "Reseñas de visitantes",
-    "declaration": "Google: 4,7/16.730 (comprobado en octubre de 2026). Las opiniones de los visitantes pueden consultarse a través de Google Maps (enlace externo).",
+    "declaration": "Google: {rating}/5 ({count}). Las opiniones de los visitantes pueden consultarse a través de Google Maps (enlace externo).",
     "moreReviews": "Ver más reseñas en Google Maps",
     "items": []
   },

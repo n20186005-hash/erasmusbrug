@@ -17,8 +17,7 @@
   "hero": {
     "title": "Erasmusbrug",
     "subtitle": "鹿特丹地标 - 欣赏马斯基夫河的壮丽景色",
-    "rating": "4.7(16,730)",
-    "reviewCount": "16,730 条评价",
+    "reviewCount": "{count} 条评价",
     "type": "斜拉桥 · 鹿特丹必游",
     "openMaps": "查看位置"
   },
@@ -193,7 +192,7 @@
   },
   "reviews": {
     "title": "游客评价",
-    "declaration": "Google：4.7/16,730（2026 年 10 月核对）。评价信息可透过 Google Maps 查看（外部链接）。",
+    "declaration": "Google：{rating}/5 ({count})。评价信息可透过 Google Maps 查看（外部链接）。",
     "moreReviews": "在 Google Maps 查看更多评价",
     "items": []
   },

@@ -17,8 +17,7 @@
   "hero": {
     "title": "Ponte Erasmo (Rotterdam)",
     "subtitle": "Iconico ponte a stralli di Rotterdam – Goditi viste mozzafiato sulla Mosa",
-    "rating": "4,7(16.730)",
-    "reviewCount": "16.730 recensioni",
+    "reviewCount": "{count} recensioni",
     "type": "Ponte a stralli · Da non perdere a Rotterdam",
     "openMaps": "Vedi posizione"
   },
@@ -193,7 +192,7 @@
   },
   "reviews": {
     "title": "Recensioni dei visitatori",
-    "declaration": "Google: 4,7/16.730 (verificato ottobre 2026). I commenti dei visitatori possono essere consultati tramite Google Maps (link esterno).",
+    "declaration": "Google: {rating}/5 ({count}). I commenti dei visitatori possono essere consultati tramite Google Maps (link esterno).",
     "moreReviews": "Vedi altre recensioni su Google Maps",
     "items": []
   },

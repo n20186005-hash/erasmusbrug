@@ -17,8 +17,7 @@
   "hero": {
     "title": "Erasmusbrug (Rotterdam)",
     "subtitle": "Rotterdam Iconic Cable-Stayed Bridge - Enjoy Stunning Views over the Maas River",
-    "rating": "4.7(16,730)",
-    "reviewCount": "16,730 reviews",
+    "reviewCount": "{count} reviews",
     "type": "Cable-Stayed Bridge · Rotterdam Must-Visit",
     "openMaps": "View Location"
   },
@@ -193,7 +192,7 @@
   },
   "reviews": {
     "title": "Visitor Reviews",
-    "declaration": "Google rating 4.7/16,730 (checked October 2026). Visitor feedback can be viewed via Google Maps (external link).",
+    "declaration": "Google rating {rating}/5 ({count}). Visitor feedback can be viewed via Google Maps (external link).",
     "moreReviews": "View more reviews on Google Maps",
     "items": []
   },

@@ -17,8 +17,7 @@
   "hero": {
     "title": "Erasmusbrug",
     "subtitle": "Iconische Tuibrug in Rotterdam - Geniet van het Prachtige Uitzicht over de Maas",
-    "rating": "4.7(16.730)",
-    "reviewCount": "16.730 beoordelingen",
+    "reviewCount": "{count} beoordelingen",
     "type": "Tuibrug · Rotterdam Must-See",
     "openMaps": "Bekijk Locatie"
   },
@@ -193,7 +192,7 @@
   },
   "reviews": {
     "title": "Bezoekersbeoordelingen",
-    "declaration": "Google: 4,7/16.730 (gecontroleerd oktober 2026). Beoordelingen zijn te bekijken via Google Maps (externe link).",
+    "declaration": "Google: {rating}/5 ({count}). Beoordelingen zijn te bekijken via Google Maps (externe link).",
     "moreReviews": "Meer beoordelingen op Google Maps",
     "items": []
   },
