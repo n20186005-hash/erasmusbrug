@@ -1,6 +1,10 @@
 import type { MetadataRoute } from 'next';
 import { LOCALES, absUrl, languageAlternates } from '@/config/site';
 
+import { nearbyPlaces } from '@/data/nearby';
+
+const NEARBY_ROUTES = ['/nearby', ...nearbyPlaces.map(({ slug }) => `/nearby/${slug}`)];
+
 const LEGAL_ROUTES = [
   { path: '/privacy-policy', changeFrequency: 'yearly', priority: 0.3 },
   { path: '/terms-of-service', changeFrequency: 'yearly', priority: 0.3 },
@@ -21,6 +25,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
       alternates: { languages: languageAlternates() },
     });
+
+    for (const path of NEARBY_ROUTES) {
+      entries.push({
+        url: absUrl(locale, path),
+        alternates: { languages: languageAlternates(path) },
+      });
+    }
 
     for (const route of LEGAL_ROUTES) {
       entries.push({

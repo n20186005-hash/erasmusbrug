@@ -5,15 +5,9 @@ import { routing } from '@/i18n/routing';
 import type { Metadata, Viewport } from 'next';
 import PwaRegister from '@/components/PwaRegister';
 import { site, BASE_URL, absUrl, languageAlternates, HTML_LANG, OG_LOCALE } from '@/config/site';
-import { buildTouristAttractionJsonLd, buildFaqJsonLd } from '@/config/seo';
 
 type Messages = {
   meta?: { title?: string; description?: string };
-  faq?: {
-    title?: string;
-    subtitle?: string;
-    items?: Array<{ q: string; a: string }>;
-  };
 };
 
 export function generateStaticParams() {
@@ -108,18 +102,6 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
   const messages = (await getMessages()) as Messages & Record<string, unknown>;
 
-  // ---- 结构化数据：TouristAttraction ----
-  const touristAttractionJsonLd = JSON.stringify(
-    buildTouristAttractionJsonLd({
-      description: messages?.meta?.description ?? '',
-    })
-  );
-
-  // ---- 结构化数据：FAQPage（与页面可见 FAQ 保持一致）----
-  const faqItems = messages?.faq?.items ?? [];
-  const faqJsonLd =
-    faqItems.length > 0 ? JSON.stringify(buildFaqJsonLd(faqItems)) : '';
-
   const ga4Id = site.ga4Id;
 
   return (
@@ -148,19 +130,6 @@ export default async function LocaleLayout({
             `,
           }}
         />
-
-        {/* Schema.org - TouristAttraction */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: touristAttractionJsonLd }}
-        />
-        {/* Schema.org - FAQPage */}
-        {faqJsonLd && (
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: faqJsonLd }}
-          />
-        )}
 
         <script
           dangerouslySetInnerHTML={{

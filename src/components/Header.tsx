@@ -1,11 +1,13 @@
 'use client';
 
 import { useTranslations, useLocale } from 'next-intl';
+import nearbyNav from '@/data/nearby-nav.json';
+import type { AppLocale } from '@/config/site';
 import LanguageToggle from './LanguageToggle';
 import ThemeToggle from './ThemeToggle';
 import { useState, useEffect } from 'react';
 
-export default function Header() {
+export default function Header({ solid = false }: { solid?: boolean }) {
   const t = useTranslations('header');
   const [scrolled, setScrolled] = useState(false);
 
@@ -19,18 +21,19 @@ export default function Header() {
   // localePrefix 为 always，各语言均有前缀；首页即 `/${locale}`
   const prefix = `/${locale}`;
   const logoHref = prefix;
+  const opaque = solid || scrolled;
 
   return (
     <header
       className="fixed top-0 left-0 right-0 z-50 transition-all duration-300"
       style={{
-        background: scrolled ? 'var(--bg-secondary)' : 'transparent',
-        borderBottom: scrolled ? '1px solid var(--border-color)' : 'none',
-        backdropFilter: scrolled ? 'blur(12px)' : 'none',
+        background: opaque ? 'var(--bg-secondary)' : 'transparent',
+        borderBottom: opaque ? '1px solid var(--border-color)' : 'none',
+        backdropFilter: opaque ? 'blur(12px)' : 'none',
       }}
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-        <a href={logoHref} className="font-display text-lg font-semibold tracking-tight" style={{ color: scrolled ? 'var(--text-primary)' : '#fff' }}>
+        <a href={logoHref} className="font-display text-lg font-semibold tracking-tight" style={{ color: opaque ? 'var(--text-primary)' : '#fff' }}>
           Erasmusbrug
         </a>
 
@@ -40,14 +43,16 @@ export default function Header() {
               key={section}
               href={`${prefix}/#${section}`}
               className="text-sm font-medium transition-colors"
-              style={{ color: scrolled ? 'var(--text-secondary)' : 'rgba(255,255,255,0.85)' }}
+              style={{ color: opaque ? 'var(--text-secondary)' : 'rgba(255,255,255,0.85)' }}
             >
               {t(section)}
             </a>
           ))}
+        <a href={`${prefix}/nearby`} className="text-sm font-medium transition-colors" style={{ color: opaque ? 'var(--text-secondary)' : 'rgba(255,255,255,0.85)' }}>{nearbyNav[locale as AppLocale]}</a>
         </nav>
 
         <div className="flex items-center gap-2">
+          <a href={`${prefix}/nearby`} className="md:hidden text-xs font-medium text-center max-w-23" style={{ color: opaque ? 'var(--text-secondary)' : '#fff' }}>{nearbyNav[locale as AppLocale]}</a>
           <ThemeToggle />
           <LanguageToggle />
         </div>

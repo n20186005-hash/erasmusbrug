@@ -1,0 +1,1747 @@
+[
+  {
+    "slug": "hotel-new-york",
+    "name": "Hotel New York",
+    "zhName": "纽约酒店",
+    "address": "Koninginnenhoofd 1",
+    "stop": "Wilhelminaplein",
+    "manager": "Hotel New York",
+    "access": "venue",
+    "copy": {
+      "en": "The 1917 headquarters of the Holland America Line now houses a hotel and restaurant. On the public quay, look back at the towers, stepped roofline and the contrast with the high-rises to the east.",
+      "zh": "1917 年的荷美邮轮公司总部如今是酒店和餐厅。从公共码头回望，可以看清双塔与阶梯状屋顶怎样和东侧高楼形成对比。",
+      "nl": "Het voormalige hoofdkantoor van de Holland-Amerika Lijn uit 1917 is nu een hotel en restaurant. Bekijk vanaf de openbare kade de torens en het getrapte dak naast de hoogbouw.",
+      "de": "Die ehemalige Zentrale der Holland-Amerika Linie von 1917 ist heute ein Hotel mit Restaurant. Vom öffentlichen Kai sieht man die Türme und das gestufte Dach neben den Hochhäusern.",
+      "fr": "L’ancien siège de la Holland America Line, construit en 1917, abrite un hôtel et un restaurant. Depuis le quai public, comparez ses tours et son toit en gradins aux immeubles voisins.",
+      "es": "La antigua sede de la Holland America Line, de 1917, alberga un hotel y un restaurante. Desde el muelle público se ven sus torres y su tejado escalonado junto a los rascacielos.",
+      "it": "L’ex sede della Holland America Line, costruita nel 1917, ospita un hotel e un ristorante. Dal molo pubblico osserva le torri e il tetto a gradoni accanto ai grattacieli."
+    },
+    "source": "https://hotelnewyork.nl/",
+    "geo": "51.90417;4.48417",
+    "photo": {
+      "src": "/nearby/hotel-new-york.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rotterdam_hotel_newyork.jpg"
+    },
+    "viewpoint": "Koninginnenhoofd",
+    "shot": {
+      "en": "Brick façade and twin towers with the Maas in frame",
+      "zh": "把砖砌立面、双塔和新马斯河纳入同一画面",
+      "nl": "Bakstenen gevel en twee torens met de Maas in beeld",
+      "de": "Backsteinfassade und Doppeltürme mit der Maas im Bild",
+      "fr": "Façade de brique et deux tours avec la Meuse dans le cadre",
+      "es": "Fachada de ladrillo y torres gemelas con el Mosa en el encuadre",
+      "it": "Facciata in mattoni e torri gemelle con la Mosa nell’inquadratura"
+    },
+    "history": {
+      "en": "The building preserves the departure point of a transatlantic shipping line beside a redeveloped pier.",
+      "zh": "这座建筑将昔日横渡大西洋的出发地保留在重新开发的码头上。",
+      "nl": "Het pand herinnert aan de trans-Atlantische afvaarten vanaf de herontwikkelde pier.",
+      "de": "Das Gebäude erinnert am neu gestalteten Kai an die Abfahrten über den Atlantik.",
+      "fr": "Le bâtiment rappelle les départs transatlantiques depuis ce quai réaménagé.",
+      "es": "El edificio recuerda las salidas transatlánticas desde este muelle renovado.",
+      "it": "L’edificio ricorda le partenze transatlantiche dal molo riqualificato."
+    }
+  },
+  {
+    "slug": "de-rotterdam",
+    "name": "De Rotterdam",
+    "zhName": "鹿特丹大厦",
+    "address": "Wilhelminakade 139",
+    "stop": "Wilhelminaplein",
+    "manager": "Sienna Real Estate",
+    "access": "outdoors",
+    "copy": {
+      "en": "OMA stacked three towers above a common base to create a vertical city. Walk along Wilhelminakade to see how the offset volumes appear to slide past each other as you move.",
+      "zh": "OMA 把三座塔楼叠置于同一基座，形成一座垂直城市。沿 Wilhelminakade 走动时，可以观察错开的楼体如何随视角看似彼此滑过。",
+      "nl": "OMA plaatste drie torens op één sokkel. Wandel over de Wilhelminakade om de verspringende bouwdelen vanuit verschillende hoeken te zien.",
+      "de": "OMA setzte drei Türme auf einen gemeinsamen Sockel. Beim Gang über die Wilhelminakade ändern die versetzten Baukörper scheinbar ihre Position.",
+      "fr": "OMA a posé trois tours sur un socle commun. En longeant la Wilhelminakade, observez le jeu des volumes décalés.",
+      "es": "OMA colocó tres torres sobre una base común. Recorre Wilhelminakade para observar cómo cambian los volúmenes escalonados con la perspectiva.",
+      "it": "OMA ha collocato tre torri su un basamento comune. Percorri Wilhelminakade per vedere come cambiano i volumi sfalsati con il punto di vista."
+    },
+    "source": "https://www.oma.com/projects/de-rotterdam",
+    "geo": "51.90667;4.48806",
+    "photo": {
+      "src": "/nearby/de-rotterdam.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:De_Rotterdam%2C_September_2019_-_01.jpg"
+    },
+    "managerSource": "https://www.jll.com/nl-nl/newsroom/hes-international-b-v-huurt-ca-639-m2-kantoorruimte-in-kantoorgebouw-de-rotterdam",
+    "viewpoint": "Wilhelminakade",
+    "shot": {
+      "en": "Offset tower blocks from an oblique angle",
+      "zh": "从斜角取景，突出互相错开的塔楼",
+      "nl": "Verspringende torendelen vanuit een schuine hoek",
+      "de": "Versetzte Turmblöcke aus schräger Perspektive",
+      "fr": "Volumes décalés vus en oblique",
+      "es": "Bloques escalonados en ángulo oblicuo",
+      "it": "Blocchi sfalsati ripresi di sbieco"
+    },
+    "history": {
+      "en": "Completed in 2013, the building brings homes, offices and a hotel together on the former docklands.",
+      "zh": "大厦于 2013 年落成，在旧港区集合住宅、办公室和酒店。",
+      "nl": "Het gebouw uit 2013 brengt woningen, kantoren en een hotel samen in het oude havengebied.",
+      "de": "Der Bau von 2013 vereint Wohnungen, Büros und ein Hotel im früheren Hafengebiet.",
+      "fr": "Achevé en 2013, le bâtiment réunit logements, bureaux et hôtel sur les anciens quais.",
+      "es": "Terminado en 2013, reúne viviendas, oficinas y hotel en los antiguos muelles.",
+      "it": "Completato nel 2013, riunisce abitazioni, uffici e hotel nell’ex area portuale."
+    }
+  },
+  {
+    "slug": "nieuwe-luxor",
+    "name": "Nieuwe Luxor Theater",
+    "zhName": "新卢克索剧院",
+    "address": "Posthumalaan 1",
+    "stop": "Wilhelminaplein",
+    "manager": "Luxor Theater",
+    "access": "venue",
+    "copy": {
+      "en": "The red theatre anchors the south end of Erasmusbrug. From the waterfront, look for its curved façade and lettering. For a performance, use the entrance on Posthumalaan.",
+      "zh": "这座红色剧院位于伊拉斯谟大桥南端。先从岸边看弧形立面和剧院字样，再从 Posthumalaan 的入口入场看演出。",
+      "nl": "Het rode theater ligt bij de zuidkant van de brug. Bekijk de gebogen gevel vanaf het water en gebruik voor een voorstelling de ingang aan de Posthumalaan.",
+      "de": "Das rote Theater liegt am südlichen Brückenkopf. Die geschwungene Fassade sieht man vom Ufer aus, der Eingang für Vorstellungen liegt an der Posthumalaan.",
+      "fr": "Le théâtre rouge se trouve au débouché sud du pont. Observez la façade incurvée depuis le quai, puis passez par la Posthumalaan pour assister à un spectacle.",
+      "es": "El teatro rojo se alza en el extremo sur del puente. Mira la fachada curva desde el agua y entra por Posthumalaan si vas a una función.",
+      "it": "Il teatro rosso si trova all’estremità sud del ponte. Osserva la facciata curva dalla riva e usa l’ingresso di Posthumalaan per gli spettacoli."
+    },
+    "source": "https://www.luxortheater.nl/",
+    "photo": {
+      "src": "/nearby/nieuwe-luxor.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Het_Nieuwe_Luxor_Theater_Rotterdam.jpg"
+    },
+    "viewpoint": "Posthumalaan",
+    "shot": {
+      "en": "The red curve and the theatre name in one frame",
+      "zh": "让红色弧面和剧院字样同框",
+      "nl": "De rode ronding en de theaternaam in één beeld",
+      "de": "Rote Rundung und Theatername in einem Bild",
+      "fr": "Courbe rouge et nom du théâtre dans le même cadre",
+      "es": "Curva roja y nombre del teatro en el mismo encuadre",
+      "it": "Curva rossa e nome del teatro nella stessa inquadratura"
+    },
+    "history": {
+      "en": "The theatre helped establish the former docklands as a destination for performing arts.",
+      "zh": "这座剧院为旧港区带来了独立的表演艺术场所。",
+      "nl": "Het theater bracht podiumkunst naar het voormalige havengebied.",
+      "de": "Das Theater brachte darstellende Kunst in das frühere Hafengebiet.",
+      "fr": "Le théâtre a donné une place aux arts de la scène sur les anciens quais.",
+      "es": "El teatro llevó las artes escénicas a los antiguos muelles.",
+      "it": "Il teatro ha portato le arti sceniche nell’ex area portuale."
+    }
+  },
+  {
+    "slug": "lantarenvenster",
+    "name": "LantarenVenster",
+    "zhName": "兰塔伦芬斯特影院",
+    "address": "Otto Reuchlinweg 996",
+    "stop": "Wilhelminaplein",
+    "manager": "LantarenVenster",
+    "access": "venue",
+    "copy": {
+      "en": "This independent cinema and jazz venue gives an indoor stop on the Wilhelminapier walk. Check which screening or concert you want before leaving the quay and keep time for the Rijnhaven waterfront afterwards.",
+      "zh": "这家独立影院兼爵士乐演出场所适合作为威廉明娜码头步行路线的室内一站。先选定场次，散场后可继续走到莱茵港水边。",
+      "nl": "Deze onafhankelijke bioscoop en jazzzaal ligt op de Wilhelminapier. Kies vooraf een vertoning en wandel daarna naar de Rijnhaven.",
+      "de": "Das unabhängige Kino und Jazzhaus liegt auf dem Wilhelminapier. Nach dem Film oder Konzert bietet sich ein Spaziergang am Rijnhaven an.",
+      "fr": "Ce cinéma indépendant accueille aussi des concerts de jazz. Choisissez une séance avant de poursuivre votre promenade au bord du Rijnhaven.",
+      "es": "Este cine independiente también programa jazz. Elige una sesión y continúa después el paseo por la orilla del Rijnhaven.",
+      "it": "Questo cinema indipendente ospita anche concerti jazz. Scegli uno spettacolo e prosegui poi con una passeggiata lungo il Rijnhaven."
+    },
+    "source": "https://www.lantarenvenster.nl/",
+    "photo": {
+      "src": "/nearby/lantarenvenster.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kop_van_Zuid%2C_Rotterdam%2C_Netherlands_-_panoramio_%2813%29.jpg"
+    },
+    "viewpoint": "Otto Reuchlinweg",
+    "shot": {
+      "en": "Cinema entrance and programme signage",
+      "zh": "拍影院入口及放映节目牌",
+      "nl": "Bioscoopingang en programmaborden",
+      "de": "Kinoeingang und Programmtafeln",
+      "fr": "Entrée du cinéma et panneaux du programme",
+      "es": "Entrada del cine y carteles de programación",
+      "it": "Ingresso del cinema e cartelli del programma"
+    },
+    "history": {
+      "en": "The cinema is part of the pier’s transition from working docks to a mixed cultural district.",
+      "zh": "这家影院见证码头从作业港区转为兼具文化用途的街区。",
+      "nl": "De bioscoop laat zien hoe de havenpier een gemengde cultuurwijk werd.",
+      "de": "Das Kino zeigt den Wandel vom Arbeitskai zum gemischten Kulturviertel.",
+      "fr": "Le cinéma témoigne de la reconversion du quai en quartier culturel.",
+      "es": "El cine refleja la transformación del muelle en un barrio cultural.",
+      "it": "Il cinema testimonia la trasformazione del molo in un quartiere culturale."
+    }
+  },
+  {
+    "slug": "world-port-center",
+    "name": "World Port Center",
+    "zhName": "世界港口中心",
+    "address": "Wilhelminakade 909",
+    "stop": "Wilhelminaplein",
+    "manager": "World Port Center Services B.V.",
+    "access": "outdoors",
+    "copy": {
+      "en": "The rounded office tower stands at the tip of Wilhelminapier beside Hotel New York. Compare the glass tower and the brick shipping headquarters from the public waterfront.",
+      "zh": "圆弧形办公塔位于威廉明娜码头西端、纽约酒店旁。在公共滨水步道上，可以同时观察玻璃塔楼与砖砌航运总部。",
+      "nl": "De ronde kantoortoren staat naast Hotel New York. Vergelijk het glas met het metselwerk van het voormalige rederijkantoor vanaf de kade.",
+      "de": "Der gerundete Büroturm steht neben dem Hotel New York. Vom Kai aus lässt sich seine Glasfassade mit dem Backstein des früheren Reedereisitzes vergleichen.",
+      "fr": "La tour de bureaux arrondie jouxte l’hôtel New York. Depuis le quai, comparez son verre à la brique de l’ancien siège maritime.",
+      "es": "La torre de oficinas redondeada está junto al Hotel New York. Desde el muelle se aprecia el contraste entre el vidrio y el ladrillo de la antigua sede naviera.",
+      "it": "La torre per uffici arrotondata sorge accanto all’Hotel New York. Dal molo si vede il contrasto tra il vetro e i mattoni dell’ex sede della compagnia marittima."
+    },
+    "source": "https://www.portofrotterdam.com/",
+    "geo": "51.9049;4.4848",
+    "photo": {
+      "src": "/nearby/world-port-center.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rotterdam_toren_worldportcenter.jpg"
+    },
+    "managerSource": "https://companyinfo.nl/organisatieprofiel/overige-bemiddeling-in-en-beheer-van-onroerend-goed-voor-een-vast-bedrag-of-op-contractbasis/world-port-center-services-b-v-hoofddorp-74475878-000042429501",
+    "viewpoint": "Koninginnenhoofd",
+    "shot": {
+      "en": "Rounded glass tower rising behind Hotel New York",
+      "zh": "让圆弧玻璃塔从纽约酒店后方入镜",
+      "nl": "Ronde glazen toren achter Hotel New York",
+      "de": "Runder Glasturm hinter Hotel New York",
+      "fr": "Tour vitrée arrondie derrière l’hôtel New York",
+      "es": "Torre acristalada redondeada detrás del Hotel New York",
+      "it": "Torre vetrata arrotondata dietro l’Hotel New York"
+    },
+    "history": {
+      "en": "The port authority’s presence keeps a maritime link on a pier once used for passenger shipping.",
+      "zh": "港务机构在此办公，延续了旧客运码头和航运的联系。",
+      "nl": "Met het Havenbedrijf blijft de voormalige passagierspier verbonden met de scheepvaart.",
+      "de": "Mit der Hafenbehörde behält der frühere Passagierkai seinen Bezug zur Schifffahrt.",
+      "fr": "La présence de l’autorité portuaire prolonge la vocation maritime de l’ancien quai des voyageurs.",
+      "es": "La autoridad portuaria mantiene el vínculo marítimo del antiguo muelle de pasajeros.",
+      "it": "L’autorità portuale mantiene il legame marittimo dell’ex molo passeggeri."
+    }
+  },
+  {
+    "slug": "montevideo",
+    "name": "Montevideo",
+    "zhName": "蒙得维的亚大厦",
+    "address": "Landverhuizersplein",
+    "stop": "Wilhelminaplein",
+    "manager": "Vereniging van Eigenaars Gebouw Montevideo",
+    "access": "outdoors",
+    "copy": {
+      "en": "The tower is easy to pick out by the large M on its roof. Start near Landverhuizersplein and follow the quay toward Hotel New York to see how the tower changes the pier’s silhouette.",
+      "zh": "屋顶的大字母 M 是辨认这座塔楼的标志。从 Landverhuizersplein 沿水边走向纽约酒店，可从不同角度看它如何改变码头的天际线。",
+      "nl": "De grote M op het dak maakt de toren herkenbaar. Loop van het Landverhuizersplein naar Hotel New York om het silhouet van de pier te zien veranderen.",
+      "de": "Das große M auf dem Dach macht den Turm erkennbar. Auf dem Weg vom Landverhuizersplein zum Hotel New York verändert sich die Silhouette der Halbinsel.",
+      "fr": "Le grand M sur le toit permet de repérer la tour. En marchant du Landverhuizersplein vers l’hôtel New York, observez son effet sur la silhouette du quai.",
+      "es": "La gran M del tejado distingue a esta torre. Camina desde Landverhuizersplein hacia el Hotel New York para ver cómo cambia el perfil del muelle.",
+      "it": "La grande M sul tetto rende riconoscibile la torre. Cammina da Landverhuizersplein verso l’Hotel New York per osservare come cambia il profilo del molo."
+    },
+    "source": "https://en.wikipedia.org/wiki/Montevideo_%28Rotterdam%29",
+    "geo": "51.90361;4.48556",
+    "photo": {
+      "src": "/nearby/montevideo.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Montevideo%28Rotterdam%29.jpg"
+    },
+    "managerSource": "https://companyinfo.nl/organisatieprofiel/overige-belangenbehartiging-n-e-g/vereniging-van-eigenaars-woningappartementen-loft-city-sky-gebouw-montevideo-te-rotterdam-rijswijk-24457873-244578730000",
+    "viewpoint": "Landverhuizersplein",
+    "shot": {
+      "en": "The rooftop M with an unobstructed line of sight",
+      "zh": "选无遮拦角度拍屋顶的大字母 M",
+      "nl": "De M op het dak vanuit een vrij zichtpunt",
+      "de": "Das M auf dem Dach aus freier Sicht",
+      "fr": "Le M du toit depuis un point dégagé",
+      "es": "La M del tejado desde un punto despejado",
+      "it": "La M sul tetto da un punto libero"
+    },
+    "history": {
+      "en": "Montevideo belongs to the wave of high-rise housing that reshaped Kop van Zuid after the arrival of the Erasmus Bridge.",
+      "zh": "伊拉斯谟大桥通车后，高层住宅逐步改变南岸港区，Montevideo 是其中一座。",
+      "nl": "Montevideo hoort bij de woontorens die de Kop van Zuid na de komst van de brug veranderden.",
+      "de": "Montevideo gehört zu den Wohntürmen, die Kop van Zuid nach dem Brückenbau veränderten.",
+      "fr": "Montevideo appartient aux tours résidentielles qui ont transformé Kop van Zuid après l’arrivée du pont.",
+      "es": "Montevideo forma parte de las torres residenciales que transformaron Kop van Zuid tras la apertura del puente.",
+      "it": "Montevideo fa parte delle torri residenziali che hanno trasformato Kop van Zuid dopo l’apertura del ponte."
+    }
+  },
+  {
+    "slug": "rijnhaven",
+    "name": "Rijnhaven",
+    "zhName": "莱茵港",
+    "address": "Rijnhavenkade",
+    "stop": "Rijnhaven",
+    "manager": "Gemeente Rotterdam",
+    "access": "outdoors",
+    "copy": {
+      "en": "This former working harbour lies between Wilhelminapier and Katendrecht. Use Rijnhavenbrug to link the two quays and take in the floating buildings and retained harbour edges. Follow local signs where waterfront construction changes access.",
+      "zh": "这处旧作业港池位于威廉明娜码头和卡滕德雷赫特之间。可经 Rijnhavenbrug 串联两岸，观察水上建筑和保留下来的港池边缘。施工期间以现场通行指示为准。",
+      "nl": "De Rijnhavenbrug verbindt de oude havenkades tussen Wilhelminapier en Katendrecht. Bekijk de drijvende gebouwen en volg de borden bij werkzaamheden.",
+      "de": "Die Rijnhavenbrug verbindet die alten Kais zwischen Wilhelminapier und Katendrecht. Beachte die schwimmenden Gebäude und die Beschilderung an Baustellen.",
+      "fr": "Le pont du Rijnhaven relie les anciens quais du Wilhelminapier et de Katendrecht. Observez les bâtiments flottants et suivez la signalisation des travaux.",
+      "es": "El puente Rijnhavenbrug une los antiguos muelles de Wilhelminapier y Katendrecht. Observa los edificios flotantes y sigue las indicaciones de obra.",
+      "it": "Il Rijnhavenbrug collega le vecchie banchine di Wilhelminapier e Katendrecht. Osserva gli edifici galleggianti e segui la segnaletica dei lavori."
+    },
+    "source": "https://www.rotterdam.nl/rijnhaven",
+    "photo": {
+      "src": "/nearby/rijnhaven.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rotterdam_-_Rijnhaven.jpg"
+    },
+    "viewpoint": "Rijnhavenbrug",
+    "shot": {
+      "en": "Harbour edges, floating buildings and reflections",
+      "zh": "用港池边线、浮动建筑和倒影构图",
+      "nl": "Havenkades, drijvende gebouwen en weerspiegelingen",
+      "de": "Hafenkanten, schwimmende Bauten und Spiegelungen",
+      "fr": "Quais, bâtiments flottants et reflets",
+      "es": "Muelles, edificios flotantes y reflejos",
+      "it": "Banchine, edifici galleggianti e riflessi"
+    },
+    "history": {
+      "en": "The shape of the basin still reflects its former role as working port infrastructure.",
+      "zh": "港池的形状仍能看出原先作为货运港口设施的用途。",
+      "nl": "De vorm van het bassin verwijst naar zijn vroegere havenfunctie.",
+      "de": "Die Form des Beckens erinnert an die frühere Nutzung als Arbeitshafen.",
+      "fr": "La forme du bassin rappelle sa fonction portuaire d’origine.",
+      "es": "La forma de la dársena recuerda su antigua función portuaria.",
+      "it": "La forma del bacino ricorda l’antica funzione portuale."
+    }
+  },
+  {
+    "slug": "fenix",
+    "name": "Fenix",
+    "zhName": "凤凰移民艺术博物馆",
+    "address": "Paul Nijghkade 5",
+    "stop": "Rijnhaven",
+    "manager": "Fenix",
+    "access": "venue",
+    "copy": {
+      "en": "Fenix explores migration in a restored port warehouse. Its double-helix Tornado stair rises above the roof. Give the galleries their own visit time before continuing around Katendrecht.",
+      "zh": "凤凰移民艺术博物馆利用旧港口仓库讲述迁徙故事，双螺旋的「龙卷风」楼梯高出屋顶。建议给展厅预留单独时间，再继续游览卡滕德雷赫特。",
+      "nl": "Het migratiemuseum zit in een gerestaureerde havenloods. De dubbele wenteltrap Tornado steekt boven het dak uit. Trek tijd uit voor de zalen.",
+      "de": "Das Migrationsmuseum nutzt eine restaurierte Lagerhalle. Die doppelte Wendeltreppe Tornado ragt über das Dach. Plane Zeit für die Ausstellungen ein.",
+      "fr": "Ce musée de la migration occupe un entrepôt restauré. Son escalier à double hélice Tornado dépasse du toit. Prévoyez du temps pour les expositions.",
+      "es": "El museo de la migración ocupa un almacén restaurado. La escalera de doble hélice Tornado sobresale del tejado. Reserva tiempo para las salas.",
+      "it": "Il museo della migrazione occupa un magazzino restaurato. La scala a doppia elica Tornado sporge dal tetto. Dedica tempo alle sale espositive."
+    },
+    "source": "https://www.fenix.nl/en/plan-your-visit/",
+    "photo": {
+      "src": "/nearby/fenix.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:FENIX_museum_building%2C_Katendrecht%2C_Rotterdam.jpg"
+    },
+    "viewpoint": "Paul Nijghkade",
+    "shot": {
+      "en": "The Tornado above the horizontal warehouse roof",
+      "zh": "拍「龙卷风」楼梯跃出仓库水平屋顶的轮廓",
+      "nl": "De Tornado boven het horizontale loods­dak",
+      "de": "Der Tornado über dem waagerechten Lagerhallendach",
+      "fr": "Le Tornado au-dessus du toit horizontal de l’entrepôt",
+      "es": "El Tornado sobre el tejado horizontal del almacén",
+      "it": "Il Tornado sopra il tetto orizzontale del magazzino"
+    },
+    "history": {
+      "en": "The quays beside the warehouse were points of departure and arrival, giving the museum’s migration theme a local setting.",
+      "zh": "仓库旁的码头曾接送往来旅客，让博物馆的迁徙主题与场地本身相连。",
+      "nl": "De kades waren plekken van vertrek en aankomst en geven het migratiethema een plaatselijke context.",
+      "de": "Die Kais waren Orte der Abfahrt und Ankunft und geben dem Migrationsthema einen örtlichen Bezug.",
+      "fr": "Les quais de départ et d’arrivée ancrent le thème des migrations dans le lieu.",
+      "es": "Los muelles de salida y llegada conectan el tema migratorio con el lugar.",
+      "it": "Le banchine di partenza e arrivo legano il tema della migrazione al luogo."
+    }
+  },
+  {
+    "slug": "ss-rotterdam",
+    "name": "ss Rotterdam",
+    "zhName": "鹿特丹号蒸汽邮轮",
+    "address": "3e Katendrechtse Hoofd 25",
+    "stop": "Rijnhaven",
+    "manager": "ss Rotterdam",
+    "access": "venue",
+    "copy": {
+      "en": "The former Holland America Line flagship is moored at the end of Katendrecht. Choose a ship tour for the interiors, or view the bow and upper decks from the quay before walking back along the peninsula.",
+      "zh": "这艘荷美邮轮公司的旧旗舰停靠于卡滕德雷赫特半岛尽头。可报名参观船舱，或在岸上看船首和上层甲板，再沿半岛步行返回。",
+      "nl": "Het voormalige vlaggenschip van de Holland-Amerika Lijn ligt aan het uiteinde van Katendrecht. Boek een rondleiding of bekijk de boeg en dekken vanaf de kade.",
+      "de": "Das frühere Flaggschiff der Holland-Amerika Linie liegt am Ende von Katendrecht. Buche eine Führung oder betrachte Bug und Decks vom Kai.",
+      "fr": "L’ancien navire amiral de la Holland America Line est amarré à la pointe de Katendrecht. Visitez les intérieurs ou observez la proue et les ponts depuis le quai.",
+      "es": "El antiguo buque insignia de la Holland America Line está amarrado en la punta de Katendrecht. Visita el interior o contempla la proa y las cubiertas desde el muelle.",
+      "it": "L’ex nave ammiraglia della Holland America Line è ormeggiata all’estremità di Katendrecht. Visita gli interni o osserva prua e ponti dalla banchina."
+    },
+    "source": "https://ssrotterdam.com/",
+    "geo": "51.89778;4.47417",
+    "photo": {
+      "src": "/nearby/ss-rotterdam.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:De_SS_Rotterdam.jpeg"
+    },
+    "viewpoint": "3e Katendrechtse Hoofd",
+    "shot": {
+      "en": "The bow and stacked decks from the quay",
+      "zh": "从岸上拍船首与层叠甲板",
+      "nl": "Boeg en gestapelde dekken vanaf de kade",
+      "de": "Bug und übereinanderliegende Decks vom Kai",
+      "fr": "Proue et ponts superposés depuis le quai",
+      "es": "Proa y cubiertas superpuestas desde el muelle",
+      "it": "Prua e ponti sovrapposti dalla banchina"
+    },
+    "history": {
+      "en": "The ship connects Rotterdam’s passenger liner history to the present-day waterfront.",
+      "zh": "停泊在这里的邮轮把鹿特丹远洋客运史与今天的滨水区联系起来。",
+      "nl": "Het schip verbindt de geschiedenis van de passagiersvaart met de huidige waterkant.",
+      "de": "Das Schiff verbindet die Geschichte der Passagierschifffahrt mit dem heutigen Ufer.",
+      "fr": "Le navire relie l’histoire des paquebots au front de mer actuel.",
+      "es": "El barco vincula la historia de los transatlánticos con la ribera actual.",
+      "it": "La nave collega la storia dei transatlantici al lungofiume di oggi."
+    }
+  },
+  {
+    "slug": "deliplein",
+    "name": "Deliplein",
+    "zhName": "德利广场",
+    "address": "Deliplein",
+    "stop": "Rijnhaven",
+    "manager": "Gemeente Rotterdam",
+    "access": "outdoors",
+    "copy": {
+      "en": "Small shopfronts and terraces frame this square in the former sailors’ district. Walk inland from the Rijnhaven quay and use the square as a break between the Fenix warehouses and the steamship.",
+      "zh": "小店立面和露台围成了这座旧水手街区的广场。从莱茵港岸边向内走，可以把这里当作凤凰仓库与鹿特丹号之间的休息点。",
+      "nl": "Kleine winkels en terrassen omringen het plein in de vroegere zeemansbuurt. Stop hier tussen de Fenixloodsen en het stoomschip.",
+      "de": "Kleine Läden und Terrassen säumen den Platz im früheren Seemannsviertel. Er bietet sich als Pause zwischen Fenix und dem Dampfschiff an.",
+      "fr": "De petites boutiques et des terrasses bordent cette place de l’ancien quartier des marins. Faites-y une pause entre Fenix et le paquebot.",
+      "es": "Tiendas pequeñas y terrazas rodean la plaza del antiguo barrio marinero. Haz una pausa aquí entre Fenix y el vapor.",
+      "it": "Piccoli negozi e terrazze circondano la piazza dell’ex quartiere dei marinai. Fermati qui tra Fenix e il piroscafo."
+    },
+    "source": "https://www.rotterdam.info/en/visit/guide/visit-katendrecht",
+    "photo": {
+      "src": "/nearby/deliplein.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Deliplein_Katendrecht_Rotterdam_1.jpg"
+    },
+    "viewpoint": "Deliplein",
+    "shot": {
+      "en": "Shopfronts and terraces from a corner of the square",
+      "zh": "站在广场一角拍连续店面和露台",
+      "nl": "Winkelpuien en terrassen vanaf een hoek van het plein",
+      "de": "Ladenfronten und Terrassen aus einer Platzecke",
+      "fr": "Devantures et terrasses depuis un angle de la place",
+      "es": "Escaparates y terrazas desde una esquina de la plaza",
+      "it": "Vetrine e dehors da un angolo della piazza"
+    },
+    "history": {
+      "en": "The square sits in a district shaped by sailors and Rotterdam’s early Chinese community.",
+      "zh": "广场所在街区曾是水手聚集地，也与鹿特丹早期华人社区的发展有关。",
+      "nl": "Het plein ligt in een wijk gevormd door zeelieden en de vroege Chinese gemeenschap.",
+      "de": "Der Platz liegt in einem Viertel, das Seeleute und die frühe chinesische Gemeinde prägten.",
+      "fr": "La place se trouve dans un quartier façonné par les marins et la première communauté chinoise.",
+      "es": "La plaza está en un barrio marcado por los marineros y la primera comunidad china.",
+      "it": "La piazza si trova in un quartiere segnato dai marinai e dalla prima comunità cinese."
+    }
+  },
+  {
+    "slug": "wereldmuseum",
+    "name": "Wereldmuseum Rotterdam",
+    "zhName": "鹿特丹世界博物馆",
+    "address": "Willemskade 25",
+    "stop": "Leuvehaven",
+    "manager": "Wereldmuseum",
+    "access": "venue",
+    "copy": {
+      "en": "The museum occupies a former yacht club on the north bank. The waterside façade reflects its maritime setting, while the galleries explore cultures and collections from around the world.",
+      "zh": "博物馆位于北岸一座原游艇俱乐部建筑内。临河立面保留着原有的滨水气质，展厅则以世界各地的文化与馆藏为主题。",
+      "nl": "Het museum huist in een voormalige jachtclub aan de noordelijke oever. In de zalen staan culturen en collecties uit de hele wereld centraal.",
+      "de": "Das Museum ist in einem früheren Yachtclub am Nordufer untergebracht. Die Ausstellungen widmen sich Kulturen und Sammlungen aus aller Welt.",
+      "fr": "Le musée occupe un ancien yacht-club sur la rive nord. Les salles présentent des cultures et des collections du monde entier.",
+      "es": "El museo ocupa un antiguo club náutico de la orilla norte. Sus salas muestran culturas y colecciones de todo el mundo.",
+      "it": "Il museo occupa un ex circolo nautico sulla sponda nord. Le sale presentano culture e collezioni di tutto il mondo."
+    },
+    "source": "https://rotterdam.wereldmuseum.nl/nl/plan-je-bezoek-in-het-wereldmuseum/openingstijden-en-prijzen",
+    "geo": "51.9079;4.4804",
+    "photo": {
+      "src": "/nearby/wereldmuseum.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rotterdam_wereldmuseum.jpg"
+    },
+    "viewpoint": "Willemskade",
+    "shot": {
+      "en": "A straight-on view of the former yacht club façade",
+      "zh": "正对旧游艇俱乐部建筑拍整座临河立面",
+      "nl": "De gevel van de voormalige jachtclub recht van voren",
+      "de": "Frontalansicht der Fassade des früheren Yachtclubs",
+      "fr": "Façade de l’ancien yacht-club vue de face",
+      "es": "Fachada frontal del antiguo club náutico",
+      "it": "Facciata frontale dell’ex circolo nautico"
+    },
+    "history": {
+      "en": "The former yacht club belongs to the maritime streetscape of the Scheepvaartkwartier.",
+      "zh": "旧游艇俱乐部是航运区滨水街景的一部分。",
+      "nl": "De voormalige jachtclub hoort bij het maritieme straatbeeld van het Scheepvaartkwartier.",
+      "de": "Der frühere Yachtclub gehört zum maritimen Straßenbild des Scheepvaartkwartier.",
+      "fr": "L’ancien yacht-club fait partie du paysage maritime du Scheepvaartkwartier.",
+      "es": "El antiguo club náutico forma parte del paisaje marítimo del Scheepvaartkwartier.",
+      "it": "L’ex circolo nautico fa parte del paesaggio marittimo dello Scheepvaartkwartier."
+    }
+  },
+  {
+    "slug": "veerhaven",
+    "name": "Veerhaven",
+    "zhName": "费尔港",
+    "address": "Veerhaven",
+    "stop": "Leuvehaven",
+    "manager": "Stichting Veerhaven",
+    "access": "outdoors",
+    "copy": {
+      "en": "Historic vessels and late nineteenth-century waterfront façades define this small harbour. Walk the basin’s perimeter and look back across the moorings toward the Scheepvaartkwartier houses.",
+      "zh": "历史船只和十九世纪末的滨水立面围绕这座小港。沿港池边缘环走，可从停泊船只之间回望航运区的老房子。",
+      "nl": "Historische schepen en laatnegentiende-eeuwse gevels omringen deze kleine haven. Loop om het bassin en kijk tussen de schepen door naar de huizen van het Scheepvaartkwartier.",
+      "de": "Historische Schiffe und Fassaden des späten 19. Jahrhunderts prägen den kleinen Hafen. Beim Rundgang am Becken sieht man die Häuser des Scheepvaartkwartier zwischen den Schiffen.",
+      "fr": "Des bateaux historiques et des façades de la fin du XIXe siècle entourent ce petit port. Faites le tour du bassin pour voir les maisons du Scheepvaartkwartier entre les bateaux.",
+      "es": "Barcos históricos y fachadas de finales del siglo XIX rodean este pequeño puerto. Bordea la dársena y mira las casas del Scheepvaartkwartier entre los barcos.",
+      "it": "Navi storiche e facciate di fine Ottocento circondano il piccolo porto. Costeggia il bacino per vedere tra le barche le case dello Scheepvaartkwartier."
+    },
+    "source": "https://www.veerhavenrotterdam.nl/",
+    "photo": {
+      "src": "/nearby/veerhaven.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Veerhaven_%28Rotterdam%291.jpg"
+    },
+    "viewpoint": "Veerhaven",
+    "shot": {
+      "en": "Historic moorings in front of waterfront townhouses",
+      "zh": "以历史船只作前景，滨水排屋作背景",
+      "nl": "Historische schepen voor de herenhuizen aan het water",
+      "de": "Historische Schiffe vor den Uferhäusern",
+      "fr": "Bateaux historiques devant les maisons du quai",
+      "es": "Barcos históricos delante de las casas del muelle",
+      "it": "Barche storiche davanti alle case sul molo"
+    },
+    "history": {
+      "en": "The basin preserves the relationship between harbour life and the townhouses of the shipping quarter.",
+      "zh": "港池保留了旧港生活与航运区联排住宅紧密相邻的格局。",
+      "nl": "Het bassin laat de samenhang tussen het havenleven en de herenhuizen zien.",
+      "de": "Das Becken zeigt die Verbindung zwischen Hafenleben und den Stadthäusern.",
+      "fr": "Le bassin rappelle le lien entre la vie portuaire et les maisons du quartier maritime.",
+      "es": "La dársena conserva el vínculo entre la vida portuaria y las casas del barrio naviero.",
+      "it": "Il bacino conserva il legame tra vita portuale e case del quartiere marittimo."
+    }
+  },
+  {
+    "slug": "het-park",
+    "name": "Het Park",
+    "zhName": "鹿特丹河畔公园",
+    "address": "Baden Powelllaan",
+    "stop": "Dijkzigt",
+    "manager": "Gemeente Rotterdam",
+    "access": "outdoors",
+    "copy": {
+      "en": "Curving paths, ponds and lawns give this landscape park a different pace from the riverfront. Start near the Euromast and follow paths past the water and mature trees toward the city side.",
+      "zh": "蜿蜒小路、池塘和草坪让这座风景式公园与繁忙河岸形成不同节奏。从欧洲桅杆塔一带进园，可沿水边和老树走向市区一侧。",
+      "nl": "Slenter vanaf de Euromast langs vijvers, grasvelden en oude bomen naar de stadszijde van het park.",
+      "de": "Spaziere vom Euromast auf geschwungenen Wegen an Teichen, Wiesen und alten Bäumen vorbei zur Stadtseite.",
+      "fr": "Depuis l’Euromast, suivez les allées sinueuses entre étangs, pelouses et grands arbres vers la ville.",
+      "es": "Desde la Euromast, sigue los senderos curvos entre estanques, praderas y árboles maduros hacia la ciudad.",
+      "it": "Dall’Euromast segui i sentieri curvi tra stagni, prati e alberi maturi verso la città."
+    },
+    "source": "https://www.rotterdam.nl/het-park",
+    "photo": {
+      "src": "/nearby/het-park.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Het_Park%2C_Rotterdam_DSCF5849.jpg"
+    },
+    "viewpoint": "Baden Powelllaan",
+    "shot": {
+      "en": "Trees and their reflections across a pond",
+      "zh": "隔池拍老树和倒影",
+      "nl": "Bomen en hun weerspiegeling over de vijver",
+      "de": "Bäume und ihre Spiegelung über den Teich",
+      "fr": "Arbres et reflets de l’autre côté de l’étang",
+      "es": "Árboles y reflejos desde la orilla del estanque",
+      "it": "Alberi e riflessi dalla riva dello stagno"
+    },
+    "history": {
+      "en": "The landscape garden uses irregular paths and open lawns to make the transition from the city to the river feel gradual.",
+      "zh": "风景园以不规则的小路和开敞草坪，让城市街道逐渐过渡到河岸。",
+      "nl": "Slingerpaden en grasvelden maken de overgang van stad naar rivier geleidelijk.",
+      "de": "Geschwungene Wege und Wiesen vermitteln zwischen Stadt und Fluss.",
+      "fr": "Allées sinueuses et pelouses ménagent une transition entre ville et fleuve.",
+      "es": "Senderos curvos y praderas suavizan la transición entre ciudad y río.",
+      "it": "Sentieri curvi e prati accompagnano il passaggio dalla città al fiume."
+    }
+  },
+  {
+    "slug": "euromast",
+    "name": "Euromast",
+    "zhName": "欧洲桅杆塔",
+    "address": "Parkhaven 20",
+    "stop": "Dijkzigt",
+    "manager": "Euromast",
+    "access": "venue",
+    "copy": {
+      "en": "Built for the 1960 Floriade, the tower looks over Het Park and the river. Visit on a clear day to trace the bridge, harbour basins and the route of your waterfront walk from above.",
+      "zh": "这座塔为 1960 年花卉博览会而建，可俯瞰河畔公园和新马斯河。能见度好时，可从高处辨认大桥、港池和走过的滨水路线。",
+      "nl": "De toren werd gebouwd voor de Floriade van 1960. Bij helder weer zie je de brug, de havenbekkens en je wandelroute langs het water.",
+      "de": "Der Turm entstand zur Floriade 1960. Bei klarer Sicht erkennt man die Brücke, die Hafenbecken und den eigenen Weg am Ufer.",
+      "fr": "La tour a été construite pour la Floriade de 1960. Par temps clair, repérez le pont, les bassins et le parcours que vous avez suivi le long de l’eau.",
+      "es": "La torre se construyó para la Floriade de 1960. Con cielo despejado se distinguen el puente, las dársenas y el recorrido a pie por la ribera.",
+      "it": "La torre fu costruita per la Floriade del 1960. Con buona visibilità si riconoscono il ponte, i bacini portuali e il percorso lungo il fiume."
+    },
+    "source": "https://euromast.nl/",
+    "geo": "51.906111;4.465833",
+    "photo": {
+      "src": "/nearby/euromast.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rotterdam_euromast.jpg"
+    },
+    "viewpoint": "Parkhaven",
+    "shot": {
+      "en": "Tower from the harbour or bridge skyline from the deck",
+      "zh": "港湾取景拍塔身，登塔则取景大桥和天际线",
+      "nl": "Toren vanaf de haven of brug en skyline vanaf het dek",
+      "de": "Turm vom Hafen oder Brücke und Skyline von der Plattform",
+      "fr": "Tour depuis le port ou pont et skyline depuis la plateforme",
+      "es": "Torre desde el puerto o puente y skyline desde el mirador",
+      "it": "Torre dal porto oppure ponte e skyline dalla piattaforma"
+    },
+    "history": {
+      "en": "The tower turned a riverside exhibition site into a permanent lookout for the city and port.",
+      "zh": "这座塔把滨河展览场地变成了长期俯瞰城市与港口的观景地。",
+      "nl": "De toren maakte van het tentoonstellingsterrein een blijvend uitzichtpunt over stad en haven.",
+      "de": "Der Turm machte das Ausstellungsgelände zu einem dauerhaften Aussichtspunkt über Stadt und Hafen.",
+      "fr": "La tour a transformé le site d’exposition en belvédère permanent sur la ville et le port.",
+      "es": "La torre convirtió el recinto expositivo en un mirador permanente sobre la ciudad y el puerto.",
+      "it": "La torre trasformò l’area espositiva in un belvedere permanente su città e porto."
+    }
+  },
+  {
+    "slug": "maastunnel",
+    "name": "Maastunnel",
+    "zhName": "马斯隧道",
+    "address": "Parkkade, Maastunnel Noord",
+    "stop": "Dijkzigt",
+    "manager": "Gemeente Rotterdam",
+    "access": "outdoors",
+    "copy": {
+      "en": "The tunnel opened in 1942 and still links the banks below the Nieuwe Maas. Use the signed pedestrian entrance on the north bank and look for the wooden escalators and tiled passage.",
+      "zh": "隧道于 1942 年通行，至今仍从新马斯河下连接两岸。由北岸有标识的行人入口进入，可留意木扶梯和铺砖的通道。",
+      "nl": "De tunnel uit 1942 loopt onder de Nieuwe Maas. Gebruik de voetgangersingang op de noordelijke oever en let op de houten roltrappen en betegelde doorgang.",
+      "de": "Der Tunnel von 1942 führt unter der Nieuwe Maas hindurch. Nutze den Fußgängereingang am Nordufer und achte auf Holzrolltreppen und Fliesen.",
+      "fr": "Le tunnel ouvert en 1942 passe sous la Nouvelle Meuse. Prenez l’entrée piétonne de la rive nord et remarquez les escalators en bois et le passage carrelé.",
+      "es": "El túnel de 1942 cruza bajo el Nieuwe Maas. Usa el acceso peatonal de la orilla norte y fíjate en las escaleras mecánicas de madera y los azulejos.",
+      "it": "La galleria del 1942 passa sotto la Nieuwe Maas. Usa l’accesso pedonale sulla riva nord e osserva le scale mobili in legno e il passaggio piastrellato."
+    },
+    "source": "https://www.rotterdam.nl/maastunnel",
+    "photo": {
+      "src": "/nearby/maastunnel.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Maastunnel_Rotterdam_Maastunnel_Rotterdam%2C_Bestanddeelnr_901-5463.jpg"
+    },
+    "viewpoint": "Parkkade",
+    "shot": {
+      "en": "The pedestrian portal and its riverfront setting",
+      "zh": "从岸边拍行人入口和周围河岸环境",
+      "nl": "Voetgangersingang met de rivieromgeving",
+      "de": "Fußgängereingang mit seiner Umgebung am Fluss",
+      "fr": "Entrée piétonne dans son cadre fluvial",
+      "es": "Entrada peatonal y su entorno junto al río",
+      "it": "Ingresso pedonale nel suo contesto fluviale"
+    },
+    "history": {
+      "en": "The pedestrian and cycle passages show how the tunnel was designed for several kinds of traffic.",
+      "zh": "行人和自行车通道体现了隧道兼顾多种交通方式的设计。",
+      "nl": "De voetgangers- en fietspassages tonen het ontwerp voor verschillende soorten verkeer.",
+      "de": "Die Fußgänger- und Radpassagen zeigen die Planung für verschiedene Verkehrsarten.",
+      "fr": "Les passages piétons et cyclables illustrent la conception pour plusieurs modes de déplacement.",
+      "es": "Los pasos peatonales y ciclistas muestran un diseño para varios tipos de tráfico.",
+      "it": "I passaggi pedonali e ciclabili mostrano il progetto per diversi tipi di traffico."
+    }
+  },
+  {
+    "slug": "kunsthal",
+    "name": "Kunsthal Rotterdam",
+    "zhName": "鹿特丹艺术厅",
+    "address": "Westzeedijk 341",
+    "stop": "Dijkzigt",
+    "manager": "Kunsthal Rotterdam",
+    "access": "venue",
+    "copy": {
+      "en": "This OMA building makes the slope between the street and Museumpark part of the architecture. Follow the outside ramp to understand the changing levels, then allow time for the temporary exhibitions.",
+      "zh": "OMA 把街道与博物馆公园之间的高差纳入建筑设计。沿外侧斜坡走一段，可以看清各层关系，再留时间参观当期展览。",
+      "nl": "OMA verwerkte het hoogteverschil tussen de straat en het Museumpark in het gebouw. Volg de helling buiten en bezoek vervolgens de tijdelijke tentoonstellingen.",
+      "de": "OMA bezog den Höhenunterschied zwischen Straße und Museumpark in das Gebäude ein. Folge der Außenrampe und besuche anschließend die Wechselausstellungen.",
+      "fr": "OMA a intégré la pente entre la rue et le Museumpark au bâtiment. Suivez la rampe extérieure avant de visiter les expositions temporaires.",
+      "es": "OMA integró el desnivel entre la calle y Museumpark en el edificio. Recorre la rampa exterior y visita después las exposiciones temporales.",
+      "it": "OMA ha integrato il dislivello tra strada e Museumpark nell’edificio. Segui la rampa esterna e visita poi le mostre temporanee."
+    },
+    "source": "https://www.rotterdam.info/nl/visit/finder-locations/kunsthal-rotterdam",
+    "geo": "51.911;4.473",
+    "photo": {
+      "src": "/nearby/kunsthal.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kunsthal_Rotterdam.JPG"
+    },
+    "viewpoint": "Westzeedijk",
+    "shot": {
+      "en": "The ramp against the layered elevations",
+      "zh": "把室外斜坡与层叠的立面一并纳入画面",
+      "nl": "De hellingbaan tegenover de verspringende gevels",
+      "de": "Rampe und gestaffelte Fassaden in einem Bild",
+      "fr": "Rampe et façades étagées dans le même cadre",
+      "es": "Rampa y fachadas escalonadas en el mismo encuadre",
+      "it": "Rampa e facciate su più livelli nella stessa inquadratura"
+    },
+    "history": {
+      "en": "Opened in 1992, the Kunsthal made circulation and temporary exhibitions central to its design.",
+      "zh": "艺术厅于 1992 年开放，内部动线与临时展览是设计的核心。",
+      "nl": "De Kunsthal uit 1992 stelt looproutes en tijdelijke tentoonstellingen centraal.",
+      "de": "In der 1992 eröffneten Kunsthal prägen Wegeführung und Wechselausstellungen das Konzept.",
+      "fr": "Ouverte en 1992, la Kunsthal place parcours et expositions temporaires au cœur de sa conception.",
+      "es": "Inaugurada en 1992, la Kunsthal da prioridad al recorrido y a las exposiciones temporales.",
+      "it": "Inaugurata nel 1992, la Kunsthal pone al centro percorsi e mostre temporanee."
+    }
+  },
+  {
+    "slug": "depot-boijmans",
+    "name": "Depot Boijmans Van Beuningen",
+    "zhName": "博伊曼斯艺术仓库",
+    "address": "Museumpark 24",
+    "stop": "Eendrachtsplein",
+    "manager": "Museum Boijmans Van Beuningen",
+    "access": "venue",
+    "copy": {
+      "en": "The mirrored bowl reflects the Museumpark skyline and stores the museum’s collection. Walk around the outside for different reflections and reserve a visit if you want to see the storage building from inside.",
+      "zh": "这座镜面碗形建筑储存博物馆藏品，同时映出博物馆公园的天际线。沿外部走一圈能看到不同反射，想进入仓库参观可提前订票。",
+      "nl": "De spiegelende kom bewaart de museumcollectie. Loop eromheen voor wisselende weerspiegelingen en reserveer als je de opslag van binnen wilt zien.",
+      "de": "Die verspiegelte Schale beherbergt die Sammlung. Ein Rundgang zeigt wechselnde Spiegelungen. Für Einblicke ins Depot empfiehlt sich eine Reservierung.",
+      "fr": "Le bol couvert de miroirs abrite les collections. Faites-en le tour pour suivre les reflets et réservez si vous souhaitez découvrir les réserves.",
+      "es": "El cuenco espejado alberga la colección. Rodéalo para ver los reflejos y reserva si quieres visitar el interior del depósito.",
+      "it": "La struttura a coppa rivestita di specchi custodisce la collezione. Girale intorno per osservare i riflessi e prenota per vedere il deposito dall’interno."
+    },
+    "source": "https://www.boijmans.nl/en/Opening%20times",
+    "photo": {
+      "src": "/nearby/depot-boijmans.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rotterdam_Depot_Boijmans_Van_Beuningen_seen_from_the_east.jpg"
+    },
+    "viewpoint": "Museumpark 24",
+    "shot": {
+      "en": "Trees reflected in the mirrored bowl",
+      "zh": "拍树木在镜面碗形外墙上的弯曲倒影",
+      "nl": "Bomen weerspiegeld in de spiegelende kom",
+      "de": "Bäume als Spiegelbild in der gewölbten Fassade",
+      "fr": "Arbres reflétés dans le bol de miroirs",
+      "es": "Árboles reflejados en el cuenco de espejos",
+      "it": "Alberi riflessi nella struttura a coppa"
+    },
+    "history": {
+      "en": "Visitors can see how a museum stores and cares for works between exhibitions.",
+      "zh": "这里能看到作品在展览间歇如何入库和养护。",
+      "nl": "Bezoekers zien hoe een museum kunst tussen tentoonstellingen opslaat en verzorgt.",
+      "de": "Besucher sehen, wie ein Museum Werke zwischen Ausstellungen lagert und pflegt.",
+      "fr": "Les visiteurs découvrent comment un musée conserve les œuvres entre les expositions.",
+      "es": "Los visitantes ven cómo un museo guarda y cuida las obras entre exposiciones.",
+      "it": "I visitatori vedono come un museo custodisce le opere tra le mostre."
+    }
+  },
+  {
+    "slug": "nieuwe-instituut",
+    "name": "Nieuwe Instituut",
+    "zhName": "新研究所",
+    "address": "Museumpark 25",
+    "stop": "Eendrachtsplein",
+    "manager": "Nieuwe Instituut",
+    "access": "venue",
+    "copy": {
+      "en": "This institute covers architecture, design and digital culture. Make it a paired stop with Sonneveld House to connect contemporary exhibitions with the surviving domestic architecture across the road.",
+      "zh": "新研究所关注建筑、设计和数字文化。可与马路对面的松讷费尔德住宅一起参观，把当代展览与仍保留室内布置的现代主义住宅联系起来。",
+      "nl": "Het instituut behandelt architectuur, vormgeving en digitale cultuur. Combineer de tentoonstellingen met Huis Sonneveld aan de overkant.",
+      "de": "Das Institut widmet sich Architektur, Design und digitaler Kultur. Kombiniere die Ausstellungen mit einem Besuch im gegenüberliegenden Haus Sonneveld.",
+      "fr": "L’institut se consacre à l’architecture, au design et à la culture numérique. Associez les expositions à une visite de la maison Sonneveld, juste en face.",
+      "es": "El instituto se dedica a la arquitectura, el diseño y la cultura digital. Combina las exposiciones con una visita a la Casa Sonneveld, enfrente.",
+      "it": "L’istituto si occupa di architettura, design e cultura digitale. Abbina le mostre alla Casa Sonneveld, dall’altra parte della strada."
+    },
+    "source": "https://nieuweinstituut.nl/en/projects/plan-uw-bezoek",
+    "geo": "51.91472;4.47083",
+    "photo": {
+      "src": "/nearby/nieuwe-instituut.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rotterdam_Het_Nieuwe_Instituut_seen_in_front.jpg"
+    },
+    "viewpoint": "Museumpark 25",
+    "shot": {
+      "en": "The glazed entrance and the mass of the archive building",
+      "zh": "将玻璃入口与档案建筑的厚重体量放入同一画面",
+      "nl": "Glazen entree en het volume van het archiefgebouw",
+      "de": "Glaseingang und der Baukörper des Archivs",
+      "fr": "Entrée vitrée et volume du bâtiment des archives",
+      "es": "Entrada acristalada y volumen del edificio de archivos",
+      "it": "Ingresso vetrato e volume dell’edificio d’archivio"
+    },
+    "history": {
+      "en": "The archives put architectural drawings and design records alongside the changing exhibitions.",
+      "zh": "馆内档案与定期更换的展览并存，可从中了解建筑图纸和设计记录。",
+      "nl": "Het archief brengt bouwtekeningen en ontwerpstukken naast wisselende exposities.",
+      "de": "Das Archiv ergänzt wechselnde Ausstellungen um Bauzeichnungen und Entwurfsunterlagen.",
+      "fr": "Les archives complètent les expositions par des plans et des documents de conception.",
+      "es": "El archivo complementa las exposiciones con planos y documentos de diseño.",
+      "it": "L’archivio affianca alle mostre disegni e documenti di progettazione."
+    }
+  },
+  {
+    "slug": "sonneveld-house",
+    "name": "Huis Sonneveld",
+    "zhName": "松讷费尔德住宅",
+    "address": "Jongkindstraat 12",
+    "stop": "Eendrachtsplein",
+    "manager": "Nieuwe Instituut",
+    "access": "venue",
+    "copy": {
+      "en": "The 1933 house shows Dutch functionalism at domestic scale. Look for the ribbon windows, built-in fittings and the transition from living rooms to terraces as you move through the preserved interior.",
+      "zh": "这座 1933 年建成的住宅展现了荷兰功能主义如何应用在家庭尺度。参观保存下来的室内时，可以留意带形窗、固定家具和起居空间通往露台的方式。",
+      "nl": "De woning uit 1933 laat Nederlands functionalisme zien. Let binnen op de bandramen, ingebouwde meubels en de overgang naar de terrassen.",
+      "de": "Das Haus von 1933 zeigt niederländischen Funktionalismus. Achte auf Fensterbänder, Einbaumöbel und die Übergänge zu den Terrassen.",
+      "fr": "La maison de 1933 illustre le fonctionnalisme néerlandais. Repérez les fenêtres en bandeau, le mobilier intégré et le passage vers les terrasses.",
+      "es": "La casa de 1933 muestra el funcionalismo neerlandés. Observa las ventanas corridas, el mobiliario integrado y el paso hacia las terrazas.",
+      "it": "La casa del 1933 mostra il funzionalismo olandese. Nota le finestre a nastro, gli arredi integrati e il passaggio verso le terrazze."
+    },
+    "source": "https://nieuweinstituut.nl/en/projects/plan-uw-bezoek/openingstijden-en-prijzen",
+    "geo": "51.91556;4.47222",
+    "photo": {
+      "src": "/nearby/sonneveld-house.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Huis_Sonneveld_exterieur.jpg"
+    },
+    "viewpoint": "Jongkindstraat",
+    "shot": {
+      "en": "Ribbon windows and projecting terraces",
+      "zh": "从街边拍带形窗和挑出的露台",
+      "nl": "Bandramen en uitstekende terrassen",
+      "de": "Fensterbänder und auskragende Terrassen",
+      "fr": "Fenêtres en bandeau et terrasses en saillie",
+      "es": "Ventanas corridas y terrazas en voladizo",
+      "it": "Finestre a nastro e terrazze aggettanti"
+    },
+    "history": {
+      "en": "The preserved rooms illustrate how modernist ideas shaped everyday domestic routines.",
+      "zh": "保留下来的各个房间显示现代主义理念如何影响居家日常。",
+      "nl": "De bewaarde kamers laten zien hoe het modernisme het dagelijks wonen vormde.",
+      "de": "Die erhaltenen Räume zeigen den Einfluss der Moderne auf den Wohnalltag.",
+      "fr": "Les pièces conservées montrent l’influence du modernisme sur la vie domestique.",
+      "es": "Las habitaciones conservadas muestran cómo el modernismo cambió la vida doméstica.",
+      "it": "Gli ambienti conservati mostrano come il modernismo abbia cambiato la vita domestica."
+    }
+  },
+  {
+    "slug": "chabot-museum",
+    "name": "Chabot Museum",
+    "zhName": "沙博博物馆",
+    "address": "Museumpark 11",
+    "stop": "Eendrachtsplein",
+    "manager": "Chabot Museum",
+    "access": "venue",
+    "copy": {
+      "en": "A white modernist villa houses the museum dedicated to painter and sculptor Henk Chabot. Compare the villa’s simple exterior with the sculpture and expressionist work displayed inside.",
+      "zh": "一座白色现代主义别墅内设有画家兼雕塑家亨克·沙博的专题博物馆。可先观察简洁的外立面，再看室内陈列的雕塑与表现主义作品。",
+      "nl": "In deze witte modernistische villa zie je het werk van schilder en beeldhouwer Henk Chabot. Bekijk eerst de sobere gevel.",
+      "de": "Eine weiße modernistische Villa beherbergt die Werke des Malers und Bildhauers Henk Chabot. Schau dir vor dem Besuch die schlichte Fassade an.",
+      "fr": "Cette villa moderniste blanche présente les œuvres du peintre et sculpteur Henk Chabot. Observez sa façade sobre avant d’entrer.",
+      "es": "Una villa modernista blanca alberga la obra del pintor y escultor Henk Chabot. Observa su fachada austera antes de entrar.",
+      "it": "Una villa modernista bianca ospita le opere del pittore e scultore Henk Chabot. Osserva la facciata essenziale prima di entrare."
+    },
+    "source": "https://chabotmuseum.nl/",
+    "photo": {
+      "src": "/nearby/chabot-museum.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rotterdam_museumpark11.jpg"
+    },
+    "viewpoint": "Museumpark 11",
+    "shot": {
+      "en": "White volumes and the villa’s rounded corner",
+      "zh": "突出白色体块和别墅的弧形转角",
+      "nl": "Witte volumes en de ronde hoek van de villa",
+      "de": "Weiße Baukörper und die runde Ecke der Villa",
+      "fr": "Volumes blancs et angle arrondi de la villa",
+      "es": "Volúmenes blancos y esquina curva de la villa",
+      "it": "Volumi bianchi e angolo curvo della villa"
+    },
+    "history": {
+      "en": "The villa adds a domestic-scale example of modernist architecture to the museum district.",
+      "zh": "这座别墅让博物馆区有了一处可近距离观察的现代主义住宅实例。",
+      "nl": "De villa toont modernistische woonarchitectuur op kleine schaal.",
+      "de": "Die Villa zeigt moderne Wohnarchitektur im kleinen Maßstab.",
+      "fr": "La villa offre un exemple de modernisme à l’échelle d’une maison.",
+      "es": "La villa ofrece un ejemplo de modernismo a escala doméstica.",
+      "it": "La villa offre un esempio di modernismo a scala domestica."
+    }
+  },
+  {
+    "slug": "museumpark",
+    "name": "Museumpark",
+    "zhName": "博物馆公园",
+    "address": "Museumpark",
+    "stop": "Dijkzigt",
+    "manager": "Gemeente Rotterdam",
+    "access": "outdoors",
+    "copy": {
+      "en": "The park connects the museum buildings around its edges. Use it as an outdoor route from the Westzeedijk by the Kunsthal toward the mirrored Depot and the villas at the north end.",
+      "zh": "公园把边缘的多座博物馆串联起来。从艺术厅旁的 Westzeedijk 走进公园，可一路走向镜面仓库和北端的别墅群。",
+      "nl": "Het park verbindt de musea. Wandel van de Kunsthal aan de Westzeedijk naar het spiegelende Depot en de villa’s aan de noordkant.",
+      "de": "Der Park verbindet die Museen. Gehe von der Kunsthal am Westzeedijk zum verspiegelten Depot und zu den Villen am Nordrand.",
+      "fr": "Le parc relie les musées. Marchez de la Kunsthal, sur le Westzeedijk, jusqu’au Depot aux miroirs et aux villas du côté nord.",
+      "es": "El parque conecta los museos. Camina desde la Kunsthal, en Westzeedijk, hasta el Depot espejado y las villas del extremo norte.",
+      "it": "Il parco collega i musei. Cammina dalla Kunsthal sul Westzeedijk al Depot a specchi e alle ville sul lato nord."
+    },
+    "source": "https://www.rotterdam.info/nl/visit/goed-om-te-weten/stadswandeling-rotterdam",
+    "photo": {
+      "src": "/nearby/museumpark.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Museumpark_%40_Rotterdam_%2830494354191%29.jpg"
+    },
+    "viewpoint": "Museumpark",
+    "shot": {
+      "en": "Park paths leading the eye toward the museum buildings",
+      "zh": "让公园小径成为通向博物馆建筑的引导线",
+      "nl": "Parkpaden als zichtlijn naar de museumgebouwen",
+      "de": "Parkwege als Blickachse zu den Museumsbauten",
+      "fr": "Allées du parc menant le regard vers les musées",
+      "es": "Senderos del parque que llevan la mirada hacia los museos",
+      "it": "Sentieri del parco che guidano lo sguardo verso i musei"
+    },
+    "history": {
+      "en": "The park links historic villas and later cultural buildings in a single pedestrian landscape.",
+      "zh": "这里以步行空间把历史别墅和后来兴建的文化设施连成一片。",
+      "nl": "Het park verbindt historische villa’s en latere cultuurgebouwen voor voetgangers.",
+      "de": "Der Park verbindet historische Villen und jüngere Kulturbauten für Fußgänger.",
+      "fr": "Le parc relie à pied villas historiques et équipements culturels plus récents.",
+      "es": "El parque conecta a pie villas históricas y edificios culturales más recientes.",
+      "it": "Il parco collega a piedi ville storiche ed edifici culturali più recenti."
+    }
+  },
+  {
+    "slug": "witte-de-withstraat",
+    "name": "Witte de Withstraat",
+    "zhName": "威特德维特街",
+    "address": "Witte de Withstraat",
+    "stop": "Eendrachtsplein",
+    "manager": "Gemeente Rotterdam",
+    "access": "outdoors",
+    "copy": {
+      "en": "Galleries, cafés and restaurants line the street between Museumpark and the city centre. A daytime walk makes the shopfronts and side-street art easier to see, while evenings suit a food stop.",
+      "zh": "画廊、咖啡馆和餐厅排列在博物馆公园与市中心之间。白天便于看店铺立面与支路街头艺术，晚上适合停下来用餐。",
+      "nl": "Galeries en cafés liggen tussen het Museumpark en het centrum. Overdag vallen de etalages en straatkunst op, ’s avonds zijn er restaurants.",
+      "de": "Galerien und Cafés säumen die Straße zwischen Museumpark und Zentrum. Tagsüber sieht man Schaufenster und Straßenkunst gut, abends bieten sich die Restaurants an.",
+      "fr": "Galéries et cafés jalonnent la rue entre le Museumpark et le centre. Venez de jour pour les vitrines et l’art de rue, puis revenez pour dîner.",
+      "es": "Galerías y cafés ocupan la calle que une Museumpark con el centro. Pasea de día para ver escaparates y arte urbano, o ven a cenar por la noche.",
+      "it": "Gallerie e caffè fiancheggiano la strada tra Museumpark e il centro. Passeggia di giorno per vetrine e arte urbana, oppure vieni a cena."
+    },
+    "source": "https://nl.wikipedia.org/wiki/Witte_de_Withstraat_%28Rotterdam%29",
+    "photo": {
+      "src": "/nearby/witte-de-withstraat.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Galerie_Ecce_streetview%2C_Rotterdam_2018.jpg"
+    },
+    "viewpoint": "Witte de Withstraat",
+    "shot": {
+      "en": "Gallery frontage and street art in the side streets",
+      "zh": "拍画廊店面和支路里的街头艺术",
+      "nl": "Galeriepuien en straatkunst in de zijstraten",
+      "de": "Galeriefassaden und Straßenkunst in den Seitenstraßen",
+      "fr": "Devantures de galeries et art dans les rues adjacentes",
+      "es": "Fachadas de galerías y arte en las calles laterales",
+      "it": "Vetrine delle gallerie e arte nelle vie laterali"
+    },
+    "history": {
+      "en": "The street’s galleries and small frontages show a different side of the museum district.",
+      "zh": "街道的画廊和窄面店铺呈现博物馆区另一种街道尺度。",
+      "nl": "Galeries en smalle puien laten een andere kant van de museumwijk zien.",
+      "de": "Galerien und schmale Fassaden zeigen eine andere Seite des Museumsviertels.",
+      "fr": "Galeries et petites devantures montrent un autre visage du quartier des musées.",
+      "es": "Las galerías y fachadas estrechas muestran otra cara del barrio de los museos.",
+      "it": "Gallerie e piccoli fronti mostrano un altro volto del quartiere dei musei."
+    }
+  },
+  {
+    "slug": "maritime-museum",
+    "name": "Maritiem Museum Rotterdam",
+    "zhName": "鹿特丹海事博物馆",
+    "address": "Leuvehaven 1",
+    "stop": "Beurs",
+    "manager": "Maritiem Museum Rotterdam",
+    "access": "venue",
+    "copy": {
+      "en": "Start with the museum displays, then walk beside Leuvehaven to see vessels and harbour equipment in context. The connection between the indoor collections and the quays is the strength of this stop.",
+      "zh": "可先参观室内展览，再沿卢弗港看船只与港口设备。把室内藏品与真实码头环境联系起来，是这里最值得花时间的看点。",
+      "nl": "Begin bij de binnenexposities en bekijk daarna langs de Leuvehaven de historische schepen en havenwerktuigen.",
+      "de": "Beginne mit den Ausstellungen drinnen und sieh dir anschließend die historischen Schiffe und Hafengeräte am Leuvehaven an.",
+      "fr": "Commencez par les expositions, puis longez le Leuvehaven pour découvrir les bateaux et les équipements portuaires.",
+      "es": "Empieza por las exposiciones y bordea después Leuvehaven para ver los barcos y los equipos portuarios.",
+      "it": "Inizia dalle mostre e costeggia poi il Leuvehaven per osservare navi e attrezzature portuali."
+    },
+    "source": "https://maritiemmuseum.nl/en/plan-your-visit/opening-hours",
+    "geo": "51.9175;4.4821",
+    "photo": {
+      "src": "/nearby/maritime-museum.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Maritiem_Museum_Rotterdam_1_Fotografie_Marco_de_Swart.jpg"
+    },
+    "viewpoint": "Leuvehaven",
+    "shot": {
+      "en": "Historic boats and lifting equipment along the basin",
+      "zh": "沿港池拍历史船只和起重设备",
+      "nl": "Historische schepen en hijswerktuigen aan het bassin",
+      "de": "Historische Schiffe und Hebegeräte am Becken",
+      "fr": "Bateaux historiques et appareils de levage au bord du bassin",
+      "es": "Barcos históricos y equipos de elevación en la dársena",
+      "it": "Navi storiche e attrezzature di sollevamento lungo il bacino"
+    },
+    "history": {
+      "en": "The quays preserve a link between the museum collections and the working methods of the old port.",
+      "zh": "岸边陈列把博物馆藏品与旧港的实际作业方式联系起来。",
+      "nl": "De kades verbinden de collectie met de werkwijzen van de oude haven.",
+      "de": "Die Kais verbinden die Sammlung mit den Arbeitsweisen des alten Hafens.",
+      "fr": "Les quais relient les collections aux métiers de l’ancien port.",
+      "es": "Los muelles vinculan la colección con los oficios del antiguo puerto.",
+      "it": "Le banchine collegano la collezione ai mestieri dell’antico porto."
+    }
+  },
+  {
+    "slug": "destroyed-city",
+    "name": "De Verwoeste Stad",
+    "zhName": "被毁灭的城市雕塑",
+    "address": "Plein 1940",
+    "stop": "Beurs",
+    "manager": "Gemeente Rotterdam",
+    "access": "outdoors",
+    "copy": {
+      "en": "Ossip Zadkine’s bronze figure reaches upwards around a void in the chest. Circle the sculpture on Plein 1940 to see how the silhouette changes against the harbour and the buildings behind it.",
+      "zh": "奥西普·扎德金的青铜人物双臂向上，胸口留有空洞。在 1940 广场绕着雕塑走一圈，可看剪影在港湾和后方建筑的衬托下如何变化。",
+      "nl": "De bronzen figuur van Ossip Zadkine reikt omhoog met een lege borstkas. Loop over Plein 1940 om het silhouet tegen verschillende achtergronden te zien.",
+      "de": "Die Bronzefigur von Ossip Zadkine streckt die Arme nach oben, ihre Brust bleibt hohl. Gehe auf dem Plein 1940 um sie herum, um die Silhouette aus mehreren Blickwinkeln zu sehen.",
+      "fr": "La figure en bronze d’Ossip Zadkine lève les bras autour d’un vide dans la poitrine. Faites-en le tour sur le Plein 1940 pour voir sa silhouette changer.",
+      "es": "La figura de bronce de Ossip Zadkine alza los brazos con un hueco en el pecho. Rodéala en Plein 1940 para ver su silueta desde varios ángulos.",
+      "it": "La figura in bronzo di Ossip Zadkine alza le braccia con un vuoto nel petto. Girale intorno su Plein 1940 per vedere la sagoma da più angolazioni."
+    },
+    "source": "https://www.bkor.nl/beelden/de-verwoeste-stad/",
+    "geo": "51.9176;4.4831",
+    "photo": {
+      "src": "/nearby/destroyed-city.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rotterdam_zadkine_monument.jpg"
+    },
+    "viewpoint": "Plein 1940",
+    "shot": {
+      "en": "A side angle that reveals the void in the bronze figure",
+      "zh": "从侧面拍出青铜人物胸口的空洞",
+      "nl": "Zijaanzicht waarin de leegte in de bronzen figuur zichtbaar is",
+      "de": "Seitenansicht mit sichtbarer Öffnung in der Bronzefigur",
+      "fr": "Angle de côté révélant le vide de la figure en bronze",
+      "es": "Ángulo lateral que deja ver el hueco de la figura",
+      "it": "Angolo laterale che mette in evidenza il vuoto della figura"
+    },
+    "history": {
+      "en": "The memorial addresses the destruction of Rotterdam in 1940 through the figure’s bodily absence.",
+      "zh": "雕塑用人物胸口的缺失表现鹿特丹在 1940 年遭受的破坏。",
+      "nl": "Het monument verbeeldt de verwoesting van 1940 via de leegte in het lichaam.",
+      "de": "Das Denkmal erinnert mit der Leerstelle im Körper an die Zerstörung von 1940.",
+      "fr": "Le vide dans le corps évoque la destruction de Rotterdam en 1940.",
+      "es": "El vacío del cuerpo evoca la destrucción de Róterdam en 1940.",
+      "it": "Il vuoto nel corpo evoca la distruzione di Rotterdam nel 1940."
+    }
+  },
+  {
+    "slug": "markthal",
+    "name": "Markthal",
+    "zhName": "鹿特丹拱廊市场",
+    "address": "Dominee Jan Scharpstraat 298",
+    "stop": "Blaak",
+    "manager": "Markthal Rotterdam",
+    "access": "venue",
+    "copy": {
+      "en": "The market fits beneath a horseshoe-shaped apartment arch. Enter from Binnenrotte to take in the ceiling artwork and the full interior span before exploring the stalls.",
+      "zh": "市场位于一座马蹄形住宅拱楼之下。从 Binnenrotte 一侧进场，先仰看天顶壁画和完整跨度，再走入摊位区。",
+      "nl": "De markt ligt onder een hoefijzervormig woongebouw. Kijk bij de ingang aan de Binnenrotte eerst naar het kunstwerk op het plafond.",
+      "de": "Die Markthalle liegt unter einem hufeisenförmigen Wohngebäude. Betritt sie von der Binnenrotte und schau zuerst zum Deckenkunstwerk hinauf.",
+      "fr": "Le marché s’inscrit sous un immeuble en fer à cheval. Entrez par la Binnenrotte et levez les yeux vers l’œuvre au plafond avant de parcourir les stands.",
+      "es": "El mercado está bajo un bloque de viviendas en forma de herradura. Entra por Binnenrotte y mira el mural del techo antes de recorrer los puestos.",
+      "it": "Il mercato è sotto un edificio residenziale a ferro di cavallo. Entra da Binnenrotte e alza lo sguardo verso l’opera sul soffitto prima di visitare i banchi."
+    },
+    "source": "https://markthal.nl/",
+    "photo": {
+      "src": "/nearby/markthal.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Markthal_Rotterdam.jpg"
+    },
+    "viewpoint": "Binnenrotte",
+    "shot": {
+      "en": "The entrance arch and the ceiling mural in a wide frame",
+      "zh": "从入口用广角拍拱形结构和天顶壁画",
+      "nl": "Entreeboog en plafondkunst in een groothoekbeeld",
+      "de": "Eingangsbogen und Deckenkunst in einer Weitwinkelaufnahme",
+      "fr": "Arche et œuvre du plafond en grand angle",
+      "es": "Arco de entrada y mural del techo en gran angular",
+      "it": "Arco d’ingresso e opera sul soffitto in grandangolo"
+    },
+    "history": {
+      "en": "The residential arch keeps housing and a covered food market on the same footprint.",
+      "zh": "住宅拱楼让居住空间和室内食品市场共用一处地块。",
+      "nl": "De woonboog verenigt woningen en een overdekte markt op hetzelfde terrein.",
+      "de": "Der Wohnbogen vereint Wohnungen und einen überdachten Lebensmittelmarkt auf derselben Fläche.",
+      "fr": "L’arche réunit logements et marché couvert sur une même emprise.",
+      "es": "El arco reúne viviendas y mercado cubierto en la misma parcela.",
+      "it": "L’arco riunisce abitazioni e mercato coperto nello stesso spazio."
+    }
+  },
+  {
+    "slug": "cube-houses",
+    "name": "Kubuswoningen",
+    "zhName": "立体方块屋",
+    "address": "Overblaak 70",
+    "stop": "Blaak",
+    "manager": "Kijk-Kubus",
+    "access": "venue",
+    "copy": {
+      "en": "Piet Blom’s tilted cubes sit on narrow stems above a pedestrian passage. Follow the passage toward the Oude Haven and visit the Kijk-Kubus to see how a tilted exterior affects the rooms.",
+      "zh": "皮特·布洛姆设计的倾斜立方体由细长支撑托起，下方是步行通道。可沿通道走向旧港，并进入示范屋观察倾斜外墙怎样影响室内空间。",
+      "nl": "De gekantelde kubussen van Piet Blom staan boven een voetgangerspassage. Loop richting de Oude Haven en bezoek de Kijk-Kubus voor de binnenkant.",
+      "de": "Piet Bloms gekippte Würfel stehen über einer Fußgängerpassage. Folge ihr zum Oude Haven und besuche das Schauhaus Kijk-Kubus.",
+      "fr": "Les cubes inclinés de Piet Blom surplombent un passage piéton. Suivez-le vers l’Oude Haven et visitez la maison témoin Kijk-Kubus.",
+      "es": "Los cubos inclinados de Piet Blom se alzan sobre un paso peatonal. Síguelo hacia Oude Haven y visita la casa museo Kijk-Kubus.",
+      "it": "I cubi inclinati di Piet Blom sorgono sopra un passaggio pedonale. Seguilo verso Oude Haven e visita la casa museo Kijk-Kubus."
+    },
+    "source": "https://www.rotterdam.info/nl/visit/finder-locations/kubuswoningen-kijk-kubus-museumwoning",
+    "geo": "51.92028;4.49056",
+    "photo": {
+      "src": "/nearby/cube-houses.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cube_Houses.jpg"
+    },
+    "viewpoint": "Overblaak",
+    "shot": {
+      "en": "Yellow cubes above the pedestrian passage",
+      "zh": "从步道向上取景，突出黄色立方体的倾斜角度",
+      "nl": "Gele kubussen boven de voetgangerspassage",
+      "de": "Gelbe Würfel über der Fußgängerpassage",
+      "fr": "Cubes jaunes au-dessus du passage piéton",
+      "es": "Cubos amarillos sobre el paso peatonal",
+      "it": "Cubi gialli sopra il passaggio pedonale"
+    },
+    "history": {
+      "en": "The scheme makes the pedestrian passage part of the housing project, linking the city and the old harbour.",
+      "zh": "这项住宅设计把公共步道纳入建筑群，连接市区与旧港。",
+      "nl": "De passage is deel van het woonproject en verbindt stad en Oude Haven.",
+      "de": "Die Passage ist Teil der Wohnanlage und verbindet Stadt und alten Hafen.",
+      "fr": "Le passage fait partie du projet résidentiel et relie la ville au vieux port.",
+      "es": "El paso forma parte del conjunto residencial y conecta la ciudad con el puerto antiguo.",
+      "it": "Il passaggio fa parte del complesso residenziale e collega città e porto antico."
+    }
+  },
+  {
+    "slug": "oude-haven",
+    "name": "Oude Haven",
+    "zhName": "鹿特丹旧港",
+    "address": "Oude Haven",
+    "stop": "Blaak",
+    "manager": "Gemeente Rotterdam",
+    "access": "outdoors",
+    "copy": {
+      "en": "Old vessels sit below the Cube Houses and opposite the Witte Huis. Walk both sides of the basin to see the layered relationship between the old moorings and postwar architecture.",
+      "zh": "旧船停在方块屋下方、白房子对面。可以走过港池两侧，观察老泊位和战后建筑如何在狭小空间内相邻。",
+      "nl": "Oude schepen liggen tussen de Kubuswoningen en het Witte Huis. Wandel langs beide zijden van het bassin voor verschillende uitzichten.",
+      "de": "Alte Schiffe liegen zwischen den Kubushäusern und dem Witte Huis. Beide Seiten des Beckens bieten unterschiedliche Blickwinkel.",
+      "fr": "Les bateaux anciens sont amarrés entre les maisons cubiques et le Witte Huis. Longez les deux côtés du bassin pour varier les points de vue.",
+      "es": "Los barcos antiguos están amarrados entre las casas cubo y el Witte Huis. Recorre ambos lados de la dársena para verlos desde perspectivas distintas.",
+      "it": "Le barche storiche sono ormeggiate tra le case cubiche e il Witte Huis. Percorri entrambi i lati del bacino per cambiare prospettiva."
+    },
+    "source": "https://www.rotterdam.info/nl/visit/goed-om-te-weten/stadswandeling-rotterdam",
+    "photo": {
+      "src": "/nearby/oude-haven.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:0_8600_Rotterdam_-_Oude_Haven.jpg"
+    },
+    "viewpoint": "Oude Haven",
+    "shot": {
+      "en": "Moored boats with the Witte Huis as a backdrop",
+      "zh": "以停泊的老船作前景，白房子作背景",
+      "nl": "Afgemeerde schepen met het Witte Huis op de achtergrond",
+      "de": "Festgemachte Schiffe vor dem Witte Huis",
+      "fr": "Bateaux amarrés avec le Witte Huis en arrière-plan",
+      "es": "Barcos amarrados con el Witte Huis al fondo",
+      "it": "Barche ormeggiate con il Witte Huis sullo sfondo"
+    },
+    "history": {
+      "en": "Older harbour uses and later rebuilding are both visible around the basin.",
+      "zh": "从港池周围可同时看到旧港用途留下的遗迹和后来重建的建筑。",
+      "nl": "Rond het bassin zie je sporen van de oude haven en de latere herbouw.",
+      "de": "Am Becken sind Spuren des alten Hafens und des späteren Wiederaufbaus sichtbar.",
+      "fr": "Le bassin montre à la fois les traces du port ancien et celles de la reconstruction.",
+      "es": "En la dársena se ven huellas del puerto antiguo y de la reconstrucción posterior.",
+      "it": "Nel bacino si vedono tracce del vecchio porto e della successiva ricostruzione."
+    }
+  },
+  {
+    "slug": "witte-huis",
+    "name": "Witte Huis",
+    "zhName": "白房子大楼",
+    "address": "Geldersekade 1",
+    "stop": "Blaak",
+    "manager": "",
+    "access": "outdoors",
+    "copy": {
+      "en": "The 1898 high-rise stands at the edge of the Oude Haven. The opposite quay gives room to see the whole façade, including the roof, corner turrets and ornament above the lower floors.",
+      "zh": "这座 1898 年建成的高楼矗立在旧港边。从对岸码头可以看全立面，包括屋顶、角塔，以及底层以上的装饰。",
+      "nl": "Het gebouw uit 1898 staat aan de Oude Haven. Bekijk vanaf de overkant het dak, de hoektorentjes en de gevelversieringen.",
+      "de": "Das Hochhaus von 1898 steht am Oude Haven. Vom gegenüberliegenden Kai erkennt man Dach, Ecktürmchen und Fassadenschmuck.",
+      "fr": "L’immeuble de 1898 se dresse au bord de l’Oude Haven. Depuis le quai opposé, observez le toit, les tourelles d’angle et les ornements de façade.",
+      "es": "El edificio de 1898 está junto a Oude Haven. Desde el muelle opuesto se ven el tejado, las torretas y los adornos de la fachada.",
+      "it": "L’edificio del 1898 sorge sull’Oude Haven. Dalla banchina opposta si distinguono il tetto, le torrette angolari e le decorazioni della facciata."
+    },
+    "source": "https://www.rotterdam.info/nl/visit/goed-om-te-weten/stadswandeling-rotterdam",
+    "photo": {
+      "src": "/nearby/witte-huis.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Witte_Huis_in_Rotterdam.jpeg"
+    },
+    "viewpoint": "Oude Haven",
+    "shot": {
+      "en": "The full silhouette of the Witte Huis from across the basin",
+      "zh": "从港池对岸拍白房子的完整轮廓",
+      "nl": "Het hele silhouet van het Witte Huis vanaf de overkant",
+      "de": "Ganze Silhouette des Witte Huis vom gegenüberliegenden Kai",
+      "fr": "Silhouette entière du Witte Huis depuis le quai opposé",
+      "es": "Silueta completa del Witte Huis desde el muelle opuesto",
+      "it": "Sagoma intera del Witte Huis dalla banchina opposta"
+    },
+    "history": {
+      "en": "The 1898 tower shows the scale of office building before the modern skyline took shape.",
+      "zh": "这座 1898 年的高楼展现了现代天际线出现以前的办公建筑尺度。",
+      "nl": "De toren uit 1898 toont de schaal van kantoren vóór de moderne skyline.",
+      "de": "Der Turm von 1898 zeigt den Maßstab von Bürohäusern vor der modernen Skyline.",
+      "fr": "La tour de 1898 montre l’échelle des bureaux avant la silhouette moderne de la ville.",
+      "es": "La torre de 1898 muestra la escala de las oficinas antes del perfil moderno de la ciudad.",
+      "it": "La torre del 1898 mostra la scala degli uffici prima dello skyline moderno."
+    }
+  },
+  {
+    "slug": "willemsbrug",
+    "name": "Willemsbrug",
+    "zhName": "威廉大桥",
+    "address": "Willemsbrug",
+    "stop": "Blaak",
+    "manager": "Gemeente Rotterdam",
+    "access": "outdoors",
+    "copy": {
+      "en": "The red cable-stayed bridge connects the north bank to Noordereiland. Use the pedestrian path to compare its two red frames with the single white pylon of Erasmusbrug downstream.",
+      "zh": "红色斜拉桥连接北岸和北岛。沿人行道过桥时，可以将两座红色门形桥塔与下游伊拉斯谟大桥的单座白色桥塔对照。",
+      "nl": "De rode tuibrug verbindt de noordelijke oever met het Noordereiland. Vergelijk vanaf het voetpad de twee rode portalen met de witte pyloon van de Erasmusbrug.",
+      "de": "Die rote Schrägseilbrücke verbindet das Nordufer mit Noordereiland. Vom Gehweg lassen sich die roten Portale mit dem weißen Pylon der Erasmusbrücke vergleichen.",
+      "fr": "Le pont rouge à haubans relie la rive nord au Noordereiland. Depuis le trottoir, comparez ses deux portiques rouges au pylône blanc du pont Érasme.",
+      "es": "El puente atirantado rojo une la orilla norte con Noordereiland. Desde la acera compara sus dos pórticos rojos con el pilono blanco del puente de Erasmo.",
+      "it": "Il ponte strallato rosso collega la sponda nord a Noordereiland. Dal marciapiede confronta i due portali rossi con il pilone bianco del ponte Erasmo."
+    },
+    "source": "https://en.wikipedia.org/wiki/Willemsbrug",
+    "geo": "51.91722;4.49556",
+    "photo": {
+      "src": "/nearby/willemsbrug.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rotterdam%2C_Willemsbrug_foto8_2010-11-28_13.40.JPG"
+    },
+    "viewpoint": "Maaskade",
+    "shot": {
+      "en": "Red bridge frames over the Nieuwe Maas",
+      "zh": "从北岛岸边取景，拍新马斯河上的红色桥架",
+      "nl": "Rode brugportalen boven de Nieuwe Maas",
+      "de": "Rote Brückenportale über der Nieuwe Maas",
+      "fr": "Portiques rouges au-dessus de la Nouvelle Meuse",
+      "es": "Pórticos rojos sobre el Nieuwe Maas",
+      "it": "Portali rossi sopra la Nieuwe Maas"
+    },
+    "history": {
+      "en": "The bridge and its red frames form the approach to Noordereiland from central Rotterdam.",
+      "zh": "红色桥架标出从鹿特丹市中心到北岛的跨河入口。",
+      "nl": "De rode portalen markeren de route van het centrum naar het Noordereiland.",
+      "de": "Die roten Portale markieren den Übergang vom Zentrum zum Noordereiland.",
+      "fr": "Les portiques rouges marquent le passage du centre au Noordereiland.",
+      "es": "Los pórticos rojos marcan el paso del centro a Noordereiland.",
+      "it": "I portali rossi segnano il passaggio dal centro a Noordereiland."
+    }
+  },
+  {
+    "slug": "noordereiland",
+    "name": "Noordereiland",
+    "zhName": "鹿特丹北岛",
+    "address": "Maaskade",
+    "stop": "Blaak",
+    "manager": "Gemeente Rotterdam",
+    "access": "outdoors",
+    "copy": {
+      "en": "This river island preserves rows of older waterfront homes. Walk the Maaskade and then cross to the opposite side of the island for a different view toward the former railway bridge and the south bank.",
+      "zh": "岛上保有一排排较早的滨河住宅。可以先走 Maaskade，再横穿小岛，从另一侧看旧铁路桥和南岸。",
+      "nl": "Langs de Maaskade staan oudere huizen aan het water. Steek het eiland over om de oude spoorbrug en de zuidoever te zien.",
+      "de": "An der Maaskade stehen Reihen älterer Uferhäuser. Überquere die Insel für den Blick auf die frühere Eisenbahnbrücke und das Südufer.",
+      "fr": "La Maaskade est bordée de rangées de maisons anciennes. Traversez l’île pour voir l’ancien pont ferroviaire et la rive sud.",
+      "es": "En Maaskade se conservan hileras de casas antiguas. Cruza la isla para contemplar el antiguo puente ferroviario y la orilla sur.",
+      "it": "Lungo la Maaskade si trovano file di case storiche. Attraversa l’isola per vedere l’ex ponte ferroviario e la sponda sud."
+    },
+    "source": "https://www.rotterdam.info/nl/visit/goed-om-te-weten/stadswandeling-rotterdam",
+    "photo": {
+      "src": "/nearby/noordereiland.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rotterdam_noordereiland.jpg"
+    },
+    "viewpoint": "Maaskade",
+    "shot": {
+      "en": "A diagonal view along the rows of waterfront houses",
+      "zh": "沿岸斜拍连续的临河排屋",
+      "nl": "Schuin zicht langs de rij huizen aan het water",
+      "de": "Schräger Blick entlang der Uferhäuser",
+      "fr": "Vue oblique le long des maisons du quai",
+      "es": "Vista oblicua de las hileras de casas junto al río",
+      "it": "Vista obliqua delle file di case sul fiume"
+    },
+    "history": {
+      "en": "The island’s two waterfronts give it a distinct street pattern between the river and Koningshaven.",
+      "zh": "新马斯河和国王港之间的两侧岸线，塑造了北岛的街道格局。",
+      "nl": "De twee waterfronten bepalen het stratenpatroon tussen rivier en Koningshaven.",
+      "de": "Die beiden Ufer prägen das Straßennetz zwischen Fluss und Koningshaven.",
+      "fr": "Les deux quais structurent les rues entre le fleuve et le Koningshaven.",
+      "es": "Las dos riberas estructuran las calles entre el río y Koningshaven.",
+      "it": "Le due rive definiscono le strade tra il fiume e il Koningshaven."
+    }
+  },
+  {
+    "slug": "laurenskerk",
+    "name": "Laurenskerk",
+    "zhName": "圣劳伦斯教堂",
+    "address": "Grotekerkplein 27",
+    "stop": "Blaak",
+    "manager": "Laurenskerk Rotterdam",
+    "access": "venue",
+    "copy": {
+      "en": "This late Gothic church survived wartime damage and was rebuilt. Look for the mass of the brick tower from Grotekerkplein and check the church’s calendar before planning an interior visit.",
+      "zh": "这座晚期哥特式教堂在战时受损后重建。可以先在 Grotekerkplein 看厚重的砖塔，再查询教堂日程安排室内参观。",
+      "nl": "De laatgotische kerk werd na oorlogsschade herbouwd. Bekijk de bakstenen toren op het Grotekerkplein en raadpleeg de agenda voor een bezoek binnen.",
+      "de": "Die spätgotische Kirche wurde nach Kriegsschäden wieder aufgebaut. Sieh dir den Backsteinturm vom Grotekerkplein an und prüfe den Kalender für einen Besuch im Inneren.",
+      "fr": "L’église gothique tardive a été reconstruite après les dégâts de guerre. Observez sa tour de brique depuis le Grotekerkplein et consultez le calendrier avant d’entrer.",
+      "es": "La iglesia tardogótica se reconstruyó tras los daños de guerra. Observa la torre de ladrillo desde Grotekerkplein y consulta el calendario antes de entrar.",
+      "it": "La chiesa tardogotica fu ricostruita dopo i danni della guerra. Osserva la torre in mattoni da Grotekerkplein e consulta il calendario prima di entrare."
+    },
+    "source": "https://laurenskerkrotterdam.nl/",
+    "photo": {
+      "src": "/nearby/laurenskerk.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:West_facade_of_Grote_of_Sint-Laurenskerk_%28Rotterdam%29.jpg"
+    },
+    "viewpoint": "Grotekerkplein",
+    "shot": {
+      "en": "The brick tower with the square in the foreground",
+      "zh": "用广场留出前景，拍完整砖塔",
+      "nl": "Bakstenen toren met het plein op de voorgrond",
+      "de": "Backsteinturm mit dem Platz im Vordergrund",
+      "fr": "Tour de brique avec la place au premier plan",
+      "es": "Torre de ladrillo con la plaza en primer plano",
+      "it": "Torre di mattoni con la piazza in primo piano"
+    },
+    "history": {
+      "en": "The restored church is a rare reminder of medieval Rotterdam amid the rebuilt centre.",
+      "zh": "修复后的教堂让游客在重建后的中心区仍能辨认鹿特丹的中世纪历史。",
+      "nl": "De herstelde kerk herinnert aan middeleeuws Rotterdam tussen de wederopbouw.",
+      "de": "Die restaurierte Kirche erinnert im wiederaufgebauten Zentrum an das mittelalterliche Rotterdam.",
+      "fr": "L’église restaurée rappelle Rotterdam au Moyen Âge au cœur du centre reconstruit.",
+      "es": "La iglesia restaurada recuerda la Róterdam medieval en el centro reconstruido.",
+      "it": "La chiesa restaurata ricorda la Rotterdam medievale nel centro ricostruito."
+    }
+  },
+  {
+    "slug": "rotterdam-centraal",
+    "name": "Rotterdam Centraal",
+    "zhName": "鹿特丹中央车站",
+    "address": "Stationsplein 2",
+    "stop": "Rotterdam Centraal",
+    "manager": "NS Stations · ProRail",
+    "access": "station",
+    "copy": {
+      "en": "The angular roof points toward the city centre. Start on Stationsplein for the full entrance view and continue inside to see how the central passage links the square and the northern neighbourhood.",
+      "zh": "带尖角的站房屋顶指向市中心。可先在 Stationsplein 看完整正门，再进站观察中央通道如何连接广场与北侧街区。",
+      "nl": "Het puntige dak wijst naar het centrum. Bekijk de entree vanaf het Stationsplein en loop door de stationshal naar de noordzijde.",
+      "de": "Das spitze Dach weist zur Innenstadt. Vom Stationsplein sieht man den ganzen Eingang, durch die Halle gelangt man auf die Nordseite.",
+      "fr": "Le toit angulaire pointe vers le centre-ville. Depuis Stationsplein, observez l’entrée, puis traversez le hall vers le quartier nord.",
+      "es": "La cubierta angulosa apunta al centro. Mira la entrada desde Stationsplein y atraviesa el vestíbulo hacia el barrio del norte.",
+      "it": "Il tetto angolare punta verso il centro. Osserva l’ingresso da Stationsplein e attraversa l’atrio verso il quartiere a nord."
+    },
+    "source": "https://www.ns.nl/",
+    "photo": {
+      "src": "/nearby/rotterdam-centraal.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Centraal_Station%2C_Rotterdam.jpg"
+    },
+    "managerSource": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/openbaar-vervoer/comfortabel-reizen/voorzieningen-stations",
+    "viewpoint": "Stationsplein",
+    "shot": {
+      "en": "The pointed station canopy from across the square",
+      "zh": "从广场对面取景，拍完整尖角站棚",
+      "nl": "Puntige overkapping vanaf de overkant van het plein",
+      "de": "Spitzes Bahnhofsdach von der anderen Platzseite",
+      "fr": "Auvent pointu depuis le côté opposé de la place",
+      "es": "Marquesina puntiaguda desde el otro lado de la plaza",
+      "it": "Pensilina appuntita dal lato opposto della piazza"
+    },
+    "history": {
+      "en": "The current station gives the rail hub a public entrance that opens directly onto the centre.",
+      "zh": "现在的站楼为铁路枢纽设置了直接面向市中心的公共入口。",
+      "nl": "Het huidige station opent met zijn publieke toegang rechtstreeks naar het centrum.",
+      "de": "Der heutige Bahnhof öffnet sich mit seinem öffentlichen Eingang direkt zur Innenstadt.",
+      "fr": "La gare actuelle ouvre son entrée publique directement sur le centre.",
+      "es": "La estación actual abre su entrada pública directamente al centro.",
+      "it": "La stazione attuale apre l’ingresso pubblico direttamente verso il centro."
+    }
+  },
+  {
+    "slug": "city-hall",
+    "name": "Stadhuis Rotterdam",
+    "zhName": "鹿特丹市政厅",
+    "address": "Coolsingel 40",
+    "stop": "Stadhuis",
+    "manager": "Gemeente Rotterdam",
+    "access": "outdoors",
+    "copy": {
+      "en": "The early twentieth-century city hall survived the 1940 bombing. Look along the Coolsingel frontage for its tower, arches and stonework, and use the city’s information for public visits to the interior.",
+      "zh": "二十世纪初建成的市政厅在 1940 年的轰炸中留存下来。沿 Coolsingel 看钟塔、拱门和石雕，室内参观安排可查市政府信息。",
+      "nl": "Het vroegtwintigste-eeuwse stadhuis overleefde het bombardement van 1940. Bekijk de toren, bogen en stenen details vanaf de Coolsingel.",
+      "de": "Das Rathaus aus dem frühen 20. Jahrhundert überstand die Bombardierung von 1940. Von der Coolsingel sieht man Turm, Bögen und Steinmetzarbeiten.",
+      "fr": "L’hôtel de ville du début du XXe siècle a survécu au bombardement de 1940. Depuis le Coolsingel, observez la tour, les arches et les sculptures.",
+      "es": "El ayuntamiento de principios del siglo XX sobrevivió al bombardeo de 1940. Observa la torre, los arcos y la talla en piedra desde Coolsingel.",
+      "it": "Il municipio di inizio Novecento sopravvisse al bombardamento del 1940. Da Coolsingel osserva la torre, gli archi e le decorazioni in pietra."
+    },
+    "source": "https://www.rotterdam.nl/stadhuis",
+    "geo": "51.92278;4.47972",
+    "photo": {
+      "src": "/nearby/city-hall.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rotterdam_stadhuis.jpg"
+    },
+    "viewpoint": "Coolsingel",
+    "shot": {
+      "en": "The civic façade, central tower and archways",
+      "zh": "合拍市政厅正面、中央塔与拱门",
+      "nl": "Voorgevel, centrale toren en bogen",
+      "de": "Rathausfassade, Mittelturm und Bögen",
+      "fr": "Façade de l’hôtel de ville, tour centrale et arches",
+      "es": "Fachada, torre central y arcos del ayuntamiento",
+      "it": "Facciata del municipio, torre centrale e archi"
+    },
+    "history": {
+      "en": "The surviving city hall gives Coolsingel a prewar civic landmark among later buildings.",
+      "zh": "市政厅在后期建筑环绕的 Coolsingel 上保留了战前公共建筑的尺度。",
+      "nl": "Het stadhuis vormt een vooroorlogs herkenningspunt tussen latere gebouwen aan de Coolsingel.",
+      "de": "Das Rathaus ist ein Vorkriegsbau zwischen jüngeren Gebäuden am Coolsingel.",
+      "fr": "L’hôtel de ville est un repère d’avant-guerre parmi les bâtiments plus récents du Coolsingel.",
+      "es": "El ayuntamiento es un hito anterior a la guerra entre edificios posteriores de Coolsingel.",
+      "it": "Il municipio è un riferimento prebellico tra gli edifici più recenti di Coolsingel."
+    }
+  },
+  {
+    "slug": "delfshaven",
+    "name": "Historisch Delfshaven",
+    "zhName": "历史代尔夫斯港",
+    "address": "Voorhaven",
+    "stop": "Delfshaven",
+    "manager": "Gemeente Rotterdam",
+    "access": "outdoors",
+    "copy": {
+      "en": "Follow the Voorhaven past narrow historic houses toward the windmill, then come back along the opposite quay. This historic harbour works best as a short metro excursion from the bridge area.",
+      "zh": "沿 Voorhaven 穿过窄面老屋走到风车，再从对岸码头折返。这处历史港区适合从大桥一带搭地铁专程前往。",
+      "nl": "Volg de Voorhaven langs smalle huizen naar de molen en keer via de overkant terug. De historische haven is een korte metro-uitstap.",
+      "de": "Folge dem Voorhaven an schmalen Häusern vorbei zur Mühle und kehre am anderen Kai zurück. Der historische Hafen ist mit der Metro gut erreichbar.",
+      "fr": "Suivez le Voorhaven le long des maisons étroites jusqu’au moulin, puis revenez par le quai opposé. Le port historique est accessible en métro.",
+      "es": "Sigue Voorhaven entre casas estrechas hasta el molino y vuelve por el muelle opuesto. El puerto histórico se alcanza en metro.",
+      "it": "Segui il Voorhaven tra le case strette fino al mulino e torna dalla banchina opposta. Il porto storico si raggiunge in metro."
+    },
+    "source": "https://www.rotterdam.info/en/visit/guide/rotterdam-neighbourhoods",
+    "photo": {
+      "src": "/nearby/delfshaven.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rotterdam_-_Historisch_Delfshaven.jpg"
+    },
+    "viewpoint": "Voorhaven",
+    "shot": {
+      "en": "Canal houses and the windmill from the opposite quay",
+      "zh": "从对岸拍连续运河屋与尽头风车",
+      "nl": "Grachtenhuizen en molen vanaf de overkant",
+      "de": "Kanalhäuser und Windmühle vom gegenüberliegenden Kai",
+      "fr": "Maisons du canal et moulin depuis le quai opposé",
+      "es": "Casas del canal y molino desde el muelle opuesto",
+      "it": "Case sul canale e mulino dalla banchina opposta"
+    },
+    "history": {
+      "en": "The old harbour escaped the 1940 destruction that reshaped much of central Rotterdam.",
+      "zh": "这处旧港避开了 1940 年对鹿特丹中心区造成严重破坏的轰炸。",
+      "nl": "De oude haven ontkwam aan de verwoesting die het centrum in 1940 trof.",
+      "de": "Der alte Hafen entging der Zerstörung, die 1940 das Zentrum traf.",
+      "fr": "Le vieux port a échappé aux destructions qui ont touché le centre en 1940.",
+      "es": "El puerto antiguo escapó a la destrucción que afectó al centro en 1940.",
+      "it": "Il porto antico sfuggì alla distruzione che colpì il centro nel 1940."
+    }
+  },
+  {
+    "slug": "koninginnebrug",
+    "name": "Koninginnebrug",
+    "zhName": "王后桥",
+    "address": "Koninginnebrug",
+    "stop": "Wilhelminaplein",
+    "manager": "Gemeente Rotterdam",
+    "access": "outdoors",
+    "copy": {
+      "en": "The working road bridge crosses Koningshaven beside the retired railway lift bridge. From the approach on Noordereiland, compare the low movable deck with the much taller towers of De Hef.",
+      "zh": "仍在使用的道路桥横跨国王港，紧邻退役的铁路升降桥。从北岛引道观察，可比较低矮的活动桥面与高耸的铁路桥塔。",
+      "nl": "De verkeersbrug over de Koningshaven ligt naast de vroegere spoorhefbrug. Vergelijk het lage beweegbare dek met de hoge torens van De Hef.",
+      "de": "Die Straßenbrücke über den Koningshaven liegt neben der früheren Eisenbahnhubbrücke. Vergleiche die niedrige bewegliche Fahrbahn mit den hohen Türmen von De Hef.",
+      "fr": "Le pont routier du Koningshaven jouxte l’ancien pont levant ferroviaire. Comparez son tablier mobile bas aux hautes tours de De Hef.",
+      "es": "El puente de carretera sobre Koningshaven está junto al antiguo puente ferroviario. Compara el tablero móvil bajo con las torres de De Hef.",
+      "it": "Il ponte stradale sul Koningshaven affianca l’ex ponte ferroviario sollevabile. Confronta l’impalcato mobile basso con le torri di De Hef."
+    },
+    "source": "https://www.rotterdam.info/nl/visit/goed-om-te-weten/stadswandeling-rotterdam",
+    "photo": {
+      "src": "/nearby/koninginnebrug.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Koninginnebrug_-_Rotterdam_%282026-06-29%29.jpg"
+    },
+    "viewpoint": "Prins Hendrikkade",
+    "shot": {
+      "en": "The low road bridge with De Hef behind it",
+      "zh": "把低矮的王后桥和后方德赫夫同框",
+      "nl": "De lage verkeersbrug met De Hef erachter",
+      "de": "Niedrige Straßenbrücke mit De Hef dahinter",
+      "fr": "Pont routier bas avec De Hef derrière",
+      "es": "Puente bajo de carretera con De Hef detrás",
+      "it": "Ponte stradale basso con De Hef alle spalle"
+    },
+    "history": {
+      "en": "The neighbouring bridges illustrate different engineering demands for road and rail crossings.",
+      "zh": "两座相邻桥梁呈现道路交通与铁路跨越航道时的不同工程需求。",
+      "nl": "De bruggen naast elkaar tonen verschillende eisen voor weg en spoor.",
+      "de": "Die benachbarten Brücken zeigen verschiedene Anforderungen von Straße und Schiene.",
+      "fr": "Les ponts voisins illustrent les besoins différents de la route et du rail.",
+      "es": "Los puentes vecinos muestran las distintas exigencias de la carretera y el ferrocarril.",
+      "it": "I ponti affiancati mostrano le diverse esigenze di strada e ferrovia."
+    }
+  },
+  {
+    "slug": "de-hef",
+    "name": "De Hef",
+    "zhName": "德赫夫铁路升降桥",
+    "address": "Prins Hendrikkade",
+    "stop": "Wilhelminaplein",
+    "manager": "Gemeente Rotterdam",
+    "access": "outdoors",
+    "copy": {
+      "en": "The former railway lift bridge retains its steel towers and suspended span above Koningshaven. View it from Prins Hendrikkade or Koninginnebrug to see how the lift mechanism defined the crossing.",
+      "zh": "退役的铁路升降桥仍保有横跨国王港的钢塔和悬吊桥跨。从 Prins Hendrikkade 或王后桥看过去，可以辨认升降结构如何跨过航道。",
+      "nl": "De oude spoorhefbrug heeft nog haar stalen torens en hangende overspanning. Bekijk het hefwerk vanaf de Prins Hendrikkade of de Koninginnebrug.",
+      "de": "Die ehemalige Eisenbahnhubbrücke besitzt noch ihre Stahltürme und den aufgehängten Überbau. Von Prins Hendrikkade oder Koninginnebrug lässt sich das Hebewerk betrachten.",
+      "fr": "L’ancien pont ferroviaire conserve ses tours d’acier et son tablier suspendu. Observez le dispositif depuis la Prins Hendrikkade ou le Koninginnebrug.",
+      "es": "El antiguo puente ferroviario conserva sus torres de acero y el tramo suspendido. Observa el mecanismo desde Prins Hendrikkade o Koninginnebrug.",
+      "it": "L’ex ponte ferroviario conserva le torri d’acciaio e la campata sospesa. Osserva il meccanismo da Prins Hendrikkade o da Koninginnebrug."
+    },
+    "source": "https://en.wikipedia.org/wiki/Koningshavenbrug",
+    "geo": "51.9134;4.4989",
+    "photo": {
+      "src": "/nearby/de-hef.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:De_Hef.jpg"
+    },
+    "viewpoint": "Koninginnebrug",
+    "shot": {
+      "en": "Steel towers and the suspended span from the footway",
+      "zh": "在人行道拍钢塔和悬吊桥跨",
+      "nl": "Stalen torens en hangende overspanning vanaf het voetpad",
+      "de": "Stahltürme und aufgehängter Überbau vom Gehweg",
+      "fr": "Tours d’acier et tablier suspendu depuis le trottoir",
+      "es": "Torres de acero y tramo suspendido desde la acera",
+      "it": "Torri d’acciaio e campata sospesa dal marciapiede"
+    },
+    "history": {
+      "en": "The surviving mechanism recalls the period when trains crossed the port channel on the surface.",
+      "zh": "留下来的升降机构提示这里曾有列车从水面上方跨过港口航道。",
+      "nl": "Het hefwerk herinnert aan de tijd dat treinen boven het havenwater reden.",
+      "de": "Das Hebewerk erinnert an die Zeit, als Züge den Hafenkanal oberirdisch querten.",
+      "fr": "Le mécanisme rappelle l’époque où les trains franchissaient le chenal à l’air libre.",
+      "es": "El mecanismo recuerda cuando los trenes cruzaban el canal portuario en superficie.",
+      "it": "Il meccanismo ricorda il periodo in cui i treni attraversavano il canale portuale in superficie."
+    }
+  },
+  {
+    "slug": "schielandshuis",
+    "name": "Schielandshuis",
+    "zhName": "斯希兰德大宅",
+    "address": "Korte Hoogstraat 31",
+    "stop": "Beurs",
+    "manager": "Gemeente Rotterdam · Rotterdam Partners",
+    "access": "outdoors",
+    "copy": {
+      "en": "The seventeenth-century building was built for the regional water board. Pause on Korte Hoogstraat for the symmetrical façade and compare its scale with the modern blocks surrounding it.",
+      "zh": "这座十七世纪建筑原为地区水务机构兴建。可在 Korte Hoogstraat 停留，观察对称立面，再比较它与周围现代街区的尺度。",
+      "nl": "Het zeventiende-eeuwse gebouw werd voor het hoogheemraadschap gebouwd. Bekijk de symmetrische gevel vanaf de Korte Hoogstraat.",
+      "de": "Der Bau aus dem 17. Jahrhundert entstand für den regionalen Wasserverband. Die symmetrische Fassade lässt sich von der Korte Hoogstraat betrachten.",
+      "fr": "L’édifice du XVIIe siècle a été construit pour l’administration régionale des eaux. Observez la façade symétrique depuis la Korte Hoogstraat.",
+      "es": "El edificio del siglo XVII se construyó para la autoridad regional del agua. Observa la fachada simétrica desde Korte Hoogstraat.",
+      "it": "L’edificio del Seicento fu costruito per l’ente idrico regionale. Osserva la facciata simmetrica da Korte Hoogstraat."
+    },
+    "source": "https://www.rotterdam.info/nl/visit/goed-om-te-weten/stadswandeling-rotterdam",
+    "photo": {
+      "src": "/nearby/schielandshuis.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Overzicht_voorgevel_en_linkerzijgevel_Schielandshuis_-_Rotterdam_-_20322410_-_RCE.jpg"
+    },
+    "managerSource": "https://www.rotterdamarchitectuurprijs.nl/archief/schielandshuis.html",
+    "viewpoint": "Korte Hoogstraat",
+    "shot": {
+      "en": "A centred shot of the symmetrical façade",
+      "zh": "站在公共街道上正对对称立面构图",
+      "nl": "Recht frontaal beeld van de symmetrische gevel",
+      "de": "Zentrierte Aufnahme der symmetrischen Fassade",
+      "fr": "Vue centrée de la façade symétrique",
+      "es": "Toma centrada de la fachada simétrica",
+      "it": "Inquadratura centrata della facciata simmetrica"
+    },
+    "history": {
+      "en": "Its original water-board use reflects the role of water management in the region’s history.",
+      "zh": "原先的水务机构用途体现了治水在本地区历史中的地位。",
+      "nl": "De oorspronkelijke functie laat het belang van waterbeheer in de streek zien.",
+      "de": "Die ursprüngliche Nutzung zeigt die Bedeutung der Wasserwirtschaft in der Region.",
+      "fr": "L’usage d’origine rappelle l’importance de la gestion de l’eau dans la région.",
+      "es": "El uso original recuerda la importancia de la gestión del agua en la región.",
+      "it": "L’uso originario ricorda l’importanza della gestione delle acque nella regione."
+    }
+  },
+  {
+    "slug": "natural-history-museum",
+    "name": "Natuurhistorisch Museum Rotterdam",
+    "zhName": "鹿特丹自然历史博物馆",
+    "address": "Westzeedijk 345",
+    "stop": "Dijkzigt",
+    "manager": "Natuurhistorisch Museum Rotterdam",
+    "access": "venue",
+    "copy": {
+      "en": "The museum sits beside the Kunsthal in and around Villa Dijkzigt. Combine its specimens and stories about urban wildlife with a walk through Museumpark.",
+      "zh": "博物馆利用艺术厅旁的戴克齐赫特别墅及扩建空间。可以先看标本和城市野生动物故事，再到博物馆公园走一圈。",
+      "nl": "Het museum gebruikt Villa Dijkzigt naast de Kunsthal. Combineer de collecties en verhalen over stadsnatuur met een wandeling door het Museumpark.",
+      "de": "Das Museum nutzt die Villa Dijkzigt neben der Kunsthal. Verbinde die Sammlungen zur Stadtnatur mit einem Spaziergang im Museumpark.",
+      "fr": "Le musée occupe la villa Dijkzigt, près de la Kunsthal. Associez les collections et les récits sur la faune urbaine à une promenade au Museumpark.",
+      "es": "El museo ocupa la villa Dijkzigt junto a Kunsthal. Combina las colecciones y las historias sobre fauna urbana con un paseo por Museumpark.",
+      "it": "Il museo occupa Villa Dijkzigt accanto alla Kunsthal. Abbina le collezioni e i racconti sulla fauna urbana a una passeggiata nel Museumpark."
+    },
+    "source": "https://www.hetnatuurhistorisch.nl/en/visit/visitor-information/opening-hours/",
+    "geo": "51.9108;4.4725",
+    "photo": {
+      "src": "/nearby/natural-history-museum.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Natuurhistorisch_Museum_Rotterdam_I73312_-_kopie_-_kopie.jpg"
+    },
+    "viewpoint": "Westzeedijk",
+    "shot": {
+      "en": "The old villa beside the glazed extension",
+      "zh": "对比旧别墅和玻璃扩建部分",
+      "nl": "Oude villa naast de glazen uitbreiding",
+      "de": "Alte Villa neben der gläsernen Erweiterung",
+      "fr": "Villa ancienne à côté de l’extension vitrée",
+      "es": "Villa histórica junto a la ampliación acristalada",
+      "it": "Villa storica accanto all’ampliamento vetrato"
+    },
+    "history": {
+      "en": "The museum’s villa and extension show how a historic house was adapted for public collections.",
+      "zh": "别墅与扩建部分体现历史住宅如何适应公共馆藏的需要。",
+      "nl": "Villa en uitbreiding tonen de aanpassing van een woonhuis voor publieke collecties.",
+      "de": "Villa und Erweiterung zeigen die Anpassung eines Wohnhauses für öffentliche Sammlungen.",
+      "fr": "Villa et extension montrent l’adaptation d’une demeure à des collections publiques.",
+      "es": "La villa y la ampliación muestran la adaptación de una casa para colecciones públicas.",
+      "it": "Villa e ampliamento mostrano l’adattamento di una casa per collezioni pubbliche."
+    }
+  },
+  {
+    "slug": "katendrecht",
+    "name": "Katendrecht",
+    "zhName": "卡滕德雷赫特半岛",
+    "address": "Katendrechtsestraat",
+    "stop": "Rijnhaven",
+    "manager": "Gemeente Rotterdam",
+    "access": "outdoors",
+    "copy": {
+      "en": "The peninsula’s sailors’ quarter has become a food and culture district. Enter from Rijnhavenbrug, cut across the neighbourhood via Deliplein and continue to the steamship at its far end.",
+      "zh": "半岛上的旧水手街区如今聚集餐饮与文化场所。可从莱茵港桥进来，穿过德利广场，一直走到半岛尽头的蒸汽邮轮。",
+      "nl": "De vroegere zeemansbuurt heeft eetgelegenheden en culturele plekken. Kom via Rijnhavenbrug, steek het Deliplein over en loop naar het stoomschip.",
+      "de": "Im früheren Seemannsviertel gibt es Restaurants und Kulturangebote. Gehe von der Rijnhavenbrug über den Deliplein bis zum Dampfschiff.",
+      "fr": "L’ancien quartier des marins accueille restaurants et lieux culturels. Depuis le Rijnhavenbrug, traversez Deliplein pour rejoindre le paquebot.",
+      "es": "El antiguo barrio marinero alberga restaurantes y espacios culturales. Entra por Rijnhavenbrug, pasa por Deliplein y sigue hasta el vapor.",
+      "it": "L’ex quartiere dei marinai ospita ristoranti e spazi culturali. Entra dal Rijnhavenbrug, attraversa Deliplein e prosegui fino al piroscafo."
+    },
+    "source": "https://www.rotterdam.info/en/visit/guide/visit-katendrecht",
+    "photo": {
+      "src": "/nearby/katendrecht.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Katendrechtsestraat%2C_Rotterdam_vanaf_Tolhuisstraat_naar_Rechthuislaan.jpg"
+    },
+    "viewpoint": "Katendrechtsestraat",
+    "shot": {
+      "en": "A street-level view of the former sailors’ district",
+      "zh": "从街面视角拍旧水手街区的连续街景",
+      "nl": "Straatbeeld in de voormalige zeemansbuurt",
+      "de": "Straßenansicht des früheren Seemannsviertels",
+      "fr": "Vue à hauteur de rue dans l’ancien quartier des marins",
+      "es": "Vista a pie de calle del antiguo barrio marinero",
+      "it": "Veduta a livello strada dell’ex quartiere dei marinai"
+    },
+    "history": {
+      "en": "The peninsula’s docks and sailors’ streets underpin today’s cultural neighbourhood.",
+      "zh": "半岛的旧码头和水手街道构成今天文化街区的底子。",
+      "nl": "De oude kades en zeemansstraten vormen de basis van de huidige cultuurwijk.",
+      "de": "Die alten Kais und Seemannsstraßen prägen das heutige Kulturviertel.",
+      "fr": "Les anciens quais et rues des marins forment la trame du quartier culturel actuel.",
+      "es": "Los antiguos muelles y calles marineras sostienen el barrio cultural actual.",
+      "it": "I vecchi moli e le strade dei marinai formano la trama dell’attuale quartiere culturale."
+    }
+  },
+  {
+    "slug": "wilhelminapier",
+    "name": "Wilhelminapier",
+    "zhName": "威廉明娜码头",
+    "address": "Wilhelminakade",
+    "stop": "Wilhelminaplein",
+    "manager": "Gemeente Rotterdam",
+    "access": "outdoors",
+    "copy": {
+      "en": "Follow the pier from the bridge landing to the former Holland America Line headquarters. The riverside side shows the skyline, and the Rijnhaven side brings you back past the cinema and food hall.",
+      "zh": "从下桥处沿码头走到荷美邮轮公司的旧总部。临河一侧适合看天际线，回程可走莱茵港一侧，经过影院和美食大厅。",
+      "nl": "Volg de pier van de brug naar het vroegere hoofdkantoor van de Holland-Amerika Lijn. Loop terug langs de Rijnhaven, de bioscoop en de foodhal.",
+      "de": "Folge dem Wilhelminapier von der Brücke bis zur früheren Zentrale der Holland-Amerika Linie. Der Rückweg führt am Rijnhaven, am Kino und an der Markthalle vorbei.",
+      "fr": "Parcourez le Wilhelminapier du pont à l’ancien siège de la Holland America Line. Revenez par le Rijnhaven en passant devant le cinéma et la halle.",
+      "es": "Recorre el muelle desde el puente hasta la antigua sede de la Holland America Line. Regresa por Rijnhaven, pasando por el cine y el mercado gastronómico.",
+      "it": "Segui il molo dal ponte fino all’ex sede della Holland America Line. Torna lungo il Rijnhaven passando davanti al cinema e al mercato gastronomico."
+    },
+    "source": "https://www.rotterdam.info/en/visit/guide/visit-kop-van-zuid",
+    "photo": {
+      "src": "/nearby/wilhelminapier.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:1604_Skyline_of_Wilhelminapier%2C_Rotterdam_118.jpg"
+    },
+    "viewpoint": "Wilhelminakade",
+    "shot": {
+      "en": "The riverside skyline looking back toward Erasmusbrug",
+      "zh": "从临河步道朝伊拉斯谟大桥回拍天际线",
+      "nl": "Skyline langs de rivier, gezien richting Erasmusbrug",
+      "de": "Skyline am Ufer mit Blick zurück zur Erasmusbrücke",
+      "fr": "Skyline riveraine en direction du pont Érasme",
+      "es": "Perfil ribereño mirando hacia el puente de Erasmo",
+      "it": "Skyline fluviale verso il ponte Erasmo"
+    },
+    "history": {
+      "en": "Former emigration buildings and new towers stand along the same narrow strip of land.",
+      "zh": "旧移民出发设施和现代塔楼聚集在同一条狭长的码头地带。",
+      "nl": "Voormalige emigratiegebouwen en nieuwe torens staan op dezelfde smalle pier.",
+      "de": "Frühere Auswanderungsbauten und neue Türme stehen auf derselben schmalen Landzunge.",
+      "fr": "Anciens bâtiments d’émigration et tours récentes occupent la même bande de terre.",
+      "es": "Edificios de la emigración y torres nuevas comparten la misma franja estrecha.",
+      "it": "Edifici dell’emigrazione e torri recenti occupano la stessa stretta lingua di terra."
+    }
+  },
+  {
+    "slug": "kop-van-zuid",
+    "name": "Kop van Zuid",
+    "zhName": "鹿特丹南岸港区",
+    "address": "Wilhelminaplein",
+    "stop": "Wilhelminaplein",
+    "manager": "Gemeente Rotterdam",
+    "access": "outdoors",
+    "copy": {
+      "en": "Former docks and warehouses sit among new offices, homes and cultural venues on the south bank. Begin at the metro square and take in both the river frontage and the Rijnhaven side to see the district’s change in scale.",
+      "zh": "南岸港区的旧码头、仓库与新办公住宅及文化设施并存。从地铁广场出发，分别走临河侧和莱茵港侧，可看出再开发前后的尺度变化。",
+      "nl": "Oude pakhuizen en kades liggen tussen woningen, kantoren en cultuurplekken. Loop van het metroplein naar de rivierzijde en daarna langs de Rijnhaven.",
+      "de": "Alte Speicher und Kais stehen neben Wohnungen, Büros und Kulturstätten. Gehe vom U-Bahn-Platz ans Flussufer und danach zum Rijnhaven.",
+      "fr": "Anciens entrepôts et quais côtoient logements, bureaux et lieux culturels. Depuis la place du métro, gagnez la rive, puis longez le Rijnhaven.",
+      "es": "Los antiguos almacenes y muelles conviven con viviendas, oficinas y espacios culturales. Desde la plaza del metro, recorre la ribera y después el Rijnhaven.",
+      "it": "Vecchi magazzini e banchine convivono con abitazioni, uffici e spazi culturali. Dalla piazza della metro raggiungi il fiume e poi costeggia il Rijnhaven."
+    },
+    "source": "https://www.rotterdam.info/en/visit/guide/visit-kop-van-zuid",
+    "geo": "51.90694;4.49167",
+    "photo": {
+      "src": "/nearby/kop-van-zuid.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rotterdam-Kop_van_Zuid%2C_World_Portcenter%2C_Montevideo_en_hotel_New_York_foto12_2011-01-09_14.12.JPG"
+    },
+    "viewpoint": "Wilhelminaplein",
+    "shot": {
+      "en": "The red Luxor and surrounding towers from the public square",
+      "zh": "在公共广场拍红色剧院与周围高楼",
+      "nl": "De rode Luxor en omliggende torens vanaf het plein",
+      "de": "Roter Luxor und benachbarte Türme vom Platz",
+      "fr": "Luxor rouge et tours voisines depuis la place",
+      "es": "Luxor rojo y torres vecinas desde la plaza",
+      "it": "Luxor rosso e torri vicine dalla piazza"
+    },
+    "history": {
+      "en": "The Erasmus Bridge improved the connection from the former docklands to central Rotterdam.",
+      "zh": "伊拉斯谟大桥改善了旧港区与鹿特丹市中心的联系。",
+      "nl": "De Erasmusbrug verbeterde de verbinding tussen het oude havengebied en het centrum.",
+      "de": "Die Erasmusbrücke verbesserte die Verbindung zwischen altem Hafengebiet und Zentrum.",
+      "fr": "Le pont Érasme a amélioré la liaison entre les anciens quais et le centre.",
+      "es": "El puente de Erasmo mejoró la conexión entre los antiguos muelles y el centro.",
+      "it": "Il ponte Erasmo ha migliorato il collegamento tra gli ex moli e il centro."
+    }
+  }
+]
