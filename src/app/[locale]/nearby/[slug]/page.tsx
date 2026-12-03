@@ -8,6 +8,7 @@ import Footer from '@/components/Footer';
 import { absUrl, languageAlternates, type AppLocale } from '@/config/site';
 import { lodgingBase, nearbyLabels, nearbyPlaces, nearbyWalk, placeHours, placeMap, placeName, walkingDirections } from '@/data/nearby';
 
+import { nearbyVisit, placeQuestions } from '@/data/nearby-visit';
 import { admissionByPlace, guideLabels, visitorLabels, visitTypes } from '@/data/nearby-guide-labels';
 
 type Props = { params: Promise<{ locale: AppLocale; slug: string }> };
@@ -51,16 +52,23 @@ export default async function AttractionPage({ params }: Props) {
   const map = placeMap(place);
   const hours = placeHours(place, locale);
   const [index, , highlights, info, address, manager, , venue, outdoors, station, travel,
-    stop, ret, reviews, readReviews, openMap, sources, photoSource, explore, walk] = nearbyLabels[locale];
+    stop, ret, reviews, readReviews, openMap, photoSource, explore, walk] = nearbyLabels[locale];
   const guide = guideLabels[locale];
+  const visit = nearbyVisit[locale];
+  const placeQuestion = placeQuestions[slug]?.[locale];
   const labels = visitorLabels[locale];
   const visitType = visitTypes[locale][place.access];
   const country = new Intl.DisplayNames(locale, { type: 'region' }).of('NL');
   const admission = admissionByPlace[slug];
   const openingNote = place.access === 'venue' ? labels.visitorHours : place.access === 'station' ? labels.transitHours : labels.exteriorHours;
-  const ticketNote = place.access === 'venue' ? labels.venueTicket : place.access === 'station' ? labels.stationTicket : labels.publicTicket;
+  const ticketNote = slug === 'markthal' ? labels.publicTicket : place.access === 'venue' ? labels.venueTicket : place.access === 'station' ? labels.stationTicket : labels.publicTicket;
   const itinerary = nearbyWalk(place);
   const related = itinerary.filter((entry) => entry.slug !== slug);
+  const formattedAdmission = admission && new Intl.NumberFormat(locale, { style: 'currency', currency: 'EUR' }).format(admission.euros);
+  const visitSite = place.source;
+  const bookingSite = admission?.source ?? (slug === 'nieuwe-instituut'
+    ? 'https://nieuweinstituut.nl/en/projects/plan-uw-bezoek/tickets-prijzen'
+    : visitSite);
   const accessText = place.access === 'venue' ? venue : place.access === 'station' ? station : outdoors;
   const photoTip = `${place.viewpoint} · ${place.shot[locale]}`;
   const externalClass = 'text-[var(--accent)] font-semibold underline underline-offset-4';
@@ -76,7 +84,7 @@ export default async function AttractionPage({ params }: Props) {
               <div className="max-w-3xl">
                 <Link href={`/${locale}/nearby`} className="text-sm font-semibold underline underline-offset-4">{index}</Link>
                 <h1 className="font-display text-4xl font-bold leading-tight sm:text-6xl mt-4">{name}</h1>
-                <p className="mt-3 text-lg">{visitType} · Rotterdam</p>
+                <p className="mt-3 text-lg max-w-2xl">{place.copy[locale]}</p>
                 <div className="mt-5 flex flex-wrap gap-2 text-sm">
                   <span className="rounded-full bg-black/35 px-4 py-2">{place.address}</span>
                   {hours && <span className="rounded-full bg-black/35 px-4 py-2">{hours}</span>}
@@ -91,12 +99,10 @@ export default async function AttractionPage({ params }: Props) {
             <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10">
               <p className="text-sm font-semibold text-[var(--text-secondary)]">{guide.about}</p>
               <h2 className="font-display text-3xl mt-1">{name}</h2>
-              <p className="mt-3 text-lg">
+              {place.manager && <p className="mt-3 text-lg">
                 <strong>{guide.operated} · </strong>
-                {place.manager ? (
-                  <a href={place.managerSource ?? place.source} className={externalClass}>{place.manager}</a>
-                ) : guide.missing}
-              </p>
+                <a href={place.managerSource ?? visitSite} className={externalClass}>{place.manager}</a>
+              </p>}
               <p className="mt-3 max-w-3xl leading-relaxed">{place.history[locale]}</p>
             </div>
           </section>
@@ -120,9 +126,9 @@ export default async function AttractionPage({ params }: Props) {
                   {[
                     [labels.type, visitType],
                     [address, `${place.address}, Rotterdam`],
-                    [manager, place.manager || guide.missing],
+                    [manager, place.manager],
                     [stop, place.stop],
-                  ].map(([label, value]) => (
+                  ].filter(([, value]) => value).map(([label, value]) => (
                     <tr key={label} className="border-b border-[var(--border-color)]">
                       <th scope="row" className="w-1/3 p-3 align-top">{label}</th>
                       <td className="p-3">{value}</td>
@@ -136,13 +142,13 @@ export default async function AttractionPage({ params }: Props) {
                 <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-3">{labels.hours}</h2>
                 {hours && <p className="font-semibold mb-1">{hours}</p>}
                 <p>{openingNote}</p>
-                <a href={place.source} className={`block mt-2 ${externalClass}`}>{sources}</a>
+                <a href={visitSite} className={`block mt-2 ${externalClass}`}>{visit.information}</a>
               </section>
               <section className="rounded-xl bg-[var(--card-bg)] border border-[var(--border-color)] p-5">
                 <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-3">{labels.tickets}</h2>
-                {admission && <p className="font-semibold mb-1">{labels.adult} · {new Intl.NumberFormat(locale, { style: 'currency', currency: 'EUR' }).format(admission.euros)}</p>}
+                {formattedAdmission && <p className="font-semibold mb-1">{labels.adult} · {formattedAdmission}</p>}
                 <p>{ticketNote}</p>
-                {place.access === 'venue' && <a href={admission?.source ?? place.source} className={`block mt-2 ${externalClass}`}>{sources}</a>}
+                {place.access === 'venue' && <a href={bookingSite} className={`block mt-2 ${externalClass}`}>{visit.booking}</a>}
               </section>
             </div>
             <section>
@@ -204,6 +210,17 @@ export default async function AttractionPage({ params }: Props) {
               <dl className="space-y-4">
                 <div><dt className="font-semibold">{guide.access}</dt><dd>{hours && `${hours}. `}{accessText}</dd></div>
                 <div><dt className="font-semibold">{guide.transit}</dt><dd><a className={externalClass} href={walkingDirections(place, place.stop)}>{place.stop}</a></dd></div>
+                <div><dt className="font-semibold">{visit.entry}</dt><dd>
+                  <a className={externalClass} href={map}>{place.address}</a>
+                  {place.access === 'outdoors' && <p>{visit.walkOutside}</p>}
+                </dd></div>
+                <div><dt className="font-semibold">{visit.ticket}</dt><dd>
+                  {formattedAdmission && <p>{labels.adult} · {formattedAdmission}</p>}
+                  <p>{ticketNote}</p>
+                  {place.access === 'venue' && <a className={externalClass} href={bookingSite}>{visit.booking}</a>}
+                </dd></div>
+                <div><dt className="font-semibold">{visit.photo}</dt><dd>{photoTip}</dd></div>
+                {placeQuestion && <div><dt className="font-semibold">{placeQuestion[0]}</dt><dd>{placeQuestion[1]}</dd></div>}
                 <div><dt className="font-semibold">{guide.continue}</dt><dd>
                   {related.length ? related.map((entry) => placeName(entry, locale)).join(' · ') : guide.waterfront}
                 </dd></div>
