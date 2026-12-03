@@ -699,7 +699,7 @@
       "es": "El cuenco espejado alberga la colección. Rodéalo para ver los reflejos y reserva si quieres visitar el interior del depósito.",
       "it": "La struttura a coppa rivestita di specchi custodisce la collezione. Girale intorno per osservare i riflessi e prenota per vedere il deposito dall’interno."
     },
-    "source": "https://www.boijmans.nl/en/Opening%20times",
+    "source": "https://www.boijmans.nl/en/visit/opening-hours-and-tickets",
     "photo": {
       "src": "/nearby/depot-boijmans.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Rotterdam_Depot_Boijmans_Van_Beuningen_seen_from_the_east.jpg"
@@ -741,7 +741,7 @@
       "es": "El instituto se dedica a la arquitectura, el diseño y la cultura digital. Combina las exposiciones con una visita a la Casa Sonneveld, enfrente.",
       "it": "L’istituto si occupa di architettura, design e cultura digitale. Abbina le mostre alla Casa Sonneveld, dall’altra parte della strada."
     },
-    "source": "https://nieuweinstituut.nl/en/projects/plan-uw-bezoek",
+    "source": "https://nieuweinstituut.nl/en/projects/plan-uw-bezoek/openingstijden-en-prijzen",
     "geo": "51.91472;4.47083",
     "photo": {
       "src": "/nearby/nieuwe-instituut.webp",
@@ -827,7 +827,7 @@
       "es": "Una villa modernista blanca alberga la obra del pintor y escultor Henk Chabot. Observa su fachada austera antes de entrar.",
       "it": "Una villa modernista bianca ospita le opere del pittore e scultore Henk Chabot. Osserva la facciata essenziale prima di entrare."
     },
-    "source": "https://chabotmuseum.nl/",
+    "source": "https://chabotmuseum.nl/bezoekers/",
     "photo": {
       "src": "/nearby/chabot-museum.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Rotterdam_museumpark11.jpg"
@@ -869,7 +869,7 @@
       "es": "El parque conecta los museos. Camina desde la Kunsthal, en Westzeedijk, hasta el Depot espejado y las villas del extremo norte.",
       "it": "Il parco collega i musei. Cammina dalla Kunsthal sul Westzeedijk al Depot a specchi e alle ville sul lato nord."
     },
-    "source": "https://www.rotterdam.info/nl/visit/goed-om-te-weten/stadswandeling-rotterdam",
+    "source": "https://stadsarchief.rotterdam.nl/het-witte-huis",
     "photo": {
       "src": "/nearby/museumpark.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Museumpark_%40_Rotterdam_%2830494354191%29.jpg"
@@ -1039,7 +1039,7 @@
       "es": "El mercado está bajo un bloque de viviendas en forma de herradura. Entra por Binnenrotte y mira el mural del techo antes de recorrer los puestos.",
       "it": "Il mercato è sotto un edificio residenziale a ferro di cavallo. Entra da Binnenrotte e alza lo sguardo verso l’opera sul soffitto prima di visitare i banchi."
     },
-    "source": "https://markthal.nl/",
+    "source": "https://markthal.nl/en/visit-markthal/",
     "photo": {
       "src": "/nearby/markthal.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Markthal_Rotterdam.jpg"
