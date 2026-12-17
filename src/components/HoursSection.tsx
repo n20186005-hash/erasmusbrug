@@ -1,7 +1,6 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
-import type { ReactNode } from 'react';
 
 export default function HoursSection() {
   const t = useTranslations('hours');
@@ -32,7 +31,13 @@ export default function HoursSection() {
             <line x1="12" y1="16" x2="12" y2="12"/>
             <line x1="12" y1="8" x2="12.01" y2="8"/>
           </svg>
-          <p className="text-sm" style={{ color: 'var(--text-secondary)' }}>{t('tip')}</p>
+          <p className="text-sm" style={{ color: 'var(--text-secondary)' }}>
+            {t.rich('tip', {
+              ops: text => <a className="underline" href="https://www.rotterdam.nl/bruggen-en-sluizen">{text}</a>,
+              night: text => <a className="underline" href="https://www.rotterdam.nl/nachtafsluitingen-bruggen">{text}</a>,
+              ret: text => <a className="underline" href="https://www.ret.nl/">{text}</a>,
+            })}
+          </p>
         </div>
       </div>
     </section>
@@ -40,7 +45,7 @@ export default function HoursSection() {
 }
 
 function TimeCard({ title, time, subtitle, iconKey }: { title: string; time: string; subtitle?: string; iconKey: string }) {
-  const icons: Record<string, ReactNode> = {
+  const icons: Record<string, React.ReactNode> = {
     park: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
         <path d="M12 2L4 12h3v4h10v-4h3L12 2z"/>

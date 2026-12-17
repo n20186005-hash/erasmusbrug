@@ -1,8 +1,10 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import type { ReactNode } from 'react';
+import { useLocale, useTranslations } from 'next-intl';
 
 export default function RouteSection() {
+  const locale = useLocale();
   const t = useTranslations('route');
 
   return (
@@ -17,7 +19,9 @@ export default function RouteSection() {
         <div className="w-12 h-0.5 mb-8" style={{ background: 'var(--accent)' }} />
 
         <p className="text-lg leading-relaxed mb-10" style={{ color: 'var(--text-secondary)' }}>
-          {t('overview')}
+          {t.rich('overview', {
+            south: text => <a className="underline" href={`/${locale}/nearby/kop-van-zuid`}>{text}</a>,
+          })}
         </p>
 
         <div className="relative">
@@ -32,7 +36,9 @@ export default function RouteSection() {
               <RouteStep
                 key={step}
                 step={step}
-                description={t(`steps.${step - 1}` as any)}
+                description={t.rich(`steps.${step - 1}`, {
+                  pier: text => <a className="underline" href={`/${locale}/nearby/wilhelminapier`}>{text}</a>,
+                })}
               />
             ))}
           </div>
@@ -42,7 +48,7 @@ export default function RouteSection() {
   );
 }
 
-function RouteStep({ step, description }: { step: number; description: string }) {
+function RouteStep({ step, description }: { step: number; description: ReactNode }) {
   return (
     <div className="relative flex gap-4 pl-4">
       {/* Timeline dot */}

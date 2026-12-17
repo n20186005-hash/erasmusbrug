@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Erasmusbrücke Rotterdam | Sehenswürdigkeiten & Tipps",
-    "description": "Entdecken Sie die Erasmusbrücke in Rotterdam. Tipps zu Anreise, Fotospots, Architektur und Sehenswürdigkeiten rund um die berühmte Brücke."
+    "title": "Erasmusbrücke Rotterdam | Zu Fuß und mit dem Rad über die Maas",
+    "description": "Von Leuvehaven über die Erasmusbrücke zum Wilhelminaplein. So finden Sie den Aufgang, den Weg zum Wilhelminapier und aktuelle Hinweise zu Sperrungen."
   },
   "header": {
     "nearby": "In der Nähe",
@@ -29,7 +29,7 @@
     "visitGuide": {
       "title": "Besuchertipps",
       "items": [
-        "Der Zugang zur Brücke ist kostenlos und rund um die Uhr möglich",
+        "Kostenloser Übergang · zeitweise Sperrungen möglich",
         "Frühmorgens oder bei Sonnenuntergang kommen – für die schönsten Fotos",
         "Zu Fuß über die Brücke gehen und die Skyline von Rotterdam bewundern",
         "Den Besuch mit einem Ausflug zum Kop van Zuid verbinden"
@@ -87,13 +87,13 @@
   "hours": {
     "title": "Zugang zur Brücke",
     "park": "Zugang zur Brücke",
-    "parkTime": "Rund um die Uhr geöffnet",
+    "parkTime": "Kostenloser Übergang · zeitweise Sperrungen möglich",
     "bestTime": "Beste Besuchszeit",
     "bestTimeSpring": "Morgens (7–9 Uhr): ruhige Atmosphäre, wunderschönes Morgenlicht",
     "bestTimeSummer": "Abends (20–22 Uhr): beleuchtete Skyline und Sonnenuntergang bewundern",
     "bestTimeAutumn": "Den ganzen Tag: angenehme Temperaturen, ideal zum Fotografieren",
     "bestTimeWinter": "Nachmittags (12–15 Uhr): kurze Tage, aber schönes Winterlicht",
-    "tip": "Aktuelle Informationen auf der offiziellen Website von Rotterdam prüfen"
+    "tip": "Prüfen Sie vor dem Aufbruch die Betriebszeiten der Brücke und nächtliche Sperrungen. <ops>Brückenbetrieb</ops> · <night>Nächtliche Sperrungen</night> · <ret>RET</ret>"
   },
   "tickets": {
     "title": "Eintrittsinformationen",
@@ -107,30 +107,30 @@
   "transport": {
     "title": "Anreise",
     "fromCenter": "Vom Hauptbahnhof Rotterdam",
-    "fromCenterDesc": "Zu Fuß ca. 15–20 Minuten vom Rotterdam Centraal zur Brücke, oder mit der Tram 20 Richtung Kop van Zuid. Die Erasmusbrug liegt in Gehweite vom Bahnhof.",
+    "fromCenterDesc": "Planen Sie ab Rotterdam Centraal die Metrofahrt nach Leuvehaven am Nordufer oder Wilhelminaplein am Südufer.",
     "fromStation": "Aus umliegenden Städten",
     "fromStationDesc": "Mit dem Zug von Den Haag, Amsterdam usw. nach Rotterdam Centraal, dann zu Fuß oder mit der Tram weiter.",
     "fromAirport": "Vom Flughafen Rotterdam The Hague",
-    "fromAirportDesc": "Mit dem Bus zum Hauptbahnhof Rotterdam, dann Tram 20 oder 15 Minuten zu Fuß bis zur Brücke.",
+    "fromAirportDesc": "Geben Sie bei RET Rotterdam The Hague Airport und die gewünschte Metrostation für Ihren Reisetag ein.",
     "publicTransport": "Öffentliche Verkehrsmittel",
-    "publicTransportDesc": "Tram 20 und die Metrolinien D/E halten in der Nähe der Erasmusbrug; die Metrostation Wilhelminaplein liegt 5 Minuten zu Fuß entfernt. Aktuelle Linien bei RET prüfen.",
+    "publicTransportDesc": "Wenn Sie nur eine Strecke laufen, prüfen Sie bei RET vorab die Rückfahrt vom anderen Ufer.",
     "walking": "Zu Fuß oder mit dem Fahrrad",
-    "walkingDesc": "Die Brücke ist hervorragend zu Fuß und mit dem Rad erreichbar. Auf der Brücke gibt es separate Radwege.",
+    "walkingDesc": "Bleiben Sie zu Fuß auf dem Gehweg. Folgen Sie mit dem Rad den Schildern Richtung Zuid oder auf der Ostseite Richtung Centrum. Beachten Sie örtliche Umleitungen.",
     "driving": "Mit dem Auto & Parken",
     "drivingDesc": "Die Brücke ist für Autos, Bahnen, Radfahrer und Fußgänger befahrbar. Das Parken in der Umgebung ist kostenpflichtig; auf dem Brückendeck selbst kann man nicht parken."
   },
   "route": {
-    "title": "Empfohlene Besuchsroute",
-    "overview": "Die Erasmusbrug eignet sich perfekt für einen halbtägigen oder ganztägigen Besuch. Wir empfehlen, morgens für ruhige Fotos zu kommen, nachmittags die Umgebung zu erkunden und abends die beleuchtete Skyline zu genießen. Planen Sie insgesamt etwa 2–3 Stunden ein.",
+    "title": "Vom Zentrum ans Südufer",
+    "overview": "Von Leuvehaven geht es nach <south>Kop van Zuid</south>. Wer beim Gehen die Skyline des Zentrums vor sich haben möchte, startet am Wilhelminaplein.",
     "steps": [
-      "Morgens zur Erasmusbrug kommen und zu Fuß über die Brücke gehen – mit atemberaubenden Ausblicken",
-      "Den Kop van Zuid auf der Südseite der Brücke besuchen",
-      "Den ikonischen weißen Pylon vom Ufer aus fotografieren",
-      "In einem der Restaurants an der Wilhelminapier zu Mittag essen",
-      "Den Hafen von Rotterdam besuchen und mehr über die Seefahrtsgeschichte erfahren",
-      "Zur goldenen Stunde zurück über die Brücke laufen – für die schönsten Fotos",
-      "Abends die Beleuchtung der Brücke bewundern",
-      "Den Tag mit einem Drink in einer der Rooftop-Bars im Zentrum ausklingen lassen"
+      "Folgen Sie ab Leuvehaven dem Schiedamsedijk nach Süden.",
+      "Am Willemsplein liegt der Kai unterhalb des Brückenzugangs.",
+      "Bleiben Sie auf Straßenniveau und folgen Sie dem Gehweg bergauf.",
+      "Halten Sie bei Fotopausen den Radweg frei.",
+      "Warten Sie bei geschlossenen Schranken dahinter auf das Freigabesignal.",
+      "Gehen Sie bis zur Kreuzung am Wilhelminaplein.",
+      "Zum <pier>Wilhelminapier</pier> nehmen Sie die Fußgängerüberwege zur Wilhelminakade und folgen dem Kai Richtung Hotel New York.",
+      "Für die direkte Rückfahrt folgen Sie am Wilhelminaplein den Metroschildern."
     ]
   },
   "photoSpots": {
@@ -292,32 +292,32 @@
     "subtitle": "Kurze Antworten auf die häufigsten Fragen vor Ihrem Besuch der Erasmusbrug in Rotterdam.",
     "items": [
       {
-        "q": "Wo befindet sich die Erasmusbrücke?",
-        "a": "Die Erasmusbrug (Erasmusbrücke) liegt in Rotterdam, in der Provinz Zuid-Holland, Niederlande, über der Nieuwe Maas."
+        "q": "Brauche ich eine Eintrittskarte?",
+        "a": "Zu Fuß und mit dem Rad ist die Überquerung kostenlos. Für die Hafenrundfahrt ab Willemsplein brauchen Sie ein eigenes Ticket."
       },
       {
-        "q": "Ist der Besuch der Erasmusbrücke kostenlos?",
-        "a": "Ja. Die Brücke ist das ganze Jahr über rund um die Uhr kostenlos zu Fuß und mit dem Fahrrad zugänglich."
+        "q": "Liegt der Spido-Anleger Willemsplein am Südufer?",
+        "a": "Er liegt am Nordufer unter der Brücke. Prüfen Sie den genauen Anleger auf Ihrer Fahrkarte."
       },
       {
-        "q": "Wie wird die Erasmusbrücke auch genannt?",
-        "a": "Sie ist eine moderne Schrägseilbrücke, die in Rotterdam als „De Zwaan“ (Der Schwan) bekannt ist – entworfen von Ben van Berkel und eröffnet im Jahr 1996."
+        "q": "Wie radle ich zurück ins Zentrum?",
+        "a": "Folgen Sie ab Wilhelminaplein auf der Ostseite der Richtung Centrum. Wechseln Sie die Seite an der Kreuzung."
+      },
+      {
+        "q": "Wie spare ich mir den Rückweg zu Fuß?",
+        "a": "Beenden Sie den Spaziergang am Wilhelminaplein und prüfen Sie bei RET die Metro nach Rotterdam Centraal."
+      },
+      {
+        "q": "Was bedeutet eine Brückenöffnung?",
+        "a": "Die Brücke hebt sich für Schiffe. Der Verkehr wartet. Aus den Betriebszeiten lässt sich die Wartezeit nicht ableiten."
+      },
+      {
+        "q": "Wo sehe ich die Brücke von der Seite?",
+        "a": "Gehen Sie am Nordufer vom Willemsplein nach Westen Richtung Veerhaven und blicken Sie zurück."
       },
       {
         "q": "Wer hat die Erasmusbrücke entworfen und wann wurde sie eröffnet?",
         "a": "Entworfen von Ben van Berkel von UNStudio und 1996 von Königin Beatrix eröffnet."
-      },
-      {
-        "q": "Wie lang ist die Erasmusbrücke?",
-        "a": "Die Brücke ist insgesamt rund 802 Meter lang und besitzt einen 139 Meter hohen weißen Pylon. Der mittlere Teil ist eine Hubbrücke, die angehoben wird, um hohe Schiffe durchzulassen."
-      },
-      {
-        "q": "Was gibt es in der Nähe der Erasmusbrücke zu sehen?",
-        "a": "In der Nähe liegen unter anderem der Euromast, die SS Rotterdam, der Het Park und das Uferviertel Kop van Zuid."
-      },
-      {
-        "q": "Wie komme ich vom Hauptbahnhof Rotterdam zur Erasmusbrücke?",
-        "a": "Gehen Sie ca. 15–20 Minuten vom Rotterdam Centraal zur Brücke, oder nehmen Sie die Tram 20; mit der Metro bis Wilhelminaplein und von dort etwa 5 Minuten. Aktuelle Linien bei RET prüfen."
       }
     ]
   },

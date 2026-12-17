@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Puente Erasmo (Erasmusbrug) Róterdam – Guía, Fotos y Qué Hacer",
-    "description": "Visita el emblemático puente «El Cisne» de Róterdam: transporte y aparcamiento, cuándo se levanta para los barcos, los mejores lugares para fotos — y las mejores cosas que hacer cerca, como Markthal, las Casas Cubo, Euromast y Kop van Zuid."
+    "title": "Puente de Erasmo en Róterdam | Cómo cruzar a pie o en bici",
+    "description": "Cruza el puente de Erasmo de Leuvehaven a Wilhelminaplein. Localiza los accesos, el desvío a Wilhelminapier y los avisos de cierre."
   },
   "header": {
     "nearby": "Cerca",
@@ -29,7 +29,7 @@
     "visitGuide": {
       "title": "Consejos de visita",
       "items": [
-        "El acceso al puente es gratuito, abierto 24 horas los 7 días",
+        "Paso gratuito · posibles cierres temporales",
         "Visítalo temprano por la mañana o al atardecer para las mejores fotos",
         "Cruza el puente a pie para disfrutar de vistas impresionantes del skyline de Róterdam",
         "Combina la visita con un paseo por Kop van Zuid"
@@ -87,13 +87,13 @@
   "hours": {
     "title": "Acceso al puente",
     "park": "Acceso al puente",
-    "parkTime": "Abierto 24/7",
+    "parkTime": "Paso gratuito · posibles cierres temporales",
     "bestTime": "Mejor momento para visitar",
     "bestTimeSpring": "Mañana (7-9 h): ambiente tranquilo y bonita luz matinal",
     "bestTimeSummer": "Tarde-noche (20-22 h): admira el skyline iluminado y la puesta de sol",
     "bestTimeAutumn": "Todo el día: temperatura agradable, ideal para fotografiar",
     "bestTimeWinter": "Tarde (12-15 h): día más corto, pero bonita luz invernal",
-    "tip": "Consulta el sitio web oficial de Róterdam para obtener la información más reciente"
+    "tip": "Consulta las maniobras del puente y los cierres nocturnos antes de salir. <ops>Maniobras del puente</ops> · <night>Cierres nocturnos</night> · <ret>RET</ret>"
   },
   "tickets": {
     "title": "Información de entrada",
@@ -107,30 +107,30 @@
   "transport": {
     "title": "Cómo llegar",
     "fromCenter": "Desde la estación central de Róterdam",
-    "fromCenterDesc": "Camina unos 15-20 minutos desde Rotterdam Centraal hasta el puente, o toma el tranvía 20 hacia Kop van Zuid. El Puente Erasmo está a poca distancia a pie de la estación.",
+    "fromCenterDesc": "Desde Rotterdam Centraal busca el metro a Leuvehaven para la orilla norte o a Wilhelminaplein para la sur.",
     "fromStation": "Desde las ciudades cercanas",
     "fromStationDesc": "Toma un tren a la estación central de Róterdam desde La Haya, Ámsterdam, etc., y después camina o toma el tranvía.",
     "fromAirport": "Desde el aeropuerto de Róterdam-La Haya",
-    "fromAirportDesc": "Toma el autobús hasta la estación central de Róterdam y después el tranvía 20, o camina 15 minutos hasta el puente.",
+    "fromAirportDesc": "Introduce Rotterdam The Hague Airport y la estación elegida en RET para ver los enlaces del día de llegada.",
     "publicTransport": "Transporte público",
-    "publicTransportDesc": "El tranvía 20 y las líneas de metro D/E paran cerca del Puente Erasmo; la estación de metro Wilhelminaplein está a 5 minutos a pie. Consulta RET para las líneas actuales.",
+    "publicTransportDesc": "Si solo vas a cruzar una vez, consulta en RET la vuelta desde la otra orilla antes de salir.",
     "walking": "A pie o en bicicleta",
-    "walkingDesc": "El puente es muy accesible a pie o en bici. Hay carriles bici separados sobre el puente.",
+    "walkingDesc": "A pie, usa la acera. En bici, sigue el carril hacia Zuid o el del lado este hacia Centrum. Respeta los desvíos señalizados.",
     "driving": "En coche y aparcamiento",
     "drivingDesc": "El puente es transitable por coches, tranvías, bicicletas y peatones. El aparcamiento en la zona es de pago; no se puede aparcar sobre el tablero del puente."
   },
   "route": {
-    "title": "Ruta de visita recomendada",
-    "overview": "El Puente Erasmo es perfecto para una visita de medio día o de un día completo. Recomendamos llegar por la mañana para fotos tranquilas, explorar los alrededores por la tarde y disfrutar del skyline iluminado por la noche. Calcula unas 2-3 horas para la visita completa.",
+    "title": "Del centro a los muelles del sur",
+    "overview": "Sal de Leuvehaven para ir a <south>Kop van Zuid</south>. Si prefieres caminar con el centro de frente, empieza en Wilhelminaplein.",
     "steps": [
-      "Llega al Puente Erasmo por la mañana y cruza el puente para disfrutar de vistas impresionantes",
-      "Visita Kop van Zuid, en el lado sur del puente",
-      "Haz fotos del emblemático pilono blanco desde la orilla del río",
-      "Disfruta del almuerzo en uno de los restaurantes del Wilhelminapier",
-      "Visita la zona portuaria de Róterdam y conoce su historia marítima",
-      "Vuelve a cruzar el puente durante la hora dorada para las mejores fotos",
-      "Admira la iluminación del puente por la noche",
-      "Termina el día con una copa en uno de los bares de azotea del centro"
+      "Desde Leuvehaven sigue Schiedamsedijk hacia el sur.",
+      "En Willemsplein el muelle queda por debajo del acceso al puente.",
+      "Mantente a nivel de calle y sube por la acera.",
+      "Deja libre el carril bici al hacer fotos.",
+      "Si bajan las barreras, espera detrás hasta que la señal permita pasar.",
+      "Continúa hasta el cruce de Wilhelminaplein.",
+      "Para llegar a <pier>Wilhelminapier</pier>, toma los pasos de peatones hacia Wilhelminakade y sigue el muelle hacia Hotel New York.",
+      "Para volver directamente, sigue las señales del metro en Wilhelminaplein."
     ]
   },
   "photoSpots": {
@@ -292,32 +292,32 @@
     "subtitle": "Respuestas rápidas a las preguntas más habituales antes de visitar el Puente Erasmo en Róterdam.",
     "items": [
       {
-        "q": "¿Dónde se encuentra el Puente Erasmo?",
-        "a": "El Puente Erasmo se encuentra en Róterdam, Holanda Meridional, Países Bajos."
+        "q": "¿Hace falta entrada?",
+        "a": "Cruzar a pie o en bici es gratis. El crucero desde Willemsplein se paga aparte."
       },
       {
-        "q": "¿La visita al Puente Erasmo es gratuita?",
-        "a": "Sí, es gratis y está abierto 24 horas al día, todo el año."
+        "q": "¿El embarcadero de Spido en Willemsplein está al sur?",
+        "a": "Está en la orilla norte, bajo el puente. Comprueba el punto de embarque en tu billete."
       },
       {
-        "q": "¿Por qué otro nombre se conoce el Puente Erasmo?",
-        "a": "Es un puente atirantado moderno conocido localmente como «El Cisne», diseñado por Ben van Berkel e inaugurado en 1996."
+        "q": "¿Cómo vuelvo al centro en bici?",
+        "a": "Desde Wilhelminaplein sigue Centrum por el lado este. Cambia de lado en el cruce si es necesario."
+      },
+      {
+        "q": "¿Cómo evito volver andando?",
+        "a": "Termina en Wilhelminaplein y consulta en RET el metro a Rotterdam Centraal."
+      },
+      {
+        "q": "¿Qué significa que se abre el puente?",
+        "a": "Se levanta el tramo móvil para los barcos y se interrumpe el paso. El horario de maniobras no indica cuánto tendrás que esperar."
+      },
+      {
+        "q": "¿Dónde puedo ver el puente de perfil?",
+        "a": "Quédate en la orilla norte y camina desde Willemsplein hacia el oeste en dirección a Veerhaven."
       },
       {
         "q": "¿Quién diseñó el Puente Erasmo y cuándo se inauguró?",
         "a": "Fue diseñado por Ben van Berkel de UNStudio e inaugurado en 1996 por la reina Beatriz."
-      },
-      {
-        "q": "¿Cuánto mide el Puente Erasmo?",
-        "a": "El puente mide unos 802 metros de longitud total y tiene un pilono blanco de 139 metros de altura. La sección central es un puente basculante que se levanta para dejar pasar a los barcos altos."
-      },
-      {
-        "q": "¿Qué se puede ver cerca del Puente Erasmo?",
-        "a": "Los monumentos cercanos incluyen Euromast, SS Róterdam, el parque Het Park y el paseo marítimo de Kop van Zuid."
-      },
-      {
-        "q": "¿Cómo llego al Puente Erasmo desde la estación central de Róterdam?",
-        "a": "Camina unos 15-20 minutos desde Rotterdam Centraal hasta el puente, o toma el tranvía 20; usa el metro hasta Wilhelminaplein, a 5 minutos a pie. Consulta RET para las líneas actuales."
       }
     ]
   },

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Erasmusbrug Rotterdam | Erasmus Bridge Visitor Guide",
-    "description": "Discover Erasmusbrug, Rotterdam's iconic Erasmus Bridge. Plan your visit with photo spots, walking tips, directions, bridge history and nearby sights."
+    "title": "Erasmusbrug Rotterdam | Walking and cycling across the bridge",
+    "description": "Walk or cycle across Erasmusbrug from Leuvehaven to Wilhelminaplein. Find the bridge approaches, the turn for Wilhelminapier and where to check closures."
   },
   "header": {
     "nearby": "Nearby",
@@ -29,7 +29,7 @@
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
-        "Bridge access is free, open 24/7",
+        "Free crossing · temporary closures possible",
         "Visit in early morning or at sunset for the best photos",
         "Walk across the bridge for stunning views of Rotterdam's skyline",
         "Combine your visit with a trip to Kop van Zuid"
@@ -87,13 +87,13 @@
   "hours": {
     "title": "Bridge Access",
     "park": "Bridge Access",
-    "parkTime": "24/7 Open",
+    "parkTime": "Free crossing · temporary closures possible",
     "bestTime": "Best Time to Visit",
     "bestTimeSpring": "Morning (7-9 AM): Peaceful atmosphere, beautiful morning light",
     "bestTimeSummer": "Evening (8-10 PM): Admire the illuminated skyline and sunset",
     "bestTimeAutumn": "All day: Pleasant temperature, ideal for photography",
     "bestTimeWinter": "Afternoon (12-3 PM): Shortest day, but beautiful winter light",
-    "tip": "Check Rotterdam official website for latest information"
+    "tip": "Check bridge operations and night closures before setting out. <ops>Bridge operations</ops> · <night>Night closures</night> · <ret>RET</ret>"
   },
   "tickets": {
     "title": "Admission Information",
@@ -107,30 +107,30 @@
   "transport": {
     "title": "How to Get Here",
     "fromCenter": "From Rotterdam Central",
-    "fromCenterDesc": "Walk about 15-20 minutes from Rotterdam Centraal to the bridge, or take tram 20 towards Kop van Zuid. Erasmusbrug is within walking distance from the station.",
+    "fromCenterDesc": "From Rotterdam Centraal, plan your metro trip to Leuvehaven for the city side or Wilhelminaplein for Kop van Zuid.",
     "fromStation": "From surrounding cities",
     "fromStationDesc": "Take train to Rotterdam Central from The Hague, Amsterdam etc, then walk or take tram.",
     "fromAirport": "From Rotterdam The Hague Airport",
-    "fromAirportDesc": "Take the bus to Rotterdam Central, then tram 20 or walk 15 minutes to the bridge.",
+    "fromAirportDesc": "Enter Rotterdam The Hague Airport and your chosen metro station in the RET planner for connections on your travel date.",
     "publicTransport": "Public Transport",
-    "publicTransportDesc": "Tram 20 and metro lines D/E stop near Erasmusbrug; metro station Wilhelminaplein is 5 minutes walk away. Check RET for current routes.",
+    "publicTransportDesc": "For a one-way walk, check the return service from the opposite bank with RET before you cross.",
     "walking": "Walking or Cycling",
-    "walkingDesc": "The bridge is excellently accessible on foot or by bike. There are separate bike paths on the bridge.",
+    "walkingDesc": "Use the pavement on foot. On a bike, follow the cycle path towards Zuid or the east side towards Centrum. Follow any temporary signs at the approach.",
     "driving": "Driving & Parking",
     "drivingDesc": "The bridge carries road traffic, trams, cyclists and pedestrians. Paid parking is in the surrounding districts; you cannot park on the bridge deck itself."
   },
   "route": {
-    "title": "Recommended Visit Route",
-    "overview": "Erasmusbrug is perfect for a half-day or full-day visit. We recommend arriving in the morning for peaceful photos, exploring the surrounding area in the afternoon, and enjoying the illuminated skyline in the evening. Plan about 2-3 hours for the entire visit.",
+    "title": "From the city centre to the waterfront",
+    "overview": "Start at Leuvehaven for a walk towards <south>Kop van Zuid</south>. For skyline views facing the city, start at Wilhelminaplein and reverse the crossing.",
     "steps": [
-      "Arrive at Erasmusbrug in the morning, walk across the bridge for stunning views",
-      "Visit Kop van Zuid on the south side of the bridge",
-      "Take photos of the iconic white pylon from the riverbank",
-      "Enjoy lunch at one of the restaurants on the Wilhelminapier",
-      "Visit Rotterdam's harbor area and learn about maritime history",
-      "Walk back across the bridge during golden hour for the best photos",
-      "Admire the bridge lighting in the evening",
-      "End your day with a drink at one of the rooftop bars in the center"
+      "Follow Schiedamsedijk south from Leuvehaven.",
+      "At Willemsplein, choose between the quay below and the approach up to the bridge.",
+      "Stay at street level and follow the pavement uphill to cross.",
+      "Keep the cycle path clear when stopping for a photo.",
+      "If the barriers come down, wait behind them until the signals allow you through.",
+      "Continue to the junction at Wilhelminaplein.",
+      "For <pier>Wilhelminapier</pier>, use the marked crossings towards Wilhelminakade and follow the quay towards Hotel New York.",
+      "For the metro back, follow the station signs at Wilhelminaplein instead."
     ]
   },
   "photoSpots": {
@@ -292,32 +292,32 @@
     "subtitle": "Quick answers to the most common questions before you visit Erasmusbrug in Rotterdam.",
     "items": [
       {
-        "q": "Where is Erasmusbrug located?",
-        "a": "Erasmusbrug is located in Rotterdam, South Holland, Netherlands."
+        "q": "Do I need a ticket?",
+        "a": "Walking and cycling are free. A harbour cruise from Willemsplein requires a separate ticket."
       },
       {
-        "q": "Is Erasmusbrug free to visit?",
-        "a": "Yes, it is free and open 24 hours a day, year-round."
+        "q": "Can I board a Spido cruise on the south bank?",
+        "a": "For a departure marked Willemsplein, head to the north quay below the bridge. Check the pier on your ticket."
       },
       {
-        "q": "What is Erasmusbrug known as?",
-        "a": "A modern cable-stayed bridge known locally as The Swan, designed by Ben van Berkel and opened in 1996."
+        "q": "Which way do I cycle back to the centre?",
+        "a": "From Wilhelminaplein follow Centrum on the east side. Use the crossings at the junction to change sides."
+      },
+      {
+        "q": "How can I avoid crossing twice?",
+        "a": "Finish at Wilhelminaplein and check the metro back to Rotterdam Centraal with RET."
+      },
+      {
+        "q": "Does a bridge opening mean I can cross?",
+        "a": "An opening lets vessels through and interrupts the crossing. Operating hours for shipping do not predict your wait."
+      },
+      {
+        "q": "Where can I see the whole bridge without climbing it?",
+        "a": "Stay on the north bank and walk west from Willemsplein towards Veerhaven for a side view."
       },
       {
         "q": "Who designed Erasmusbrug and when was it opened?",
         "a": "Designed by Ben van Berkel of UNStudio and opened in 1996 by Queen Beatrix."
-      },
-      {
-        "q": "How long is Erasmusbrug?",
-        "a": "The bridge is about 802 metres long in total and has a 139-metre-high white pylon. The middle section is a bascule bridge that lifts to let tall ships pass."
-      },
-      {
-        "q": "What can you see near Erasmusbrug?",
-        "a": "Nearby landmarks include Euromast, SS Rotterdam, Het Park and the Kop van Zuid waterfront."
-      },
-      {
-        "q": "How do I get to Erasmusbrug from Rotterdam Central Station?",
-        "a": "Walk about 15-20 minutes from Rotterdam Centraal to the bridge, or take tram 20; use metro to Wilhelminaplein, a 5-minute walk away. Check RET for current routes."
       }
     ]
   },

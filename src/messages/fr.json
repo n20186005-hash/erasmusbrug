@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Pont Érasme (Erasmusbrug) Rotterdam – Guide, Photos & Activités",
-    "description": "Visitez le célèbre pont « Le Cygne » de Rotterdam : accès & stationnement, levées pour les bateaux, meilleurs spots photo — et les activités incontournables à proximité comme le Markthal, les maisons cubes, l'Euromast et Kop van Zuid."
+    "title": "Pont Érasme à Rotterdam | Traversée à pied ou à vélo",
+    "description": "De Leuvehaven à Wilhelminaplein par le pont Érasme, repérez les accès, la bifurcation vers Wilhelminapier et les avis de fermeture."
   },
   "header": {
     "nearby": "À proximité",
@@ -29,7 +29,7 @@
     "visitGuide": {
       "title": "Conseils de visite",
       "items": [
-        "Accès au pont gratuit et ouvert 24h/24, 7j/7",
+        "Traversée gratuite · fermetures possibles",
         "Venez tôt le matin ou au coucher du soleil pour les plus belles photos",
         "Traversez le pont à pied pour une vue imprenable sur la skyline de Rotterdam",
         "Combinez votre visite avec un passage par Kop van Zuid"
@@ -87,13 +87,13 @@
   "hours": {
     "title": "Accès au pont",
     "park": "Accès au pont",
-    "parkTime": "Ouvert 24h/24",
+    "parkTime": "Traversée gratuite · fermetures possibles",
     "bestTime": "Meilleur moment pour visiter",
     "bestTimeSpring": "Matin (7h-9h) : ambiance paisible, belle lumière matinale",
     "bestTimeSummer": "Soir (20h-22h) : admirez la skyline illuminée et le coucher de soleil",
     "bestTimeAutumn": "Toute la journée : température agréable, idéal pour la photographie",
     "bestTimeWinter": "Après-midi (12h-15h) : journée courte, mais belle lumière d'hiver",
-    "tip": "Consultez le site officiel de Rotterdam pour les dernières informations"
+    "tip": "Consultez les horaires de manœuvre du pont et les fermetures nocturnes avant de partir. <ops>Manœuvres du pont</ops> · <night>Fermetures nocturnes</night> · <ret>RET</ret>"
   },
   "tickets": {
     "title": "Informations d'accès",
@@ -107,30 +107,30 @@
   "transport": {
     "title": "Comment s'y rendre",
     "fromCenter": "Depuis la gare centrale de Rotterdam",
-    "fromCenterDesc": "Marchez environ 15 à 20 minutes de Rotterdam Centraal jusqu'au pont, ou prenez le tram 20 vers Kop van Zuid. Le Pont Érasme est à distance de marche de la gare.",
+    "fromCenterDesc": "Depuis Rotterdam Centraal, cherchez un métro pour Leuvehaven au nord ou Wilhelminaplein au sud.",
     "fromStation": "Depuis les villes environnantes",
     "fromStationDesc": "Prenez le train jusqu'à la gare centrale de Rotterdam depuis La Haye, Amsterdam, etc., puis marchez ou prenez le tram.",
     "fromAirport": "Depuis l'aéroport de Rotterdam La Haye",
-    "fromAirportDesc": "Prenez le bus jusqu'à la gare centrale de Rotterdam, puis le tram 20 ou marchez 15 minutes jusqu'au pont.",
+    "fromAirportDesc": "Indiquez Rotterdam The Hague Airport et la station choisie dans le calculateur RET pour le jour de votre arrivée.",
     "publicTransport": "Transports en commun",
-    "publicTransportDesc": "Le tram 20 et les lignes de métro D/E s'arrêtent près du Pont Érasme ; la station de métro Wilhelminaplein est à 5 minutes à pied. Consultez RET pour les lignes actuelles.",
+    "publicTransportDesc": "Pour une traversée simple, vérifiez au préalable le trajet de retour depuis la rive opposée sur RET.",
     "walking": "À pied ou à vélo",
-    "walkingDesc": "Le pont est très accessible à pied ou à vélo. Des pistes cyclables séparées traversent le pont.",
+    "walkingDesc": "À pied, restez sur le trottoir. À vélo, suivez la piste vers Zuid ou celle du côté est vers Centrum. Respectez les déviations signalées.",
     "driving": "En voiture & stationnement",
     "drivingDesc": "Le pont est ouvert aux voitures, aux trams, aux cyclistes et aux piétons. Le stationnement dans le quartier est payant ; on ne peut pas se garer sur le tablier du pont."
   },
   "route": {
-    "title": "Itinéraire de visite recommandé",
-    "overview": "Le Pont Érasme est parfait pour une visite d'une demi-journée ou d'une journée complète. Nous vous recommandons d'arriver le matin pour des photos paisibles, d'explorer les environs l'après-midi et de profiter de la skyline illuminée le soir. Prévoyez environ 2 à 3 heures pour l'ensemble de la visite.",
+    "title": "Du centre aux quais du sud",
+    "overview": "Partez de Leuvehaven pour rejoindre <south>Kop van Zuid</south>. Pour marcher face aux tours du centre, faites le trajet inverse depuis Wilhelminaplein.",
     "steps": [
-      "Arrivez au Pont Érasme le matin et traversez le pont pour profiter de vues imprenables",
-      "Visitez Kop van Zuid, sur le côté sud du pont",
-      "Photographiez le pylône blanc emblématique depuis la rive",
-      "Déjeunez dans l'un des restaurants du Wilhelminapier",
-      "Découvrez le port de Rotterdam et son histoire maritime",
-      "Retraversez le pont à l'heure dorée pour les plus belles photos",
-      "Admirez l'illumination du pont le soir",
-      "Terminez la journée par un verre dans l'un des bars avec terrasse du centre"
+      "Depuis Leuvehaven, suivez Schiedamsedijk vers le sud.",
+      "À Willemsplein, le quai se trouve en contrebas de l’accès au pont.",
+      "Restez au niveau de la rue et montez par le trottoir.",
+      "Laissez la piste cyclable libre pour prendre des photos.",
+      "Si les barrières s’abaissent, attendez derrière elles le signal de passage.",
+      "Poursuivez jusqu’au carrefour de Wilhelminaplein.",
+      "Pour rejoindre <pier>Wilhelminapier</pier>, empruntez les passages piétons vers Wilhelminakade et longez le quai vers Hotel New York.",
+      "Pour rentrer directement, suivez les panneaux du métro à Wilhelminaplein."
     ]
   },
   "photoSpots": {
@@ -292,32 +292,32 @@
     "subtitle": "Réponses rapides aux questions les plus courantes avant de visiter le Pont Érasme à Rotterdam.",
     "items": [
       {
-        "q": "Où se trouve le Pont Érasme ?",
-        "a": "Le Pont Érasme se trouve à Rotterdam, en Hollande-Méridionale (Pays-Bas)."
+        "q": "Faut-il un billet pour traverser ?",
+        "a": "La traversée à pied ou à vélo est gratuite. Les croisières au départ de Willemsplein sont payantes."
       },
       {
-        "q": "La visite du Pont Érasme est-elle gratuite ?",
-        "a": "Oui, l'accès est gratuit et le pont est ouvert 24 heures sur 24, toute l'année."
+        "q": "Le départ Spido de Willemsplein est-il au sud ?",
+        "a": "Il se trouve sur la rive nord sous le pont. Vérifiez le ponton sur votre billet."
       },
       {
-        "q": "Sous quel nom le Pont Érasme est-il connu ?",
-        "a": "C'est un pont à haubans moderne, connu localement sous le nom de « Le Cygne », conçu par Ben van Berkel et inauguré en 1996."
+        "q": "Comment revenir au centre à vélo ?",
+        "a": "À Wilhelminaplein, suivez Centrum du côté est. Changez de côté au carrefour si nécessaire."
+      },
+      {
+        "q": "Comment éviter de retraverser à pied ?",
+        "a": "Terminez à Wilhelminaplein et consultez RET pour le métro vers Rotterdam Centraal."
+      },
+      {
+        "q": "Que signifie une ouverture du pont ?",
+        "a": "Le tablier se lève pour les navires et le passage est interrompu. Les horaires de manœuvre ne permettent pas de prévoir la durée de l’attente."
+      },
+      {
+        "q": "Où voir le pont de profil ?",
+        "a": "Restez sur la rive nord et marchez vers l’ouest depuis Willemsplein en direction de Veerhaven."
       },
       {
         "q": "Qui a conçu le Pont Érasme et quand a-t-il été inauguré ?",
         "a": "Il a été conçu par Ben van Berkel d'UNStudio et inauguré en 1996 par la reine Beatrix."
-      },
-      {
-        "q": "Quelle est la longueur du Pont Érasme ?",
-        "a": "Le pont mesure environ 802 mètres de long au total et possède un pylône blanc de 139 mètres de haut. La partie centrale est un pont basculant qui se lève pour laisser passer les grands navires."
-      },
-      {
-        "q": "Que peut-on voir près du Pont Érasme ?",
-        "a": "Les monuments à proximité incluent l'Euromast, le SS Rotterdam, le Het Park et le front de mer de Kop van Zuid."
-      },
-      {
-        "q": "Comment rejoindre le Pont Érasme depuis la gare centrale de Rotterdam ?",
-        "a": "Marchez environ 15 à 20 minutes de Rotterdam Centraal jusqu'au pont, ou prenez le tram 20 ; utilisez le métro jusqu'à Wilhelminaplein, à 5 minutes à pied. Consultez RET pour les lignes actuelles."
       }
     ]
   },

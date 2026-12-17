@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "伊拉斯谟桥 Erasmusbrug 游玩指南｜鹿特丹交通、拍照与周边景点",
-    "description": "免费 24 小时通行的天鹅桥 Erasmusbrug 是鹿特丹地标。交通停车、开桥放船时间、最佳拍照机位一应俱全，另附 Markthal、Cube Houses 立体屋、Euromast 等周边玩法与实时天气出行建议。"
+    "title": "鹿特丹伊拉斯谟桥 Erasmusbrug｜步行、骑行与两岸接驳",
+    "description": "从 Leuvehaven 步行或骑车过伊拉斯谟桥，到 Wilhelminaplein 换乘地铁或沿南岸前往 Wilhelminapier。看清北岸码头和上桥口的区别，出发前查询开桥与夜间封闭公告。"
   },
   "header": {
     "nearby": "周边景点",
@@ -29,7 +29,7 @@
     "visitGuide": {
       "title": "游览建议",
       "items": [
-        "大桥免费开放，24/7 均可通行",
+        "步行、骑行免费，可能临时封闭",
         "建议清晨或日落时分前往，拍摄效果最佳",
         "步行过桥可欣赏鹿特丹天际线的壮丽景色",
         "可结合参观 Kop van Zuid 地区"
@@ -87,13 +87,13 @@
   "hours": {
     "title": "开放时间",
     "park": "桥梁通行",
-    "parkTime": "24/7 全天开放",
+    "parkTime": "步行、骑行免费，可能临时封闭",
     "bestTime": "最佳游览时间",
     "bestTimeSpring": "早晨（7-9点）：宁静的氛围，美丽的晨光",
     "bestTimeSummer": "傍晚（20-22点）：欣赏灯光璀璨的天际线和日落",
     "bestTimeAutumn": "全天皆宜：温度宜人，非常适合摄影",
     "bestTimeWinter": "中午（12-15点）：白天最短，但冬季光线美丽",
-    "tip": "建议查看鹿特丹市官网获取最新信息"
+    "tip": "出发前查看市政府的桥梁操作信息和夜间封桥公告。 <ops>开桥信息</ops> · <night>夜间封桥公告</night> · <ret>RET</ret>"
   },
   "tickets": {
     "title": "门票信息",
@@ -107,30 +107,30 @@
   "transport": {
     "title": "交通方式",
     "fromCenter": "从鹿特丹中央车站出发",
-    "fromCenterDesc": "步行约 15-20 分钟，或乘坐电车 20 路前往 Kop van Zuid。Erasmusbrug 距离车站仅几步之遥。",
+    "fromCenterDesc": "从鹿特丹中央车站 Rotterdam Centraal 出发，北岸上桥可查到 Leuvehaven 的地铁，南岸起步则查 Wilhelminaplein。",
     "fromStation": "从周边城市出发",
     "fromStationDesc": "从海牙、阿姆斯特丹等地乘坐火车到鹿特丹中央车站，然后步行或乘坐电车。",
     "fromAirport": "从鹿特丹海牙机场出发",
-    "fromAirportDesc": "乘坐巴士前往鹿特丹中央车站，然后乘坐电车 20 路或步行 15 分钟到达大桥。",
+    "fromAirportDesc": "在 RET 输入 Rotterdam The Hague Airport 和选定的地铁站，按到达日期查询换乘。",
     "publicTransport": "公共交通",
-    "publicTransportDesc": "电车 20 路与 D/E 地铁线在 Erasmusbrug 附近停靠；Wilhelminaplein 地铁站步行约 5 分钟。最新线路请查询 RET。",
+    "publicTransportDesc": "只想走单程，可先在 RET 查好对岸地铁站的返程班次。",
     "walking": "步行或骑行",
-    "walkingDesc": "大桥非常适合步行或骑行到达。桥上有专门的自行车道。",
+    "walkingDesc": "步行请走人行道。骑车往南岸看 Zuid 标志，回市中心沿东侧自行车道往 Centrum 骑。桥头如有临时改道，以现场标志为准。",
     "driving": "自驾与停车",
     "drivingDesc": "大桥可供汽车、有轨电车、自行车与行人通行。周边停车需要付费，但桥面上不能停车。"
   },
   "route": {
-    "title": "推荐游览路线",
-    "overview": "Erasmusbrug 非常适合半日或一日游。建议您在早晨前来拍摄宁静的照片，下午探索周边地区，傍晚欣赏灯光璀璨的天际线。整个游览约需 2-3 小时。",
+    "title": "从市中心过桥，沿南岸散步",
+    "overview": "从 Leuvehaven 起步，过桥就是 <south>Kop van Zuid</south>。想迎着市中心的天际线走，可从 Wilhelminaplein 反向过桥。",
     "steps": [
-      "早晨到达 Erasmusbrug，步行过桥欣赏壮丽景色",
-      "参观大桥南侧的 Kop van Zuid 地区",
-      "从岸边拍摄标志性的白色桥塔的特写照片",
-      "在 Wilhelminapier 的餐厅之一享用午餐",
-      "参观鹿特丹港口地区，了解航海历史",
-      "在黄金时段步行返回大桥，拍摄最佳照片",
-      "傍晚欣赏大桥的灯光秀",
-      "在市中心的屋顶酒吧结束一天的行程"
+      "从 Leuvehaven 沿 Schiedamsedijk 向南走。",
+      "到 Willemsplein 附近先辨认高差，下方是河岸码头，上方才通往桥面。",
+      "过桥请留在街道这一层，沿人行道上坡。",
+      "停下拍照时给自行车道留出空间。",
+      "若栏杆落下，在栏杆后等候，直到信号允许通行。",
+      "下桥后继续到 Wilhelminaplein 路口。",
+      "要去 <pier>Wilhelminapier</pier>，从行人过街处往 Wilhelminakade 走，再沿水边朝 Hotel New York 方向前行。",
+      "若准备直接返程，在 Wilhelminaplein 顺着地铁站标志进站。"
     ]
   },
   "photoSpots": {
@@ -292,32 +292,32 @@
     "subtitle": "出发前最常见的几个问题，快速解答。",
     "items": [
       {
-        "q": "伊拉斯谟桥在哪里？",
-        "a": "伊拉斯谟桥位于荷兰南荷兰省鹿特丹市，横跨新马斯河。"
+        "q": "过桥要买票吗？",
+        "a": "步行和骑车过桥都免费。从 Willemsplein 出发的港口游船需另购船票。"
       },
       {
-        "q": "参观伊拉斯谟桥要收费吗？",
-        "a": "不收费。步行与骑行全年 24 小时免费通行。"
+        "q": "在南岸能搭到票面写着 Willemsplein 的 Spido 游船吗？",
+        "a": "这个登船点在北岸桥下。请先回到北岸，再按船票核对具体泊位。"
       },
       {
-        "q": "伊拉斯谟桥有什么别称？",
-        "a": "它是一座现代斜拉桥，当地昵称“天鹅桥”（De Zwaan / The Swan），由 Ben van Berkel 设计，1996 年建成。"
+        "q": "从南岸骑回市中心怎么选方向？",
+        "a": "从 Wilhelminaplein 找 Centrum 标志，走东侧自行车道。需要换边时在路口按信号过街。"
+      },
+      {
+        "q": "不想原路走回来怎么办？",
+        "a": "在南岸 Wilhelminaplein 结束步行，用 RET 查询返回 Rotterdam Centraal 的地铁。"
+      },
+      {
+        "q": "开桥是否表示可以上桥？",
+        "a": "开桥是抬起活动桥面让船通过，行人和骑车人需等候。船舶通行的操作时段无法用来推算等待时间。"
+      },
+      {
+        "q": "不上桥，哪里能看桥的侧面？",
+        "a": "留在北岸，从 Willemsplein 沿河向西走往 Veerhaven，回头看桥身和白色桥塔。"
       },
       {
         "q": "谁设计了伊拉斯谟桥？它是什么时候通行的？",
         "a": "由 UNStudio 的 Ben van Berkel 设计，1996 年由荷兰贝娅特丽克丝女王主持启用。"
-      },
-      {
-        "q": "伊拉斯谟桥有多长？",
-        "a": "全桥总长约 802 米，白色桥塔高约 139 米。中间段是可升降的开启桥，大船经过时桥面会抬起让行。"
-      },
-      {
-        "q": "伊拉斯谟桥附近有什么可逛的？",
-        "a": "步行可达的地标包括欧洲桅杆 Euromast、SS Rotterdam、Het Park 公园以及 Kop van Zuid 南岸滨水区。"
-      },
-      {
-        "q": "从鹿特丹中央车站怎么去伊拉斯谟桥？",
-        "a": "从鹿特丹中央车站步行约 15–20 分钟到大桥，或乘电车 20 路；乘地铁到 Wilhelminaplein 站后步行约 5 分钟。"
       }
     ]
   },
