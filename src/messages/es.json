@@ -241,7 +241,11 @@
         "heading": "4. Seguridad de los datos",
         "content": "La seguridad de tus datos es importante para nosotros. Utilizamos medios comercialmente aceptables para proteger tus datos personales, aunque ningún método de transmisión por Internet es 100 % seguro."
       }
-    ]
+    ],
+    "viatorAffiliate": {
+      "heading": "5. Enlaces de afiliado a Viator",
+      "content": "Cuando sigues un enlace de afiliado a una actividad recomendada, sales de este sitio y accedes a Viator. El enlace incluye información sobre nuestra recomendación. Viator puede utilizar cookies en su sitio para atribuir tu reserva a nuestra recomendación. Si reservas, podemos recibir una comisión. La reserva y el pago se realizan directamente en Viator, que trata tus datos de acuerdo con su propia <policy>política de privacidad</policy>."
+    }
   },
   "terms": {
     "title": "Condiciones del servicio",

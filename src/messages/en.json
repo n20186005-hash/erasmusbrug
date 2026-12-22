@@ -241,7 +241,11 @@
         "heading": "4. Data Security",
         "content": "The security of your data is important to us. We use commercially acceptable means to protect your Personal Data, though no method of transmission over the Internet is 100% secure."
       }
-    ]
+    ],
+    "viatorAffiliate": {
+      "heading": "5. Viator Affiliate Links",
+      "content": "When you follow an affiliate link for a recommended activity, you leave this site and go to Viator. The link includes referral information. Viator may use cookies on its site to attribute your booking to our referral, and we may earn a commission if you book. You book and pay directly on Viator, which handles your information under its own <policy>Privacy Statement</policy>."
+    }
   },
   "terms": {
     "title": "Terms of Service",

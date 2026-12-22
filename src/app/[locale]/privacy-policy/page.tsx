@@ -59,6 +59,28 @@ function PrivacyContent() {
               </p>
             </div>
           ))}
+          <section aria-labelledby="viator-affiliate">
+            <h2
+              id="viator-affiliate"
+              className="font-display text-xl font-semibold mb-3"
+              style={{ color: 'var(--text-primary)' }}
+            >
+              {t('viatorAffiliate.heading')}
+            </h2>
+            <p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+              {t.rich('viatorAffiliate.content', {
+                policy: (chunks) => (
+                  <a
+                    href="https://www.viator.com/support/privacyPolicy"
+                    className="underline"
+                    style={{ color: 'var(--accent)' }}
+                  >
+                    {chunks}
+                  </a>
+                ),
+              })}
+            </p>
+          </section>
         </div>
       </div>
     </div>
