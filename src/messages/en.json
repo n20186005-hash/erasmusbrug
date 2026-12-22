@@ -102,7 +102,8 @@
     "parking": "Parking Fee",
     "parkingPrice": "Paid parking in the area, check parking zones",
     "guided": "Guided Tours",
-    "guidedPrice": "Free, self-guided visit available"
+    "guidedPrice": "Free, self-guided visit available",
+    "walkingRoute": "See the self-guided walking route"
   },
   "transport": {
     "title": "How to Get Here",
@@ -234,7 +235,7 @@
       },
       {
         "heading": "3. Cookies and Tracking",
-        "content": "We use cookies and similar tracking technologies to track the activity on our website and hold certain information. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent."
+        "content": "We use cookies and similar tracking technologies to track the activity on our website and hold certain information. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent. Google Analytics runs only when you enable analytics in Cookie Settings. You can withdraw that permission there at any time."
       },
       {
         "heading": "4. Data Security",
@@ -344,78 +345,10 @@
     "tours": []
   },
   "weather": {
-    "title": "Live Weather · 7-Day Forecast",
-    "subtitle": "Smart tips are generated from live conditions — an umbrella hint only appears when rain is likely, and red alerts only when there is real risk.",
-    "labels": {
-      "live": "Live weather",
-      "loadingShort": "Loading",
-      "forecast": "7-day forecast",
-      "days": "days",
-      "today": "Today",
-      "tomorrow": "Tomorrow",
-      "feels": "Feels like",
-      "precip": "Rain chance",
-      "uv": "UV",
-      "wind": "Wind",
-      "windLine": "Bft {n} · {speed} km/h",
-      "updated": "Updated",
-      "refresh": "Refresh weather",
-      "loading": "Fetching live weather…",
-      "error": "Weather is unavailable right now — please try again later.",
-      "retry": "Try again",
-      "noWarning": "No weather warnings",
-      "hasWarning": "Weather risk alert",
-      "outfit": "Outfit tips",
-      "play": "What to do",
-      "gear": "Pack these",
-      "risk": "Risk alert",
-      "advice": "Smart tips for today",
-      "disclaimer": "Auto-generated from weather data as a rough guide"
-    },
-    "condition": {
-      "clear": "Clear",
-      "partly": "Mostly clear",
-      "cloudy": "Cloudy",
-      "overcast": "Overcast",
-      "fog": "Fog",
-      "drizzle": "Drizzle",
-      "lightRain": "Light rain",
-      "rain": "Rain",
-      "heavyRain": "Heavy rain",
-      "sleet": "Freezing rain",
-      "snow": "Snow",
-      "snowShower": "Snow showers",
-      "thunder": "Thunderstorms"
-    },
-    "uv": {
-      "low": "Low",
-      "moderate": "Moderate",
-      "high": "High",
-      "veryHigh": "Very high",
-      "extreme": "Extreme"
-    },
-    "tips": {
-      "mild": { "outfit": ["Mild and comfortable — dress as usual; a light layer helps near the river in the evening"] },
-      "heat": { "outfit": ["Very hot — wear light, breathable clothing"], "play": ["Avoid the midday sun and plan outdoor time for the morning or late afternoon"], "gear": ["Sunscreen, a hat and plenty of water"] },
-      "uvHigh": { "outfit": ["UV is strong — protect yourself outdoors"], "gear": ["Sunscreen, sunglasses and a hat"] },
-      "swing": { "outfit": ["Big day–night temperature swing — bring a layer you can take on or off"] },
-      "cold": { "outfit": ["It is cold — wrap up warm"], "gear": ["A warm coat and scarf"] },
-      "rainLikely": { "outfit": ["Rain is likely — grab an umbrella before heading out"], "play": ["Go for indoor sights first and leave riverside plans for another time"], "gear": ["Umbrella or a light raincoat"] },
-      "lightRain": { "outfit": ["Light rain — paths are slippery, watch your step"], "play": ["Walking and cycling feel less fun; a museum or café is a cosier choice"], "gear": ["Compact umbrella"] },
-      "rain": { "outfit": ["Steady rain — wear a waterproof layer or carry an umbrella"], "play": ["Long outdoor hours are not ideal; river cruises may be rescheduled"], "gear": ["Umbrella or raincoat"] },
-      "heavyRain": { "outfit": ["Heavy rain — wear a waterproof jacket and grippy shoes"], "play": ["Avoid long outdoor time; river cruises will most likely be suspended"], "gear": ["Raincoat — skip long umbrellas when it is windy"] },
-      "snow": { "outfit": ["Snow or sleet — dress warmly and wear non-slip shoes"], "play": ["The bridge and paths may get icy — take it slow"], "gear": ["Waterproof, non-slip shoes and warm gloves"] },
-      "thunder": { "play": ["During thunderstorms stay off the open bridge deck and riverbanks — take shelter indoors nearby"] },
-      "fog": { "play": ["Fog limits the view — not a good day for skyline photos"], "gear": ["A face mask if you need one"] },
-      "sunny": { "play": ["Perfect for outdoor plans — cross the bridge at sunset to enjoy the skyline lights"], "gear": ["Do not forget sun protection outdoors"] },
-      "overcast": { "outfit": ["Cloudy with soft light — normal layers are fine"], "play": ["No harsh sun — great for long walks and street photography"] },
-      "windStrong": { "outfit": ["Windy — wear something windproof"], "play": ["The Maas gets choppy; cruises and waterbuses may change schedule"], "gear": ["Hats can blow away; skip flowing dresses"] },
-      "windGale": { "play": ["Gale-force wind — most outdoor and water activities are off; pick indoor plans"] },
-      "rHeavyRain": { "risk": ["Heavy downpours: avoid low-lying riverside spots and flooded areas"] },
-      "rThunder": { "risk": ["Thunderstorm risk: stay away from open bridge areas, the water's edge and under trees"] },
-      "rFog": { "risk": ["Poor visibility: ferries and waterbuses may be delayed — take care crossing the bridge"] },
-      "rWind": { "risk": ["Strong wind: keep away from riverside railings and tall open structures"] }
-    }
+    "title": "Weather from KNMI",
+    "subtitle": "Check the official forecast and warnings for the Rotterdam area before crossing the bridge or taking a harbour cruise.",
+    "forecast": "KNMI forecast",
+    "warnings": "KNMI weather warnings"
   },
   "amenities": {
     "title": "Practical Facilities & Nearby Services",

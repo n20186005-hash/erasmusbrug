@@ -8,7 +8,7 @@ export default function RouteSection() {
   const t = useTranslations('route');
 
   return (
-    <section className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
+    <section id="walking-route" className="section-padding scroll-mt-28 md:scroll-mt-16" style={{ background: 'var(--bg-secondary)' }}>
       <div className="max-w-4xl mx-auto">
         <h2
           className="font-display text-3xl sm:text-4xl font-semibold mb-6"

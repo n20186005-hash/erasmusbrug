@@ -102,7 +102,8 @@
     "parking": "Parcheggio a pagamento",
     "parkingPrice": "Parcheggio a pagamento in zona, verifica le aree di sosta",
     "guided": "Visite guidate",
-    "guidedPrice": "Gratis, visita autonoma disponibile"
+    "guidedPrice": "Gratis, visita autonoma disponibile",
+    "walkingRoute": "Vedi il percorso a piedi in autonomia"
   },
   "transport": {
     "title": "Come arrivare",
@@ -234,7 +235,7 @@
       },
       {
         "heading": "3. Cookie e tracciamento",
-        "content": "Utilizziamo cookie e tecnologie di tracciamento simili per analizzare l'attività del nostro sito web e conservare determinate informazioni. Puoi impostare il browser per rifiutare tutti i cookie o per essere avvisato quando viene inviato un cookie."
+        "content": "Utilizziamo cookie e tecnologie di tracciamento simili per analizzare l'attività del nostro sito web e conservare determinate informazioni. Puoi impostare il browser per rifiutare tutti i cookie o per essere avvisato quando viene inviato un cookie. Google Analytics si attiva solo se consenti i cookie di analisi nelle impostazioni dei cookie. Puoi revocare il consenso in qualsiasi momento da quella pagina."
       },
       {
         "heading": "4. Sicurezza dei dati",
@@ -344,78 +345,10 @@
     "tours": []
   },
   "weather": {
-    "title": "Meteo in diretta · Previsioni a 7 giorni",
-    "subtitle": "I consigli intelligenti vengono generati dalle condizioni in diretta: il suggerimento dell'ombrello appare solo quando è probabile pioggia e gli allarmi rossi solo quando c'è un rischio reale.",
-    "labels": {
-      "live": "Meteo in diretta",
-      "loadingShort": "Caricamento",
-      "forecast": "Previsioni a 7 giorni",
-      "days": "giorni",
-      "today": "Oggi",
-      "tomorrow": "Domani",
-      "feels": "Percepita",
-      "precip": "Probabilità di pioggia",
-      "uv": "UV",
-      "wind": "Vento",
-      "windLine": "Bft {n} · {speed} km/h",
-      "updated": "Aggiornata",
-      "refresh": "Aggiorna la meteo",
-      "loading": "Recupero della meteo in diretta…",
-      "error": "La meteo non è disponibile in questo momento: riprova più tardi.",
-      "retry": "Riprova",
-      "noWarning": "Nessun allarme meteo",
-      "hasWarning": "Allarme di rischio meteo",
-      "outfit": "Consigli sull'abbigliamento",
-      "play": "Cosa fare",
-      "gear": "Cosa portare",
-      "risk": "Allarme di rischio",
-      "advice": "Consigli per oggi",
-      "disclaimer": "Generato automaticamente dai dati meteo come guida approssimativa"
-    },
-    "condition": {
-      "clear": "Sereno",
-      "partly": "Prevalentemente sereno",
-      "cloudy": "Nuvoloso",
-      "overcast": "Coperto",
-      "fog": "Nebbia",
-      "drizzle": "Pioviggine",
-      "lightRain": "Pioggia debole",
-      "rain": "Pioggia",
-      "heavyRain": "Pioggia intensa",
-      "sleet": "Pioggia gelata",
-      "snow": "Neve",
-      "snowShower": "Rovesci di neve",
-      "thunder": "Temporali"
-    },
-    "uv": {
-      "low": "Basso",
-      "moderate": "Moderato",
-      "high": "Alto",
-      "veryHigh": "Molto alto",
-      "extreme": "Estremo"
-    },
-    "tips": {
-      "mild": { "outfit": ["Mite e piacevole: vestiti come al solito; uno strato leggero aiuta vicino al fiume la sera"] },
-      "heat": { "outfit": ["Molto caldo: indossa abiti leggeri e traspiranti"], "play": ["Evita il sole di mezzogiorno e programma le attività all'aperto al mattino o nel tardo pomeriggio"], "gear": ["Protezione solare, cappello e tanta acqua"] },
-      "uvHigh": { "outfit": ["I raggi UV sono forti: proteggiti all'aperto"], "gear": ["Protezione solare, occhiali da sole e cappello"] },
-      "swing": { "outfit": ["Grande escursione termica tra giorno e notte: porta uno strato da mettere e togliere"] },
-      "cold": { "outfit": ["Fa freddo: copriti bene"], "gear": ["Cappotto caldo e sciarpa"] },
-      "rainLikely": { "outfit": ["È probabile che piova: prendi un ombrello prima di uscire"], "play": ["Inizia dalle attrazioni al chiuso e rimanda i piani sul lungofiume a un altro momento"], "gear": ["Ombrello o impermeabile leggero"] },
-      "lightRain": { "outfit": ["Pioggia leggera: i sentieri sono scivolosi, attenzione dove metti i piedi"], "play": ["Camminare e andare in bici è meno divertente; un museo o un caffè è una scelta più accogliente"], "gear": ["Ombrello compatto"] },
-      "rain": { "outfit": ["Pioggia costante: indossa uno strato impermeabile o porta un ombrello"], "play": ["Le lunghe ore all'aperto non sono ideali; le crociere sul fiume potrebbero essere riprogrammate"], "gear": ["Ombrello o impermeabile"] },
-      "heavyRain": { "outfit": ["Pioggia intensa: indossa una giacca impermeabile e scarpe con buona aderenza"], "play": ["Evita di stare a lungo all'aperto; le crociere sul fiume saranno molto probabilmente sospese"], "gear": ["Impermeabile: evita gli ombrelli lunghi quando c'è vento"] },
-      "snow": { "outfit": ["Neve o nevischio: vestiti in modo caldo e indossa scarpe antiscivolo"], "play": ["Il ponte e i sentieri potrebbero essere ghiacciati: vai con calma"], "gear": ["Scarpe impermeabili antiscivolo e guanti caldi"] },
-      "thunder": { "play": ["Durante i temporali, stai lontano dall'impalcato aperto del ponte e dalle rive: rifugiati al chiuso nelle vicinanze"] },
-      "fog": { "play": ["La nebbia limita la visibilità: non è una buona giornata per le foto dello skyline"], "gear": ["Una mascherina se ti serve"] },
-      "sunny": { "play": ["Perfetto per i piani all'aperto: attraversa il ponte al tramonto per goderti le luci dello skyline"], "gear": ["Non dimenticare la protezione solare all'aperto"] },
-      "overcast": { "outfit": ["Nuvoloso con luce soffusa: vanno bene i vestiti normali"], "play": ["Niente sole intenso: ottimo per lunghe passeggiate e foto di strada"] },
-      "windStrong": { "outfit": ["Ventoso: indossa qualcosa che ripari dal vento"], "play": ["La Mosa è agitata; crociere e waterbus potrebbero cambiare gli orari"], "gear": ["I cappelli possono volare via: evita gli abiti svolazzanti"] },
-      "windGale": { "play": ["Vento di burrasca: la maggior parte delle attività all'aperto e in acqua è annullata; scegli piani al chiuso"] },
-      "rHeavyRain": { "risk": ["Nubifragi: evita le zone basse lungo il fiume e le aree allagate"] },
-      "rThunder": { "risk": ["Rischio temporali: stai lontano dalle zone aperte del ponte, dal bordo dell'acqua e dagli alberi"] },
-      "rFog": { "risk": ["Scarsa visibilità: traghetti e waterbus potrebbero subire ritardi: presta attenzione attraversando il ponte"] },
-      "rWind": { "risk": ["Vento forte: tieni lontano dalle ringhiere sul lungofiume e dalle strutture aperte alte"] }
-    }
+    "title": "Meteo del KNMI",
+    "subtitle": "Consulta le previsioni ufficiali e le allerte per la zona di Rotterdam prima di attraversare il ponte o fare una crociera nel porto.",
+    "forecast": "Previsioni del KNMI",
+    "warnings": "Allerte meteo del KNMI"
   },
   "amenities": {
     "title": "Servizi nelle vicinanze – guida pratica",

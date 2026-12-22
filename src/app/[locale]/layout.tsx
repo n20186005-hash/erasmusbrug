@@ -3,6 +3,7 @@ import { getMessages, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import type { Metadata, Viewport } from 'next';
+import AnalyticsConsent from '@/components/AnalyticsConsent';
 import PwaRegister from '@/components/PwaRegister';
 import { site, BASE_URL, absUrl, languageAlternates, HTML_LANG, OG_LOCALE } from '@/config/site';
 
@@ -102,8 +103,6 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
   const messages = (await getMessages()) as Messages & Record<string, unknown>;
 
-  const ga4Id = site.ga4Id;
-
   return (
     <html lang={HTML_LANG[locale as keyof typeof HTML_LANG] ?? 'en'} suppressHydrationWarning>
       <head>
@@ -117,19 +116,6 @@ export default async function LocaleLayout({
             <meta name="google-adsense-account" content={site.adsenseClient} />
           </>
         )}
-
-        {/* Google Analytics 4 */}
-        <script async src={`https://www.googletagmanager.com/gtag/js?id=${ga4Id}`} />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', '${ga4Id}');
-            `,
-          }}
-        />
 
         <script
           dangerouslySetInnerHTML={{
@@ -150,6 +136,7 @@ export default async function LocaleLayout({
         <NextIntlClientProvider messages={messages}>
           {children}
         </NextIntlClientProvider>
+        <AnalyticsConsent />
         <PwaRegister />
       </body>
     </html>

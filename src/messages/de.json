@@ -102,7 +102,8 @@
     "parking": "Parkgebühren",
     "parkingPrice": "Bezahlte Parkplätze in der Umgebung – Parkzonen beachten",
     "guided": "Geführte Touren",
-    "guidedPrice": "Kostenlos, eigenständiger Besuch möglich"
+    "guidedPrice": "Kostenlos, eigenständiger Besuch möglich",
+    "walkingRoute": "Route für einen selbstständigen Rundgang ansehen"
   },
   "transport": {
     "title": "Anreise",
@@ -234,7 +235,7 @@
       },
       {
         "heading": "3. Cookies und Tracking",
-        "content": "Wir verwenden Cookies und ähnliche Tracking-Technologien, um die Aktivität auf unserer Website zu erfassen und bestimmte Informationen zu speichern. Sie können Ihren Browser anweisen, alle Cookies abzulehnen oder Sie zu benachrichtigen, wenn ein Cookie gesendet wird."
+        "content": "Wir verwenden Cookies und ähnliche Tracking-Technologien, um die Aktivität auf unserer Website zu erfassen und bestimmte Informationen zu speichern. Sie können Ihren Browser anweisen, alle Cookies abzulehnen oder Sie zu benachrichtigen, wenn ein Cookie gesendet wird. Google Analytics ist nur aktiv, wenn du Analyse-Cookies in den Cookie-Einstellungen erlaubst. Dort kannst du die Einwilligung jederzeit widerrufen."
       },
       {
         "heading": "4. Datensicherheit",
@@ -344,78 +345,10 @@
     "tours": []
   },
   "weather": {
-    "title": "Live-Wetter · 7-Tage-Vorhersage",
-    "subtitle": "Smarte Tipps werden automatisch aus den aktuellen Bedingungen generiert – ein Regenschirm-Hinweis erscheint nur, wenn Regen wahrscheinlich ist, und rote Warnungen nur bei echtem Risiko.",
-    "labels": {
-      "live": "Live-Wetter",
-      "loadingShort": "Wird geladen",
-      "forecast": "7-Tage-Vorhersage",
-      "days": "Tage",
-      "today": "Heute",
-      "tomorrow": "Morgen",
-      "feels": "Gefühlt",
-      "precip": "Regenrisiko",
-      "uv": "UV",
-      "wind": "Wind",
-      "windLine": "Bft {n} · {speed} km/h",
-      "updated": "Aktualisiert",
-      "refresh": "Wetter aktualisieren",
-      "loading": "Live-Wetter wird geladen …",
-      "error": "Das Wetter ist derzeit nicht verfügbar – bitte versuchen Sie es später erneut.",
-      "retry": "Erneut versuchen",
-      "noWarning": "Keine Wetterwarnungen",
-      "hasWarning": "Wetterrisiko-Warnung",
-      "outfit": "Outfit-Tipps",
-      "play": "Was tun",
-      "gear": "Einpacken",
-      "risk": "Risiko-Warnung",
-      "advice": "Smarte Tipps für heute",
-      "disclaimer": "Automatisch aus Wetterdaten generiert – nur als grobe Orientierung"
-    },
-    "condition": {
-      "clear": "Klar",
-      "partly": "Überwiegend klar",
-      "cloudy": "Wolkig",
-      "overcast": "Bedeckt",
-      "fog": "Nebel",
-      "drizzle": "Nieselregen",
-      "lightRain": "Leichter Regen",
-      "rain": "Regen",
-      "heavyRain": "Starker Regen",
-      "sleet": "Eisregen",
-      "snow": "Schnee",
-      "snowShower": "Schneeschauer",
-      "thunder": "Gewitter"
-    },
-    "uv": {
-      "low": "Niedrig",
-      "moderate": "Mäßig",
-      "high": "Hoch",
-      "veryHigh": "Sehr hoch",
-      "extreme": "Extrem"
-    },
-    "tips": {
-      "mild": { "outfit": ["Mild und angenehm – normale Kleidung; eine leichte Jacke lohnt sich abends am Fluss"] },
-      "heat": { "outfit": ["Sehr heiß – leichte, atmungsaktive Kleidung tragen"], "play": ["Die Mittagssonne meiden und Aktivitäten im Freien auf den Morgen oder späten Nachmittag legen"], "gear": ["Sonnencreme, Hut und ausreichend Wasser"] },
-      "uvHigh": { "outfit": ["Starke UV-Strahlung – schützen Sie sich im Freien"], "gear": ["Sonnencreme, Sonnenbrille und Hut"] },
-      "swing": { "outfit": ["Große Temperaturunterschiede zwischen Tag und Nacht – eine Schicht zum An- und Ausziehen einpacken"] },
-      "cold": { "outfit": ["Es ist kalt – warm anziehen"], "gear": ["Warmen Mantel und Schal einpacken"] },
-      "rainLikely": { "outfit": ["Regen ist wahrscheinlich – vor dem Rausgehen einen Regenschirm mitnehmen"], "play": ["Zuerst die Indoor-Sehenswürdigkeiten besuchen und Pläne am Fluss verschieben"], "gear": ["Regenschirm oder leichte Regenjacke"] },
-      "lightRain": { "outfit": ["Leichter Regen – Wege sind rutschig, Vorsicht beim Gehen"], "play": ["Gehen und Radfahren machen weniger Spaß; ein Museum oder Café ist die gemütlichere Wahl"], "gear": ["Kompakter Regenschirm"] },
-      "rain": { "outfit": ["Anhaltender Regen – wasserdichte Schicht tragen oder Regenschirm mitnehmen"], "play": ["Lange Zeit im Freien ist nicht ideal; Hafenrundfahrten können verschoben werden"], "gear": ["Regenschirm oder Regenjacke"] },
-      "heavyRain": { "outfit": ["Starker Regen – wasserdichte Jacke und rutschfeste Schuhe tragen"], "play": ["Lange Aufenthalte im Freien vermeiden; Hafenrundfahrten werden höchstwahrscheinlich abgesagt"], "gear": ["Regenjacke – bei Wind besser keine langen Schirme"] },
-      "snow": { "outfit": ["Schnee oder Eisregen – warm anziehen und rutschfeste Schuhe tragen"], "play": ["Brücke und Wege können vereist sein – Vorsicht"], "gear": ["Wasserdichte, rutschfeste Schuhe und warme Handschuhe"] },
-      "thunder": { "play": ["Bei Gewitter das offene Brückendeck und die Flussufer meiden – in der Nähe Schutz in Gebäuden suchen"] },
-      "fog": { "play": ["Nebel schränkt die Sicht ein – kein guter Tag für Skyline-Fotos"], "gear": ["Bei Bedarf eine Maske mitnehmen"] },
-      "sunny": { "play": ["Ideal für Outdoor-Pläne – bei Sonnenuntergang über die Brücke gehen und die Skyline-Lichter genießen"], "gear": ["Sonnencreme nicht vergessen"] },
-      "overcast": { "outfit": ["Bewölkt mit weichem Licht – normale Kleidung reicht"], "play": ["Keine grelle Sonne – ideal für lange Spaziergänge und Streetfotografie"] },
-      "windStrong": { "outfit": ["Windig – winddichte Kleidung tragen"], "play": ["Die Maas ist aufgewühlt; Rundfahrten und Wassertaxis können ihren Fahrplan ändern"], "gear": ["Hüte können wegfliegen; auf fließende Kleider verzichten"] },
-      "windGale": { "play": ["Sturm – die meisten Outdoor- und Wasseraktivitäten entfallen; besser Indoor-Pläne wählen"] },
-      "rHeavyRain": { "risk": ["Starke Regenschauer: tief gelegene Uferbereiche und überschwemmte Stellen meiden"] },
-      "rThunder": { "risk": ["Gewitterrisiko: offene Brückenbereiche, das Wasser und den Bereich unter Bäumen meiden"] },
-      "rFog": { "risk": ["Schlechte Sicht: Fähren und Wassertaxis können sich verspäten – beim Überqueren der Brücke Vorsicht"] },
-      "rWind": { "risk": ["Starker Wind: Abstand zu Ufergeländern und hohen offenen Bauwerken halten"] }
-    }
+    "title": "Wetter vom KNMI",
+    "subtitle": "Prüfe die offizielle Wettervorhersage und die Warnungen für den Raum Rotterdam, bevor du die Brücke überquerst oder eine Hafenrundfahrt machst.",
+    "forecast": "KNMI-Wettervorhersage",
+    "warnings": "KNMI-Wetterwarnungen"
   },
   "amenities": {
     "title": "Einrichtungen in der Nähe – praktischer Guide",

@@ -4,20 +4,28 @@ import { useEffect } from 'react';
 
 export default function PwaRegister() {
   useEffect(() => {
-    if (typeof window === 'undefined' || !('serviceWorker' in navigator)) {
-      return;
+    // Remove entries saved by the retired live weather widget.
+    try {
+      const storage = window.localStorage;
+      for (let index = storage.length - 1; index >= 0; index -= 1) {
+        const key = storage.key(index);
+        if (key?.startsWith('erasmusbrug.weather.v1.')) storage.removeItem(key);
+      }
+    } catch {
+      // Storage can be unavailable in private browsing contexts.
     }
-    // 只在生产环境注册，避免开发模式下缓存干扰热更新
-    if (process.env.NODE_ENV !== 'production') {
-      return;
+
+    if (process.env.NODE_ENV !== 'production' || !('serviceWorker' in navigator)) return;
+
+    function register() {
+      navigator.serviceWorker.register('/sw.js').catch(() => {
+        // Registration failure does not block the page.
+      });
     }
-    window.addEventListener('load', () => {
-      navigator.serviceWorker
-        .register('/sw.js')
-        .catch(() => {
-          // 注册失败不阻塞页面
-        });
-    });
+
+    if (document.readyState === 'complete') register();
+    else window.addEventListener('load', register, { once: true });
+    return () => window.removeEventListener('load', register);
   }, []);
 
   return null;

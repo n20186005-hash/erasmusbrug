@@ -9,8 +9,8 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "next": "^15.1.0",
-    "next-intl": "^4.1.0",
+    "next": "15.5.29",
+    "next-intl": "4.9.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
@@ -21,5 +21,12 @@
     "@types/react-dom": "^19.0.0",
     "tailwindcss": "^4.0.0",
     "typescript": "^5.7.0"
+  },
+  "overrides": {
+    "next": {
+      "sharp": "0.35.5",
+      "postcss": "8.5.23"
+    },
+    "source-map-js": "1.2.2"
   }
 }

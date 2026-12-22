@@ -113,6 +113,9 @@ export default function TicketsSection() {
           <div>
             <p className="font-medium" style={{ color: 'var(--text-primary)' }}>{t('guided')}</p>
             <p className="text-sm" style={{ color: 'var(--text-secondary)' }}>{t('guidedPrice')}</p>
+            <a href="#walking-route" className="inline-flex min-h-12 items-center text-sm font-semibold text-[var(--accent)] underline">
+              {t('walkingRoute')}
+            </a>
           </div>
         </div>
       </div>

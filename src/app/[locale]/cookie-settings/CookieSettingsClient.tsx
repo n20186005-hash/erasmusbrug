@@ -2,6 +2,7 @@
 
 import { useTranslations, useLocale } from 'next-intl';
 import { useState, useEffect } from 'react';
+import { readCookiePreferences, writeCookiePreferences } from '@/lib/cookiePreferences';
 
 function CookieToggle({
   label,
@@ -43,6 +44,8 @@ function CookieToggle({
         onClick={locked ? undefined : onToggle}
         className={`cookie-toggle flex-shrink-0 ${enabled ? 'active' : ''} ${locked ? 'opacity-60 cursor-not-allowed' : ''}`}
         aria-label={label}
+        role="switch"
+        aria-checked={enabled}
         disabled={locked}
       />
     </div>
@@ -60,15 +63,13 @@ export default function CookieSettingsClient() {
   const [saved, setSaved] = useState(false);
 
   useEffect(() => {
-    try {
-      const prefs = JSON.parse(localStorage.getItem('cookiePrefs') || '{}');
-      if (prefs.analytics) setAnalytics(true);
-      if (prefs.marketing) setMarketing(true);
-    } catch {}
+    const preferences = readCookiePreferences();
+    setAnalytics(preferences.analytics);
+    setMarketing(preferences.marketing);
   }, []);
 
   function handleSave() {
-    localStorage.setItem('cookiePrefs', JSON.stringify({ analytics, marketing }));
+    writeCookiePreferences({ analytics, marketing });
     setSaved(true);
     setTimeout(() => setSaved(false), 2000);
   }
