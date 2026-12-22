@@ -1,9 +1,34 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
+
+// Set this public build-time value only to the official attributed booking URL.
+// An empty or invalid URL keeps the offer hidden.
+const bookingUrl = process.env.NEXT_PUBLIC_SPIDO_AFFILIATE_URL ?? '';
+function safeBookingUrl(value: string): string | null {
+  try {
+    const url = new URL(value);
+    return url.protocol === 'https:' && !url.username && !url.password ? url.href : null;
+  } catch {
+    return null;
+  }
+}
+
+const harbourTourCopy: Record<string, { title: string; details: string; disclosure: string; button: string }> = {
+  en: { title: 'Optional: Rotterdam harbour cruise', details: 'A 75-minute Spido harbour tour departs from Willemsplein 85. The cruise requires a separate ticket; walking or cycling across Erasmusbrug remains free.', disclosure: 'Affiliate link: we may earn a commission if you book, at no extra cost to you.', button: 'View harbour cruise on Viator' },
+  nl: { title: 'Optioneel: rondvaart door de Rotterdamse haven', details: 'Deze havenrondvaart van Spido duurt 75 minuten en vertrekt vanaf Willemsplein 85. Voor de rondvaart is een apart ticket nodig; wandelen of fietsen over de Erasmusbrug blijft gratis.', disclosure: 'Affiliate link: als je boekt, kunnen wij een commissie ontvangen zonder extra kosten voor jou.', button: 'Bekijk de havenrondvaart op Viator' },
+  de: { title: 'Optional: Hafenrundfahrt in Rotterdam', details: 'Die 75-minütige Hafenrundfahrt von Spido startet am Willemsplein 85. Für die Rundfahrt ist ein separates Ticket nötig; die Erasmusbrücke zu Fuß oder mit dem Fahrrad zu überqueren bleibt kostenlos.', disclosure: 'Affiliate-Link: Bei einer Buchung erhalten wir möglicherweise eine Provision, ohne Mehrkosten für dich.', button: 'Hafenrundfahrt auf Viator ansehen' },
+  fr: { title: 'En option : croisière dans le port de Rotterdam', details: 'Cette croisière Spido de 75 minutes part de Willemsplein 85. Un billet séparé est nécessaire pour la croisière ; traverser le pont Érasme à pied ou à vélo reste gratuit.', disclosure: 'Lien affilié : nous pouvons percevoir une commission si vous réservez, sans frais supplémentaires pour vous.', button: 'Voir la croisière sur Viator' },
+  es: { title: 'Opcional: crucero por el puerto de Róterdam', details: 'Este recorrido de 75 minutos de Spido sale de Willemsplein 85. El crucero requiere una entrada aparte; cruzar el Erasmusbrug a pie o en bicicleta sigue siendo gratis.', disclosure: 'Enlace de afiliado: podemos recibir una comisión si reservas, sin coste adicional para ti.', button: 'Ver el crucero en Viator' },
+  it: { title: 'Facoltativo: crociera nel porto di Rotterdam', details: 'Il tour del porto Spido di 75 minuti parte da Willemsplein 85. La crociera richiede un biglietto separato; attraversare l’Erasmusbrug a piedi o in bicicletta resta gratuito.', disclosure: 'Link affiliato: potremmo ricevere una commissione se prenoti, senza costi aggiuntivi per te.', button: 'Vedi la crociera su Viator' },
+  zh: { title: '可选：鹿特丹港口游船', details: 'Spido 港口游船约 75 分钟，从 Willemsplein 85 出发。游船须另购票；步行或骑行穿过伊拉斯谟大桥仍然免费。', disclosure: '联盟链接：如果您预订，我们可能获得佣金，您无需支付额外费用。', button: '在 Viator 查看港口游船' },
+};
 
 export default function TicketsSection() {
   const t = useTranslations('tickets');
+  const locale = useLocale();
+  const offer = harbourTourCopy[locale] ?? harbourTourCopy.en;
+  const href = safeBookingUrl(bookingUrl);
 
   return (
     <section className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
@@ -63,6 +88,17 @@ export default function TicketsSection() {
             </div>
           </div>
         </div>
+
+        {href && (
+          <div className="mt-6 rounded-xl p-5 sm:p-6" style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}>
+            <h3 className="font-display text-xl font-semibold" style={{ color: 'var(--text-primary)' }}>{offer.title}</h3>
+            <p className="mt-2" style={{ color: 'var(--text-secondary)' }}>{offer.details}</p>
+            <p className="mt-3 text-sm" style={{ color: 'var(--text-secondary)' }}>{offer.disclosure}</p>
+            <a href={href} rel="sponsored" className="mt-4 flex min-h-12 w-full items-center justify-center rounded-lg px-5 py-3 text-center font-semibold sm:w-fit" style={{ background: 'var(--accent)', color: 'white' }}>
+              {offer.button}
+            </a>
+          </div>
+        )}
 
         {/* Guided Tour */}
         <div
