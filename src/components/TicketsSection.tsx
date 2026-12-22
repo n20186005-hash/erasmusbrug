@@ -2,9 +2,9 @@
 
 import { useLocale, useTranslations } from 'next-intl';
 
-// Set this public build-time value only to the official attributed booking URL.
-// An empty or invalid URL keeps the offer hidden.
-const bookingUrl = process.env.NEXT_PUBLIC_SPIDO_AFFILIATE_URL ?? '';
+// The public build-time override may supply an official attributed booking URL.
+// An empty or invalid override keeps the offer hidden.
+const bookingUrl = process.env.NEXT_PUBLIC_SPIDO_AFFILIATE_URL ?? 'https://www.viator.com/tours/Rotterdam/Rotterdam-Harbour-Tour/d4211-69611P1?pid=P00339361&mcid=42383&medium=link&campaign=erasmusbrug-spido';
 function safeBookingUrl(value: string): string | null {
   try {
     const url = new URL(value);
